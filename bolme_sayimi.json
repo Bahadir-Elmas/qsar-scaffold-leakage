@@ -1,0 +1,386 @@
+[
+  {
+    "etiket": "esol",
+    "molekul": 1128,
+    "iskelet": 585,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 902.0,
+        "test_molekul": 226.0,
+        "egitim_iskelet": 480.3,
+        "test_iskelet": 143.15,
+        "iskelet_basina": 1.8779929210909847,
+        "sizan_test_molekul": 119.95,
+        "sizan_oran": 0.5307522123893805,
+        "egitim_molekul_min": 902,
+        "egitim_molekul_max": 902
+      },
+      "iskelet": {
+        "egitim_molekul": 844.85,
+        "test_molekul": 283.15,
+        "egitim_iskelet": 473.65,
+        "test_iskelet": 111.35,
+        "iskelet_basina": 1.7837010450754778,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 658,
+        "egitim_molekul_max": 902
+      }
+    },
+    "egitim_fark": 57.14999999999998,
+    "egitim_fark_yuzde": 6.33592017738359,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "freesolv",
+    "molekul": 642,
+    "iskelet": 382,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 514.0,
+        "test_molekul": 128.0,
+        "egitim_iskelet": 309.7,
+        "test_iskelet": 86.35,
+        "iskelet_basina": 1.659670649015176,
+        "sizan_test_molekul": 54.95,
+        "sizan_oran": 0.429296875,
+        "egitim_molekul_min": 514,
+        "egitim_molekul_max": 514
+      },
+      "iskelet": {
+        "egitim_molekul": 488.65,
+        "test_molekul": 153.35,
+        "egitim_iskelet": 306.3,
+        "test_iskelet": 75.7,
+        "iskelet_basina": 1.5953313744694742,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 415,
+        "egitim_molekul_max": 514
+      }
+    },
+    "egitim_fark": 25.350000000000023,
+    "egitim_fark_yuzde": 4.931906614785997,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "lipo",
+    "molekul": 4200,
+    "iskelet": 2412,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 3360.0,
+        "test_molekul": 840.0,
+        "egitim_iskelet": 2033.35,
+        "test_iskelet": 654.95,
+        "iskelet_basina": 1.6524454717584283,
+        "sizan_test_molekul": 449.6,
+        "sizan_oran": 0.5352380952380953,
+        "egitim_molekul_min": 3360,
+        "egitim_molekul_max": 3360
+      },
+      "iskelet": {
+        "egitim_molekul": 3358.8,
+        "test_molekul": 841.2,
+        "egitim_iskelet": 1922.2,
+        "test_iskelet": 489.8,
+        "iskelet_basina": 1.747372801997711,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 3348,
+        "egitim_molekul_max": 3360
+      }
+    },
+    "egitim_fark": 1.199999999999818,
+    "egitim_fark_yuzde": 0.0357142857142803,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "aqsoldb",
+    "molekul": 9763,
+    "iskelet": 4700,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 7810.0,
+        "test_molekul": 1953.0,
+        "egitim_iskelet": 3858.4,
+        "test_iskelet": 1152.1,
+        "iskelet_basina": 2.024155090192826,
+        "sizan_test_molekul": 1100.15,
+        "sizan_oran": 0.5633128520225295,
+        "egitim_molekul_min": 7810,
+        "egitim_molekul_max": 7810
+      },
+      "iskelet": {
+        "egitim_molekul": 7639.5,
+        "test_molekul": 2123.5,
+        "egitim_iskelet": 3675.75,
+        "test_iskelet": 1024.25,
+        "iskelet_basina": 2.0783513568659457,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 6188,
+        "egitim_molekul_max": 7810
+      }
+    },
+    "egitim_fark": 170.5,
+    "egitim_fark_yuzde": 2.183098591549296,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "ld50",
+    "molekul": 7342,
+    "iskelet": 3606,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 5874.0,
+        "test_molekul": 1468.0,
+        "egitim_iskelet": 2962.9,
+        "test_iskelet": 880.55,
+        "iskelet_basina": 1.9825171284889804,
+        "sizan_test_molekul": 813.8,
+        "sizan_oran": 0.5543596730245232,
+        "egitim_molekul_min": 5874,
+        "egitim_molekul_max": 5874
+      },
+      "iskelet": {
+        "egitim_molekul": 5723.8,
+        "test_molekul": 1618.2,
+        "egitim_iskelet": 2768.9,
+        "test_iskelet": 837.1,
+        "iskelet_basina": 2.0671746903102317,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 4505,
+        "egitim_molekul_max": 5874
+      }
+    },
+    "egitim_fark": 150.19999999999982,
+    "egitim_fark_yuzde": 2.557030983997273,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "caco2",
+    "molekul": 906,
+    "iskelet": 474,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 725.0,
+        "test_molekul": 181.0,
+        "egitim_iskelet": 406.25,
+        "test_iskelet": 137.25,
+        "iskelet_basina": 1.7846153846153847,
+        "sizan_test_molekul": 109.35,
+        "sizan_oran": 0.6041436464088398,
+        "egitim_molekul_min": 725,
+        "egitim_molekul_max": 725
+      },
+      "iskelet": {
+        "egitim_molekul": 724.1,
+        "test_molekul": 181.9,
+        "egitim_iskelet": 372.45,
+        "test_iskelet": 101.55,
+        "iskelet_basina": 1.9441535776614312,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 719,
+        "egitim_molekul_max": 725
+      }
+    },
+    "egitim_fark": 0.8999999999999773,
+    "egitim_fark_yuzde": 0.12413793103447962,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "bace",
+    "molekul": 1513,
+    "iskelet": 675,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 1210.0,
+        "test_molekul": 303.0,
+        "egitim_iskelet": 576.15,
+        "test_iskelet": 203.15,
+        "iskelet_basina": 2.100147531024907,
+        "sizan_test_molekul": 199.9,
+        "sizan_oran": 0.6597359735973598,
+        "egitim_molekul_min": 1210,
+        "egitim_molekul_max": 1210
+      },
+      "iskelet": {
+        "egitim_molekul": 1202.1,
+        "test_molekul": 310.9,
+        "egitim_iskelet": 540.8,
+        "test_iskelet": 134.2,
+        "iskelet_basina": 2.2228180473372783,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 1166,
+        "egitim_molekul_max": 1210
+      }
+    },
+    "egitim_fark": 7.900000000000091,
+    "egitim_fark_yuzde": 0.6528925619834786,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "bbbp",
+    "molekul": 2039,
+    "iskelet": 1123,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 1631.0,
+        "test_molekul": 408.0,
+        "egitim_iskelet": 939.35,
+        "test_iskelet": 302.65,
+        "iskelet_basina": 1.7363070208122637,
+        "sizan_test_molekul": 217.8,
+        "sizan_oran": 0.5338235294117647,
+        "egitim_molekul_min": 1631,
+        "egitim_molekul_max": 1631
+      },
+      "iskelet": {
+        "egitim_molekul": 1616.45,
+        "test_molekul": 422.55,
+        "egitim_iskelet": 899.75,
+        "test_iskelet": 223.25,
+        "iskelet_basina": 1.7965545984995832,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 1533,
+        "egitim_molekul_max": 1631
+      }
+    },
+    "egitim_fark": 14.549999999999955,
+    "egitim_fark_yuzde": 0.8920907418761468,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "tox21_nrar",
+    "molekul": 7258,
+    "iskelet": 3855,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 5806.0,
+        "test_molekul": 1452.0,
+        "egitim_iskelet": 3181.45,
+        "test_iskelet": 920.8,
+        "iskelet_basina": 1.8249540303949459,
+        "sizan_test_molekul": 766.95,
+        "sizan_oran": 0.528202479338843,
+        "egitim_molekul_min": 5806,
+        "egitim_molekul_max": 5806
+      },
+      "iskelet": {
+        "egitim_molekul": 5627.6,
+        "test_molekul": 1630.4,
+        "egitim_iskelet": 3008.2,
+        "test_iskelet": 846.8,
+        "iskelet_basina": 1.8707532743833524,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 4627,
+        "egitim_molekul_max": 5806
+      }
+    },
+    "egitim_fark": 178.39999999999964,
+    "egitim_fark_yuzde": 3.0726834309335107,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "tox21_srmmp",
+    "molekul": 5804,
+    "iskelet": 3134,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 4643.0,
+        "test_molekul": 1161.0,
+        "egitim_iskelet": 2571.5,
+        "test_iskelet": 748.2,
+        "iskelet_basina": 1.8055609566400934,
+        "sizan_test_molekul": 589.4,
+        "sizan_oran": 0.5076658053402239,
+        "egitim_molekul_min": 4643,
+        "egitim_molekul_max": 4643
+      },
+      "iskelet": {
+        "egitim_molekul": 4398.2,
+        "test_molekul": 1405.8,
+        "egitim_iskelet": 2395.75,
+        "test_iskelet": 738.25,
+        "iskelet_basina": 1.835834289888344,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 3560,
+        "egitim_molekul_max": 4643
+      }
+    },
+    "egitim_fark": 244.80000000000018,
+    "egitim_fark_yuzde": 5.2724531552875336,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "ames",
+    "molekul": 7255,
+    "iskelet": 2836,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 5804.0,
+        "test_molekul": 1451.0,
+        "egitim_iskelet": 2378.95,
+        "test_iskelet": 794.55,
+        "iskelet_basina": 2.4397318144559574,
+        "sizan_test_molekul": 981.25,
+        "sizan_oran": 0.6762577532736044,
+        "egitim_molekul_min": 5804,
+        "egitim_molekul_max": 5804
+      },
+      "iskelet": {
+        "egitim_molekul": 5694.45,
+        "test_molekul": 1560.55,
+        "egitim_iskelet": 2195.95,
+        "test_iskelet": 640.05,
+        "iskelet_basina": 2.5931601357043648,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 4685,
+        "egitim_molekul_max": 5804
+      }
+    },
+    "egitim_fark": 109.55000000000018,
+    "egitim_fark_yuzde": 1.8874913852515538,
+    "uyusmazlik": 0
+  },
+  {
+    "etiket": "herg",
+    "molekul": 648,
+    "iskelet": 410,
+    "rejim": {
+      "rastgele": {
+        "egitim_molekul": 518.0,
+        "test_molekul": 130.0,
+        "egitim_iskelet": 342.05,
+        "test_iskelet": 107.7,
+        "iskelet_basina": 1.5143984797544219,
+        "sizan_test_molekul": 60.15,
+        "sizan_oran": 0.4626923076923077,
+        "egitim_molekul_min": 518,
+        "egitim_molekul_max": 518
+      },
+      "iskelet": {
+        "egitim_molekul": 517.8,
+        "test_molekul": 130.2,
+        "egitim_iskelet": 326.95,
+        "test_iskelet": 83.05,
+        "iskelet_basina": 1.5837283988377426,
+        "sizan_test_molekul": 0.0,
+        "sizan_oran": 0.0,
+        "egitim_molekul_min": 516,
+        "egitim_molekul_max": 518
+      }
+    },
+    "egitim_fark": 0.20000000000004547,
+    "egitim_fark_yuzde": 0.03861003861004739,
+    "uyusmazlik": 0
+  }
+]

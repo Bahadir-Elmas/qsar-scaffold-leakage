@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+onbellek/
+kayit/
+*.tar.gz
+*.out
+*.err
+.DS_Store

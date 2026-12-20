@@ -1,0 +1,2659 @@
+{
+  "kosul_toplu": {
+    "negatif_kontrol": {
+      "ayrik": 1,
+      "toplam": 36,
+      "oran": 2.7777777777777777,
+      "karar_degisen_set": [
+        "freesolv",
+        "tox21_srmmp",
+        "herg"
+      ]
+    },
+    "gercek_esit_guc": {
+      "ayrik": 8,
+      "toplam": 36,
+      "oran": 22.22222222222222,
+      "karar_degisen_set": [
+        "esol",
+        "freesolv",
+        "tox21_nrar",
+        "tox21_srmmp"
+      ]
+    },
+    "gercek_yayinlanan": {
+      "ayrik": 13,
+      "toplam": 36,
+      "oran": 36.111111111111114,
+      "karar_degisen_set": [
+        "esol",
+        "freesolv",
+        "aqsoldb",
+        "caco2",
+        "bace",
+        "tox21_nrar",
+        "tox21_srmmp"
+      ]
+    },
+    "negatif_kontrol_tam": {
+      "ayrik": 0,
+      "toplam": 36,
+      "oran": 0.0,
+      "karar_degisen_set": [
+        "freesolv",
+        "caco2",
+        "bace",
+        "herg"
+      ]
+    }
+  },
+  "set": [
+    {
+      "etiket": "esol",
+      "gorev": "regresyon",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.4855337412145519,
+              "ustunluk_b": -0.4511756634078473,
+              "delta": -0.03435807780670458,
+              "delta_ga": [
+                -0.11790919560185459,
+                0.04931645660251499
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5371014139474815
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.11214197406427764,
+              "ustunluk_b": 0.10921135035014422,
+              "delta": 0.0029306237141334263,
+              "delta_ga": [
+                -0.08931668164021694,
+                0.09727417573889904
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9639017345063988
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.2785968890170934,
+              "ustunluk_b": 0.2667426941511443,
+              "delta": 0.011854194865949075,
+              "delta_ga": [
+                -0.06355800572720618,
+                0.0874162635582835
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8093114125676684
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.4855337412145519,
+              "ustunluk_b": -0.8426151689142557,
+              "delta": 0.3570814276997038,
+              "delta_ga": [
+                0.15275375935165206,
+                0.6025882318731248
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.06037332066368129
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.11214197406427764,
+              "ustunluk_b": -0.18182817740371143,
+              "delta": 0.2939701514679891,
+              "delta_ga": [
+                0.11788013432655847,
+                0.4894131999279789
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.06349057440668937
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.2785968890170934,
+              "ustunluk_b": 0.15924739725147935,
+              "delta": 0.11934949176561405,
+              "delta_ga": [
+                0.03189547611820479,
+                0.2232021104243926
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.11293032589127282
+            }
+          ],
+          "delta_ayrik": 3,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.4683547023111996,
+              "ustunluk_b": -0.884804012379379,
+              "delta": 0.4164493100681794,
+              "delta_ga": [
+                0.2899851308351144,
+                0.6022050248963446
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.011963427869411696
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.11067666220721092,
+              "ustunluk_b": -0.19435241928216868,
+              "delta": 0.30502908148937957,
+              "delta_ga": [
+                0.21289879760382568,
+                0.4503034093245638
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.019848048361377744
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.27266979158411886,
+              "ustunluk_b": 0.16334772380639392,
+              "delta": 0.10932206777772494,
+              "delta_ga": [
+                0.05810256641181071,
+                0.17195457865619543
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.06318403915237153
+            }
+          ],
+          "delta_ayrik": 3,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.4683547023111996,
+              "ustunluk_b": -0.5019201678231775,
+              "delta": 0.03356546551197792,
+              "delta_ga": [
+                -0.028378753957691183,
+                0.10065143149572008
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5534001390710037
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.11067666220721092,
+              "ustunluk_b": 0.11402681325327949,
+              "delta": -0.0033501510460685613,
+              "delta_ga": [
+                -0.07275850430872047,
+                0.064398414964652
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9580718356880153
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.27266979158411886,
+              "ustunluk_b": 0.2617077649835772,
+              "delta": 0.010962026600541686,
+              "delta_ga": [
+                -0.039612263087316024,
+                0.0620718648335448
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.794329055540643
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        }
+      }
+    },
+    {
+      "etiket": "freesolv",
+      "gorev": "regresyon",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.5305824993208602,
+              "ustunluk_b": -0.6501160484687325,
+              "delta": 0.11953354914787229,
+              "delta_ga": [
+                -0.14134662377843235,
+                0.4294389179253823
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5957638447617024
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.20303487119001634,
+              "ustunluk_b": -0.3525087115563298,
+              "delta": 0.14947384036631345,
+              "delta_ga": [
+                -0.06801930517201894,
+                0.356088625102633
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.3638302131466972
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.05343057679918013,
+              "ustunluk_b": -0.11073754363315158,
+              "delta": 0.1641681204323317,
+              "delta_ga": [
+                0.014733273715753614,
+                0.3327361729589418
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.09866480934820508
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.5305824993208602,
+              "ustunluk_b": -0.5779292813040866,
+              "delta": 0.047346781983226394,
+              "delta_ga": [
+                -0.32818622317070895,
+                0.2815372410018466
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.852977635367873
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.20303487119001634,
+              "ustunluk_b": -0.40159100432105194,
+              "delta": 0.1985561331310356,
+              "delta_ga": [
+                -0.061453506706126405,
+                0.4461644406450977
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.33899449167248835
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.05343057679918013,
+              "ustunluk_b": 0.003661716567128814,
+              "delta": 0.04976886023205132,
+              "delta_ga": [
+                -0.12413343666421026,
+                0.34386490005042214
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7864118893049606
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "XGBoost parmak izi vs XGBoost tanimlayici"
+          ],
+          "karar_degisti": true
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.5903492738947963,
+              "ustunluk_b": -0.566471828633872,
+              "delta": -0.02387744526092428,
+              "delta_ga": [
+                -0.2858405443921886,
+                0.23957640500789837
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9283369078656063
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.2777717913731731,
+              "ustunluk_b": -0.40831281918649154,
+              "delta": 0.13054102781331844,
+              "delta_ga": [
+                -0.07752484096311182,
+                0.2777731334609344
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5018890068444851
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": -0.028653483416985724,
+              "ustunluk_b": -0.04038805859732608,
+              "delta": 0.011734575180340358,
+              "delta_ga": [
+                -0.16140621076310105,
+                0.22262432534336288
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9559506066582564
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.5903492738947963,
+              "ustunluk_b": -0.6743668186754287,
+              "delta": 0.08401754478063239,
+              "delta_ga": [
+                -0.1318625728415163,
+                0.32112068548491474
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7009635684979092
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.2777717913731731,
+              "ustunluk_b": -0.37164859324944055,
+              "delta": 0.09387680187626746,
+              "delta_ga": [
+                -0.08268800288483985,
+                0.2503874344783403
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5864158863108915
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": -0.028653483416985724,
+              "ustunluk_b": -0.0654594605999405,
+              "delta": 0.03680597718295477,
+              "delta_ga": [
+                -0.10466006104568164,
+                0.18929261455500085
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8023022087777004
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        }
+      }
+    },
+    {
+      "etiket": "lipo",
+      "gorev": "regresyon",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.16242998207838738,
+              "ustunluk_b": -0.1625414147156647,
+              "delta": 0.0001114326372773089,
+              "delta_ga": [
+                -0.025965849300838718,
+                0.027891652963587116
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9952747112665441
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.13352023205341512,
+              "ustunluk_b": 0.14627062641002406,
+              "delta": -0.012750394356608935,
+              "delta_ga": [
+                -0.04884147561877804,
+                0.028239988141852496
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5943672721277534
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.2219220894807697,
+              "ustunluk_b": 0.24537735046516937,
+              "delta": -0.02345526098439968,
+              "delta_ga": [
+                -0.057050732344541895,
+                0.009915570472735552
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.3354838809086039
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.16242998207838738,
+              "ustunluk_b": -0.17115567504742524,
+              "delta": 0.008725692969037857,
+              "delta_ga": [
+                -0.02349586799337077,
+                0.040778402080175184
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7252135079827415
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.13352023205341512,
+              "ustunluk_b": 0.17500496939822402,
+              "delta": -0.0414847373448089,
+              "delta_ga": [
+                -0.09296723714358779,
+                0.011515618086034378
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.26851982864343055
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.2219220894807697,
+              "ustunluk_b": 0.2640746155689412,
+              "delta": -0.042152526088171494,
+              "delta_ga": [
+                -0.0824854062263362,
+                -0.0002887496727717196
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.17090250020970943
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.16248569839702603,
+              "ustunluk_b": -0.17035142494698494,
+              "delta": 0.007865726549958901,
+              "delta_ga": [
+                -0.015066192404599055,
+                0.02979048132755567
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6972783412073761
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.13989542923171955,
+              "ustunluk_b": 0.171827401734138,
+              "delta": -0.03193197250241844,
+              "delta_ga": [
+                -0.06621921432957331,
+                0.0021211146244842333
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.23805461109432333
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.23364971997296952,
+              "ustunluk_b": 0.2633422759808381,
+              "delta": -0.029692556007868576,
+              "delta_ga": [
+                -0.05912306451873033,
+                -0.0010735976924606983
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.23406331834119495
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.16248569839702603,
+              "ustunluk_b": -0.1570850461736309,
+              "delta": -0.0054006522233951415,
+              "delta_ga": [
+                -0.02316909635674295,
+                0.011801487032370274
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7303720670538301
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.13989542923171955,
+              "ustunluk_b": 0.13939781254119218,
+              "delta": 0.0004976166905273638,
+              "delta_ga": [
+                -0.026727929828083603,
+                0.027931483501217227
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9807967531334982
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.23364971997296952,
+              "ustunluk_b": 0.23349700386317074,
+              "delta": 0.00015271610979877837,
+              "delta_ga": [
+                -0.023253080127907083,
+                0.02441499821863051
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9939338635077636
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        }
+      }
+    },
+    {
+      "etiket": "aqsoldb",
+      "gorev": "regresyon",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.372387116046201,
+              "ustunluk_b": -0.3683113349367777,
+              "delta": -0.004075781109423304,
+              "delta_ga": [
+                -0.03506695051901698,
+                0.02668839698023903
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7866530129151881
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.15801903137572115,
+              "ustunluk_b": 0.19421744025194562,
+              "delta": -0.03619840887622447,
+              "delta_ga": [
+                -0.07703534646801995,
+                0.008547688183975737
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.24776219943257666
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.32040828241144553,
+              "ustunluk_b": 0.337882198479725,
+              "delta": -0.01747391606827947,
+              "delta_ga": [
+                -0.04722802693654715,
+                0.014359238233974407
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.39993490265107495
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.372387116046201,
+              "ustunluk_b": -0.4689556567092758,
+              "delta": 0.0965685406630748,
+              "delta_ga": [
+                0.030456592877900125,
+                0.22691330187205624
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.1016699821919727
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.15801903137572115,
+              "ustunluk_b": 0.14972920362639272,
+              "delta": 0.008289827749328432,
+              "delta_ga": [
+                -0.07390256228244535,
+                0.1448133690835736
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8863471813928908
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.32040828241144553,
+              "ustunluk_b": 0.3652635448206885,
+              "delta": -0.04485526240924298,
+              "delta_ga": [
+                -0.0849218195613873,
+                0.0009645726524237613
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.0952777887246639
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.37034922549148935,
+              "ustunluk_b": -0.5111899841489304,
+              "delta": 0.140840758657441,
+              "delta_ga": [
+                0.06038658074191709,
+                0.2622733365363516
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.1112076347626823
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.1761182358138334,
+              "ustunluk_b": 0.09646491072120486,
+              "delta": 0.07965332509262854,
+              "delta_ga": [
+                -0.009994181304968191,
+                0.213744309904714
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.41102746990472694
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.3291452404455853,
+              "ustunluk_b": 0.33631278246135865,
+              "delta": -0.007167542015773354,
+              "delta_ga": [
+                -0.04875608776235359,
+                0.04685161752200507
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8642945905779239
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.37034922549148935,
+              "ustunluk_b": -0.3589530580877281,
+              "delta": -0.01139616740376126,
+              "delta_ga": [
+                -0.0353499414775436,
+                0.011656400756630828
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.4923590035487757
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.1761182358138334,
+              "ustunluk_b": 0.18705067510226034,
+              "delta": -0.010932439288426937,
+              "delta_ga": [
+                -0.04063947265413507,
+                0.017488939810339214
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.685833256445448
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.3291452404455853,
+              "ustunluk_b": 0.33987874783559724,
+              "delta": -0.010733507390011943,
+              "delta_ga": [
+                -0.032171179320569385,
+                0.011195532013308043
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5519808788511934
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        }
+      }
+    },
+    {
+      "etiket": "ld50",
+      "gorev": "regresyon",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.04316709821182231,
+              "ustunluk_b": -0.040857210549957404,
+              "delta": -0.0023098876618649067,
+              "delta_ga": [
+                -0.02042768131008404,
+                0.015105007763940538
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8448891443003025
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.15191948507517092,
+              "ustunluk_b": 0.1575925168297196,
+              "delta": -0.005673031754548669,
+              "delta_ga": [
+                -0.02609286897856799,
+                0.015524673291815864
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6532555399475762
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.16439754657253894,
+              "ustunluk_b": 0.16163363545827045,
+              "delta": 0.0027639111142684913,
+              "delta_ga": [
+                -0.013556046229871273,
+                0.019435832425873666
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7765183636105881
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.04316709821182231,
+              "ustunluk_b": -0.03112688192678973,
+              "delta": -0.01204021628503258,
+              "delta_ga": [
+                -0.029547802376646164,
+                0.010058416575568954
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.17538740898337146
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.15191948507517092,
+              "ustunluk_b": 0.16500503140228173,
+              "delta": -0.013085546327110814,
+              "delta_ga": [
+                -0.037388336629603176,
+                0.01633689937872265
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.4773627629659804
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.16439754657253894,
+              "ustunluk_b": 0.17846115493544926,
+              "delta": -0.014063608362910318,
+              "delta_ga": [
+                -0.035290172638656137,
+                0.00906052624250735
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.3298783007921393
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.04201215438088986,
+              "ustunluk_b": -0.03322664627543283,
+              "delta": -0.00878550810545703,
+              "delta_ga": [
+                -0.02248156580315213,
+                0.005165914118814729
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.42351537176961984
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.15475600095244527,
+              "ustunluk_b": 0.15654651955006002,
+              "delta": -0.0017905185976147542,
+              "delta_ga": [
+                -0.02260582990001645,
+                0.02223884325814098
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.91946458204383
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.1630155910154047,
+              "ustunluk_b": 0.17232581243203351,
+              "delta": -0.009310221416628822,
+              "delta_ga": [
+                -0.02582173388733939,
+                0.01045076361649429
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5042171765505713
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.04201215438088986,
+              "ustunluk_b": -0.045652567273410175,
+              "delta": 0.003640412892520317,
+              "delta_ga": [
+                -0.009003591526399101,
+                0.01631076945405453
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7281314293258969
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.15475600095244527,
+              "ustunluk_b": 0.15431111270862458,
+              "delta": 0.00044488824382069025,
+              "delta_ga": [
+                -0.014756767617323219,
+                0.014711409766660806
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.969349975986255
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.1630155910154047,
+              "ustunluk_b": 0.1662783457216152,
+              "delta": -0.0032627547062105133,
+              "delta_ga": [
+                -0.016187541948710193,
+                0.008672796293519637
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7460459088630829
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        }
+      }
+    },
+    {
+      "etiket": "caco2",
+      "gorev": "regresyon",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.06421373408764282,
+              "ustunluk_b": -0.04844082194344569,
+              "delta": -0.015772912144197127,
+              "delta_ga": [
+                -0.048085999030695936,
+                0.015032115246113585
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.4953921638691239
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.03179675959337325,
+              "ustunluk_b": 0.03777078562791276,
+              "delta": -0.0059740260345395105,
+              "delta_ga": [
+                -0.04595473820885303,
+                0.02964964058449248
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8180436312082514
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.06670188194029429,
+              "ustunluk_b": 0.06430417118676418,
+              "delta": 0.0023977107535301107,
+              "delta_ga": [
+                -0.02464768763906111,
+                0.02834109691742136
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.874555295044393
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.06421373408764282,
+              "ustunluk_b": -0.08269288477758396,
+              "delta": 0.018479150689941146,
+              "delta_ga": [
+                -0.02787861723515459,
+                0.0623227486307076
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5912315755092218
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.03179675959337325,
+              "ustunluk_b": 0.03032883094072537,
+              "delta": 0.001467928652647877,
+              "delta_ga": [
+                -0.0442632454276027,
+                0.048257559355760024
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9656528552958804
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.06670188194029429,
+              "ustunluk_b": 0.08517605297552412,
+              "delta": -0.01847417103522983,
+              "delta_ga": [
+                -0.05280835531117689,
+                0.01926917287985885
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.488432178811256
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.056327278015544255,
+              "ustunluk_b": -0.08268053262009245,
+              "delta": 0.026353254604548196,
+              "delta_ga": [
+                -0.00867071628451917,
+                0.05827345010286279
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.3844983700045754
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.034783772610643,
+              "ustunluk_b": 0.042333689834412866,
+              "delta": -0.007549917223769867,
+              "delta_ga": [
+                -0.040246862745162634,
+                0.024542805895837877
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7942375359970586
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.06550302656352924,
+              "ustunluk_b": 0.09329228081778458,
+              "delta": -0.02778925425425534,
+              "delta_ga": [
+                -0.05148933561799186,
+                -0.004581803172013443
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.20070361528363506
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.056327278015544255,
+              "ustunluk_b": -0.06301560963499116,
+              "delta": 0.006688331619446902,
+              "delta_ga": [
+                -0.017351700764675067,
+                0.03059701354759079
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7590914529214441
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.034783772610643,
+              "ustunluk_b": 0.0368579477855709,
+              "delta": -0.002074175174927903,
+              "delta_ga": [
+                -0.030847030826536517,
+                0.02540530796798635
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9326933770600506
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.06550302656352924,
+              "ustunluk_b": 0.07050438617093455,
+              "delta": -0.0050013596074053035,
+              "delta_ga": [
+                -0.025049712488311143,
+                0.01570167952046505
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7629433177531278
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        }
+      }
+    },
+    {
+      "etiket": "bace",
+      "gorev": "siniflandirma",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": 0.012072737690759094,
+              "ustunluk_b": 0.016182278974306363,
+              "delta": -0.0041095412835472685,
+              "delta_ga": [
+                -0.018828389151214594,
+                0.00928835746276704
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6962545263835419
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.00023118975257059305,
+              "ustunluk_b": -0.0002757906393014875,
+              "delta": 4.460088673089444e-05,
+              "delta_ga": [
+                -0.01192340124579486,
+                0.010836621832037239
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9947941692945702
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.005483098279817034,
+              "ustunluk_b": 0.0029916087003362124,
+              "delta": 0.0024914895794808213,
+              "delta_ga": [
+                -0.00940951043313849,
+                0.012438121064317026
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7076193644217287
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": 0.012072737690759094,
+              "ustunluk_b": 0.011932141531015562,
+              "delta": 0.00014059615974353241,
+              "delta_ga": [
+                -0.018757686087685587,
+                0.014315534766922941
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9899723779963351
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.00023118975257059305,
+              "ustunluk_b": 0.008715595640505659,
+              "delta": -0.008946785393076251,
+              "delta_ga": [
+                -0.0217406954420854,
+                0.005279502216551418
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.13646321357611743
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.005483098279817034,
+              "ustunluk_b": 0.012764919761822036,
+              "delta": -0.007281821482005002,
+              "delta_ga": [
+                -0.019655611199597772,
+                0.003451878214129273
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.34558707595378124
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": 0.01412750833253273,
+              "ustunluk_b": 0.012617603187033016,
+              "delta": 0.0015099051454997136,
+              "delta_ga": [
+                -0.012504452928180068,
+                0.011649083774896936
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8921524434212906
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.0002534901959360403,
+              "ustunluk_b": 0.010522805367809912,
+              "delta": -0.010776295563745953,
+              "delta_ga": [
+                -0.019007036114210573,
+                2.149904403381595e-05
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.11573847040229075
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.004237353490076623,
+              "ustunluk_b": 0.013049612744554445,
+              "delta": -0.008812259254477822,
+              "delta_ga": [
+                -0.01685631735826717,
+                -0.00037988194518208
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.1837395596624933
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "SVM (RBF) vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": 0.01412750833253273,
+              "ustunluk_b": 0.019057336190979934,
+              "delta": -0.004929827858447205,
+              "delta_ga": [
+                -0.01451950681980905,
+                0.005150461253486265
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5879284457126879
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.0002534901959360403,
+              "ustunluk_b": 0.005615787334472716,
+              "delta": -0.005869277530408756,
+              "delta_ga": [
+                -0.014776221211039869,
+                0.002052875605560246
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.3734891553689371
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.004237353490076623,
+              "ustunluk_b": 0.005445847161708739,
+              "delta": -0.001208493671632116,
+              "delta_ga": [
+                -0.009686002828967552,
+                0.006170571278827896
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8516812898499425
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "XGBoost parmak izi vs XGBoost tanimlayici"
+          ],
+          "karar_degisti": true
+        }
+      }
+    },
+    {
+      "etiket": "bbbp",
+      "gorev": "siniflandirma",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.010519809013194858,
+              "ustunluk_b": -0.010479250161082043,
+              "delta": -4.055885211281564e-05,
+              "delta_ga": [
+                -0.015020150672821248,
+                0.015185596710862259
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9967548755362715
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.008388990133758678,
+              "ustunluk_b": 0.006347402019438964,
+              "delta": 0.0020415881143197147,
+              "delta_ga": [
+                -0.016056984592291816,
+                0.018823891425573003
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.886952510680168
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.004938768463325305,
+              "ustunluk_b": 0.00035502289834901115,
+              "delta": 0.004583745564976293,
+              "delta_ga": [
+                -0.007608854756669883,
+                0.01700945427965698
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6324487926235205
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.010519809013194858,
+              "ustunluk_b": -0.019728241020829162,
+              "delta": 0.009208432007634304,
+              "delta_ga": [
+                -0.010281471451650611,
+                0.029926728862293132
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5209310785074961
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.008388990133758678,
+              "ustunluk_b": 0.016306892374896464,
+              "delta": -0.007917902241137786,
+              "delta_ga": [
+                -0.027467737820858294,
+                0.015228050486659392
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6139715830693218
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.004938768463325305,
+              "ustunluk_b": 0.018045090964724876,
+              "delta": -0.013106322501399571,
+              "delta_ga": [
+                -0.02813999909879087,
+                0.0003992426939068251
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.17709655430535762
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.010499529587138451,
+              "ustunluk_b": -0.0145685364393559,
+              "delta": 0.004069006852217449,
+              "delta_ga": [
+                -0.01116858462667306,
+                0.01829147421878159
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7629665562355112
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.007368196076598821,
+              "ustunluk_b": 0.009877456493765063,
+              "delta": -0.0025092604171662427,
+              "delta_ga": [
+                -0.015604635678394643,
+                0.014828325890290093
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8814888243517677
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.002646895680837158,
+              "ustunluk_b": 0.016560594451524625,
+              "delta": -0.013913698770687467,
+              "delta_ga": [
+                -0.02430522963222715,
+                -0.0035887130737702532
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.15754368247539224
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.010499529587138451,
+              "ustunluk_b": -0.011445545882810031,
+              "delta": 0.0009460162956715801,
+              "delta_ga": [
+                -0.009067346402684254,
+                0.01076376065691494
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9109587958830295
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.007368196076598821,
+              "ustunluk_b": 0.009430360897229578,
+              "delta": -0.002062164820630757,
+              "delta_ga": [
+                -0.013912493072252424,
+                0.008792526797522609
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8552000054115836
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.002646895680837158,
+              "ustunluk_b": 0.0037114243121187996,
+              "delta": -0.0010645286312816415,
+              "delta_ga": [
+                -0.00903902222194142,
+                0.007366969749976573
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8873346778400262
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        }
+      }
+    },
+    {
+      "etiket": "tox21_nrar",
+      "gorev": "siniflandirma",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": 0.013781208411047663,
+              "ustunluk_b": -0.007414353692040498,
+              "delta": 0.02119556210308816,
+              "delta_ga": [
+                -0.018781637805890195,
+                0.05596301415327107
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.3897690655323412
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.008671489221882111,
+              "ustunluk_b": 0.0038080517068882934,
+              "delta": 0.0048634375149938175,
+              "delta_ga": [
+                -0.02830451762506327,
+                0.036309436136888515
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8295781174256329
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.00132938991282735,
+              "ustunluk_b": -0.008186778729739752,
+              "delta": 0.009516168642567102,
+              "delta_ga": [
+                -0.017793195079848386,
+                0.03389892841855445
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.4951183315539245
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": 0.013781208411047663,
+              "ustunluk_b": -0.028916008626817046,
+              "delta": 0.04269721703786471,
+              "delta_ga": [
+                -0.008663702108674445,
+                0.08394050967699763
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.25987331645921385
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.008671489221882111,
+              "ustunluk_b": 0.04982619983706382,
+              "delta": -0.04115471061518171,
+              "delta_ga": [
+                -0.07446020298097829,
+                -0.009694858380732644
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.05946674858324257
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.00132938991282735,
+              "ustunluk_b": 0.03003934085537663,
+              "delta": -0.02870995094254928,
+              "delta_ga": [
+                -0.05773919800449222,
+                -0.004328839012693549
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.15710992420826297
+            }
+          ],
+          "delta_ayrik": 2,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": 0.0031834273595035822,
+              "ustunluk_b": -0.01309209045317602,
+              "delta": 0.0162755178126796,
+              "delta_ga": [
+                -0.014420107096385176,
+                0.04315867107824428
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5749033673815145
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.0062397704643852026,
+              "ustunluk_b": 0.04410985089132516,
+              "delta": -0.037870080426939956,
+              "delta_ga": [
+                -0.06122029656386537,
+                -0.01199909739980858
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.06181905039601368
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": -0.003428694408456201,
+              "ustunluk_b": 0.021460680963117824,
+              "delta": -0.024889375371574027,
+              "delta_ga": [
+                -0.045104087467427445,
+                -0.007403134932463435
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.1345566009799559
+            }
+          ],
+          "delta_ayrik": 2,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": 0.0031834273595035822,
+              "ustunluk_b": -0.0022015952069159963,
+              "delta": 0.0053850225664195785,
+              "delta_ga": [
+                -0.021090442825996036,
+                0.030146164064752227
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8056724477904862
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.0062397704643852026,
+              "ustunluk_b": 0.022352864722419395,
+              "delta": -0.016113094258034193,
+              "delta_ga": [
+                -0.040393159716074004,
+                0.00751918134899219
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.4072737391426931
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": -0.003428694408456201,
+              "ustunluk_b": 0.00806458689884093,
+              "delta": -0.011493281307297131,
+              "delta_ga": [
+                -0.03231364301336277,
+                0.009267944064423848
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.4720834430328037
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        }
+      }
+    },
+    {
+      "etiket": "tox21_srmmp",
+      "gorev": "siniflandirma",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.054164009422043226,
+              "ustunluk_b": -0.047256078167191885,
+              "delta": -0.0069079312548513405,
+              "delta_ga": [
+                -0.020823940364973727,
+                0.006593774329385113
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5018421809267217
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.012100911674799597,
+              "ustunluk_b": 0.01180452915207809,
+              "delta": 0.00029638252272150625,
+              "delta_ga": [
+                -0.013294884129277576,
+                0.013491042118778752
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9715119712521121
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.022969621355571214,
+              "ustunluk_b": 0.023771612448680403,
+              "delta": -0.0008019910931091889,
+              "delta_ga": [
+                -0.010968127118564541,
+                0.010091749159280915
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8984859894444374
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.054164009422043226,
+              "ustunluk_b": -0.0662212728718699,
+              "delta": 0.012057263449826668,
+              "delta_ga": [
+                -0.0029710626744363896,
+                0.044434557558904623
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.3250795623400728
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.012100911674799597,
+              "ustunluk_b": 0.017864648863525845,
+              "delta": -0.005763737188726248,
+              "delta_ga": [
+                -0.023089546956894157,
+                0.013064448280122112
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6119843476346051
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.022969621355571214,
+              "ustunluk_b": 0.025893043519180637,
+              "delta": -0.002923422163609423,
+              "delta_ga": [
+                -0.018752487599059047,
+                0.012814396281216377
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7858179107326569
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik",
+            "SVM (RBF) vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.050710043794617556,
+              "ustunluk_b": -0.06809155182680875,
+              "delta": 0.01738150803219119,
+              "delta_ga": [
+                0.010832015532228099,
+                0.04580012302668235
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.0813647546625556
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.011952720413438844,
+              "ustunluk_b": 0.016379721178111324,
+              "delta": -0.00442700076467248,
+              "delta_ga": [
+                -0.015106645238669641,
+                0.009199637613161121
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7077291879283918
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.02337061690212581,
+              "ustunluk_b": 0.024026373531270732,
+              "delta": -0.000655756629144924,
+              "delta_ga": [
+                -0.010462617484281414,
+                0.013136181394093477
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9528543503440553
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "Rastgele orman vs Ridge/Lojistik",
+            "SVM (RBF) vs Ridge/Lojistik"
+          ],
+          "karar_degisti": true
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.050710043794617556,
+              "ustunluk_b": -0.04990421487254064,
+              "delta": -0.0008058289220769163,
+              "delta_ga": [
+                -0.010399540139893132,
+                0.008646401290044051
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9279307412609934
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.011952720413438844,
+              "ustunluk_b": 0.017252913670099228,
+              "delta": -0.005300193256660384,
+              "delta_ga": [
+                -0.015356945461520324,
+                0.005632926135821339
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5548182868725763
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.02337061690212581,
+              "ustunluk_b": 0.024168550732607114,
+              "delta": -0.0007979338304813059,
+              "delta_ga": [
+                -0.009032295674652172,
+                0.007264435292335576
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9128234899932662
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        }
+      }
+    },
+    {
+      "etiket": "ames",
+      "gorev": "siniflandirma",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.02289482592925195,
+              "ustunluk_b": -0.020083921468822864,
+              "delta": -0.0028109044604290867,
+              "delta_ga": [
+                -0.010963127126575777,
+                0.005076172143784592
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6449862354418501
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.04296655931698208,
+              "ustunluk_b": 0.04105001473172505,
+              "delta": 0.0019165445852570295,
+              "delta_ga": [
+                -0.0072443457016182515,
+                0.010971194846444956
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7788362865103112
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.03331207265425388,
+              "ustunluk_b": 0.03321000229856057,
+              "delta": 0.00010207035569331085,
+              "delta_ga": [
+                -0.007545913189827541,
+                0.008191387249037603
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9853680826598852
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.02289482592925195,
+              "ustunluk_b": -0.020115596712920937,
+              "delta": -0.0027792292163310132,
+              "delta_ga": [
+                -0.0132229139179831,
+                0.007652754888691951
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7289273682164921
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.04296655931698208,
+              "ustunluk_b": 0.048726946888582645,
+              "delta": -0.005760387571600564,
+              "delta_ga": [
+                -0.01975751676403385,
+                0.011329159299603191
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6185653434485417
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.03331207265425388,
+              "ustunluk_b": 0.03077738957144094,
+              "delta": 0.00253468308281294,
+              "delta_ga": [
+                -0.00959031036217459,
+                0.01570761437670062
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7997851869428666
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.021489373699037407,
+              "ustunluk_b": -0.01818473054312413,
+              "delta": -0.0033046431559132783,
+              "delta_ga": [
+                -0.00996639554650984,
+                0.003284586014986113
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5777565065835287
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.042008287024353566,
+              "ustunluk_b": 0.04578888885751179,
+              "delta": -0.0037806018331582245,
+              "delta_ga": [
+                -0.012373127154544677,
+                0.010139981440250145
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6914175460795375
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.033261037476407226,
+              "ustunluk_b": 0.029634273963228246,
+              "delta": 0.00362676351317898,
+              "delta_ga": [
+                -0.0027118858707100763,
+                0.012733161914828954
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6185355759792054
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.021489373699037407,
+              "ustunluk_b": -0.021840392575306185,
+              "delta": 0.00035101887626877784,
+              "delta_ga": [
+                -0.005166305616012381,
+                0.005879501467760542
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9454276937442435
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": 0.042008287024353566,
+              "ustunluk_b": 0.04105239557686966,
+              "delta": 0.0009558914474839045,
+              "delta_ga": [
+                -0.0056695246261807076,
+                0.007185561455758831
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8631581089808621
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": 0.033261037476407226,
+              "ustunluk_b": 0.03483219797238579,
+              "delta": -0.0015711604959785658,
+              "delta_ga": [
+                -0.0069736723852139556,
+                0.0036751477329379583
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.7060215634594721
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        }
+      }
+    },
+    {
+      "etiket": "herg",
+      "gorev": "siniflandirma",
+      "kosul": {
+        "negatif_kontrol": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.02842831980816448,
+              "ustunluk_b": -0.02314306224458229,
+              "delta": -0.005285257563582189,
+              "delta_ga": [
+                -0.031426715180533776,
+                0.026285114916110172
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6961203462195856
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.00450332621868752,
+              "ustunluk_b": -0.0015063171600652625,
+              "delta": -0.0029970090586222574,
+              "delta_ga": [
+                -0.030972739976790384,
+                0.025583812614311068
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8703970935896286
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": -0.00526772709934824,
+              "ustunluk_b": -0.007479913539888294,
+              "delta": 0.0022121864405400538,
+              "delta_ga": [
+                -0.02050689893012529,
+                0.02334265591282949
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8656445589920938
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "XGBoost parmak izi vs XGBoost tanimlayici"
+          ],
+          "karar_degisti": true
+        },
+        "gercek_esit_guc": {
+          "a_tekrar": 10,
+          "b_tekrar": 10,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.02842831980816448,
+              "ustunluk_b": -0.07164534292053747,
+              "delta": 0.043217023112372986,
+              "delta_ga": [
+                0.016243632575952013,
+                0.09179237364467119
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.05909937675438462
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.00450332621868752,
+              "ustunluk_b": -0.020036158791920566,
+              "delta": 0.015532832573233046,
+              "delta_ga": [
+                -0.017500162189449105,
+                0.05571860205200584
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5718586567424668
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": -0.00526772709934824,
+              "ustunluk_b": 0.0018095696786004866,
+              "delta": -0.0070772967779487266,
+              "delta_ga": [
+                -0.034712489721979725,
+                0.014271469123710636
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6773923319195082
+            }
+          ],
+          "delta_ayrik": 1,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "gercek_yayinlanan": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.025785691026373386,
+              "ustunluk_b": -0.05737671162550765,
+              "delta": 0.03159102059913427,
+              "delta_ga": [
+                0.01199587805519065,
+                0.06946770263600893
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.11592311967759063
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.0030048216893763914,
+              "ustunluk_b": -0.0030082180452541464,
+              "delta": 3.3963558777549106e-06,
+              "delta_ga": [
+                -0.02696894600013137,
+                0.031749688676221105
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.9999046015004839
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": -0.006373820319618267,
+              "ustunluk_b": 0.013075417273165546,
+              "delta": -0.019449237592783813,
+              "delta_ga": [
+                -0.037563910671299494,
+                -0.003563144673031299
+              ],
+              "delta_ayrik": true,
+              "nb_p": 0.2377357923928008
+            }
+          ],
+          "delta_ayrik": 2,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [],
+          "karar_degisti": false
+        },
+        "negatif_kontrol_tam": {
+          "a_tekrar": 20,
+          "b_tekrar": 20,
+          "delta": [
+            {
+              "a": "xgb_fp",
+              "b": "xgb_tanim",
+              "aciklama": "Oznitelik etkisi (ayni model)",
+              "ustunluk_a": -0.025785691026373386,
+              "ustunluk_b": -0.02940656748314351,
+              "delta": 0.0036208764567701238,
+              "delta_ga": [
+                -0.01619248657434044,
+                0.027571198311583583
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.8263720992310348
+            },
+            {
+              "a": "orman_fp",
+              "b": "ridge_fp",
+              "aciklama": "Agac toplulugu vs dogrusal",
+              "ustunluk_a": -0.0030048216893763914,
+              "ustunluk_b": 0.005814518791735823,
+              "delta": -0.008819340481112214,
+              "delta_ga": [
+                -0.030923702445437327,
+                0.00858521810276868
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.6251850970613321
+            },
+            {
+              "a": "svm_fp",
+              "b": "ridge_fp",
+              "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+              "ustunluk_a": -0.006373820319618267,
+              "ustunluk_b": 0.0014755848591840649,
+              "delta": -0.007849405178802333,
+              "delta_ga": [
+                -0.024686227104316356,
+                0.0045086808864386275
+              ],
+              "delta_ayrik": false,
+              "nb_p": 0.5127272401822787
+            }
+          ],
+          "delta_ayrik": 0,
+          "delta_toplam": 3,
+          "karar_degisen_cift": [
+            "XGBoost parmak izi vs XGBoost tanimlayici"
+          ],
+          "karar_degisti": true
+        }
+      }
+    }
+  ],
+  "b": 2000
+}

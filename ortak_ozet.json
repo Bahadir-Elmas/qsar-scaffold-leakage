@@ -1,0 +1,4877 @@
+{
+  "yontem": "ortak iskelet ornekleme",
+  "setler": [
+    {
+      "etiket": "esol",
+      "gorev": "regresyon",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 585,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.4683547023111996,
+          "ustunluk_iskelet": -0.884804012379379,
+          "delta": 0.4164493100681794,
+          "delta_ga": [
+            -0.0030196733835654572,
+            0.6907516110544114
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.6937712844379769,
+          "nb_t": 2.619930268858466,
+          "nb_p": 0.016852229244026483,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.11067666220721092,
+          "ustunluk_iskelet": -0.19435241928216876,
+          "delta": 0.3050290814893797,
+          "delta_ga": [
+            0.012193530449140084,
+            0.47638209358527894
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.4641885631361389,
+          "nb_t": 2.347096960840303,
+          "nb_p": 0.02991039509628415,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.27266979158411886,
+          "ustunluk_iskelet": 0.16334772380639392,
+          "delta": 0.10932206777772494,
+          "delta_ga": [
+            0.004616336245955523,
+            0.22592497766940525
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.22130864142344972,
+          "nb_t": 1.6876828227207281,
+          "nb_p": 0.10781995022213108,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 2,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": -0.27266979158411886,
+          "ustunluk_iskelet": -0.16334772380639392,
+          "delta": -0.10932206777772494,
+          "delta_ga": [
+            -0.22592497766940542,
+            -0.0046163362459561855
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.22130864142344922,
+          "nb_t": -1.6876828227207281,
+          "nb_p": 0.10781995022213108,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.11067666220721092,
+          "ustunluk_iskelet": 0.19435241928216876,
+          "delta": -0.3050290814893797,
+          "delta_ga": [
+            -0.476382093585279,
+            -0.012193530449140165
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.4641885631361388,
+          "nb_t": -2.347096960840303,
+          "nb_p": 0.02991039509628415,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.6594395514192654,
+          "ustunluk_iskelet": -0.8556886682937069,
+          "delta": 0.19624911687444158,
+          "delta_ga": [
+            -0.07457818838660947,
+            0.3716711085639638
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.44624929695057325,
+          "nb_t": 2.1672412868092064,
+          "nb_p": 0.04313016112446687,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.19108484910806572,
+          "ustunluk_iskelet": 0.029115344085671936,
+          "delta": -0.22020019319373765,
+          "delta_ga": [
+            -0.3456110127356843,
+            -0.018333151913872334
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.32727786082181193,
+          "nb_t": -2.3437134715623404,
+          "nb_p": 0.03011995338823451,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.11747854949324035,
+          "ustunluk_iskelet": 0.020750727373940125,
+          "delta": 0.09672782211930023,
+          "delta_ga": [
+            -0.18537721259049578,
+            0.29561160149817617
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.48098881408867195,
+          "nb_t": 0.6437715037632703,
+          "nb_p": 0.527418832012213,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.5736437164198269,
+          "ustunluk_iskelet": -0.7010824757019152,
+          "delta": 0.12743875928208825,
+          "delta_ga": [
+            -0.06905093485311628,
+            0.262526377127346
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.33157731198046225,
+          "nb_t": 1.7532835670290845,
+          "nb_p": 0.09567273526477311,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.16199312937690796,
+          "ustunluk_iskelet": 0.3577001430885626,
+          "delta": -0.19570701371165466,
+          "delta_ga": [
+            -0.3734536723442321,
+            0.026502963554977395
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.3999566358992095,
+          "nb_t": -1.8172063276598487,
+          "nb_p": 0.08499305007670002,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.38676975983514644,
+          "ustunluk_iskelet": -0.6923409444873132,
+          "delta": 0.30557118465216676,
+          "delta_ga": [
+            -0.018727623793324905,
+            0.48747708144903873
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.5062047052423636,
+          "nb_t": 2.795321944782955,
+          "nb_p": 0.0115406520440203,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.08158494247605316,
+          "ustunluk_iskelet": 0.19246306789206585,
+          "delta": -0.11087812541601269,
+          "delta_ga": [
+            -0.2437405091665567,
+            0.04655793454478998
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.29029844371134667,
+          "nb_t": -1.3501746380134705,
+          "nb_p": 0.19282550134481732,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.3901483410773592,
+          "ustunluk_iskelet": 0.18409845118033408,
+          "delta": 0.2060498898970251,
+          "delta_ga": [
+            -0.0606321188053893,
+            0.38055076119083825
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.4411828799962276,
+          "nb_t": 1.5198437113920695,
+          "nb_p": 0.14501691106850664,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.300973924835708,
+          "ustunluk_iskelet": -0.5377347518955212,
+          "delta": 0.23676082705981322,
+          "delta_ga": [
+            -0.01783269044493461,
+            0.39004809973905846
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.4078807901839931,
+          "nb_t": 2.4034779237490485,
+          "nb_p": 0.02661181234808565,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.5487628892120544,
+          "ustunluk_iskelet": -1.0500410875758757,
+          "delta": 0.5012781983638213,
+          "delta_ga": [
+            -0.012045126381738045,
+            0.8243187984185967
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.8363639248003347,
+          "nb_t": 2.577107198655805,
+          "nb_p": 0.018464376890432337,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.08040818690085481,
+          "ustunluk_iskelet": -0.1652370751964968,
+          "delta": 0.08482888829564199,
+          "delta_ga": [
+            -0.028439401879878257,
+            0.14552899372040762
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.17396839560028587,
+          "nb_t": 1.7811741785884436,
+          "nb_p": 0.09087772300776151,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.22815521170045122,
+          "ustunluk_iskelet": -0.1736016919082286,
+          "delta": 0.4017569036086798,
+          "delta_ga": [
+            -0.047369681920354574,
+            0.735519589133859
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.7828892710542136,
+          "nb_t": 1.8000444159685138,
+          "nb_p": 0.08775311274846537,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.46296705421261597,
+          "ustunluk_iskelet": -0.8954348949840837,
+          "delta": 0.4324678407714677,
+          "delta_ga": [
+            -0.004448154583382782,
+            0.7092322168765958
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.7136803714599785,
+          "nb_t": 2.4294953624318882,
+          "nb_p": 0.025206872838424498,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.4683547023111996,
+          "ustunluk_iskelet": 0.884804012379379,
+          "delta": -0.4164493100681794,
+          "delta_ga": [
+            -0.6907516110544115,
+            0.003019673383565401
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.6937712844379769,
+          "nb_t": -2.619930268858466,
+          "nb_p": 0.016852229244026483,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.7769181009125059,
+          "ustunluk_iskelet": 0.8764393956676473,
+          "delta": -0.09952129475514138,
+          "delta_ga": [
+            -0.3107710416357,
+            0.061298144559641554
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.3720691861953416,
+          "nb_t": -0.8359327593979727,
+          "nb_p": 0.4135823278734518,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.08579583499943848,
+          "ustunluk_iskelet": 0.154606192591792,
+          "delta": -0.06881035759235353,
+          "delta_ga": [
+            -0.15563626267741637,
+            0.05783710633504322
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.21347336901245959,
+          "nb_t": -1.1382829182468543,
+          "nb_p": 0.2691524766839626,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.3085633986013061,
+          "ustunluk_iskelet": -0.008364616711731809,
+          "delta": 0.31692801531303794,
+          "delta_ga": [
+            -0.061179368080208414,
+            0.6075146848702987
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.6686940529505071,
+          "nb_t": 1.6148471312055108,
+          "nb_p": 0.12282824043641277,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.38255886731176114,
+          "ustunluk_iskelet": -0.7301978197875869,
+          "delta": 0.34763895247582577,
+          "delta_ga": [
+            -0.00528904261595567,
+            0.5783287930618447
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.5836178356778003,
+          "nb_t": 2.482238095834078,
+          "nb_p": 0.022568907631196105,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.6911222659130672,
+          "ustunluk_iskelet": -0.7218332030758552,
+          "delta": 0.030710937162787943,
+          "delta_ga": [
+            -0.10416830789678369,
+            0.2632451115225876
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.36741341941937133,
+          "nb_t": 0.24996943223720508,
+          "nb_p": 0.8052937822289206,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 3
+    },
+    {
+      "etiket": "freesolv",
+      "gorev": "regresyon",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 382,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.5903492738947963,
+          "ustunluk_iskelet": -0.566471828633872,
+          "delta": -0.02387744526092428,
+          "delta_ga": [
+            -0.4283617384327477,
+            0.25143163742224517
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.6797933758549929,
+          "nb_t": -0.10255372261080682,
+          "nb_p": 0.9193918207201279,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": -0.27777179137317304,
+          "ustunluk_iskelet": -0.40831281918649154,
+          "delta": 0.1305410278133185,
+          "delta_ga": [
+            -0.09270603269978248,
+            0.3958445320976075
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.48855056479739,
+          "nb_t": 0.7085814191720501,
+          "nb_p": 0.4871877861025878,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": -0.028653483416985738,
+          "ustunluk_iskelet": -0.040388058597326026,
+          "delta": 0.011734575180340288,
+          "delta_ga": [
+            -0.1951263220415744,
+            0.30387413948855724
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.49900046153013167,
+          "nb_t": 0.06027159078977708,
+          "nb_p": 0.9525687849054696,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 0,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": 0.028653483416985738,
+          "ustunluk_iskelet": 0.040388058597326026,
+          "delta": -0.011734575180340288,
+          "delta_ga": [
+            -0.3038741394885575,
+            0.19512632204157423
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.4990004615301318,
+          "nb_t": -0.06027159078977708,
+          "nb_p": 0.9525687849054696,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.27777179137317304,
+          "ustunluk_iskelet": 0.40831281918649154,
+          "delta": -0.1305410278133185,
+          "delta_ga": [
+            -0.3958445320976075,
+            0.09270603269978236
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.4885505647973899,
+          "nb_t": -0.7085814191720501,
+          "nb_p": 0.4871877861025878,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.6567705526603089,
+          "ustunluk_iskelet": -0.5362278767044562,
+          "delta": -0.12054267595585277,
+          "delta_ga": [
+            -0.5170981990889372,
+            0.15848442143601313
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.6755826205249503,
+          "nb_t": -0.5754834683142083,
+          "nb_p": 0.5717177787695136,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.06642127876551258,
+          "ustunluk_iskelet": 0.030243951929415813,
+          "delta": -0.0966652306949284,
+          "delta_ga": [
+            -0.24325766057129697,
+            0.036154838555473856
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.2794124991267708,
+          "nb_t": -0.8791348434190455,
+          "nb_p": 0.39031152497533167,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.6511007559485293,
+          "ustunluk_iskelet": 0.5872884565048461,
+          "delta": 0.06381229944368327,
+          "delta_ga": [
+            -0.22169417866624289,
+            0.32690131530221306
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.548595493968456,
+          "nb_t": 0.26343129044180497,
+          "nb_p": 0.7950539192284936,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.45255486870664036,
+          "ustunluk_iskelet": -0.3958515413525394,
+          "delta": -0.05670332735410094,
+          "delta_ga": [
+            -0.40146948266329924,
+            0.40147930869610465
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.8029487913594039,
+          "nb_t": -0.16456950731826522,
+          "nb_p": 0.8710210204521615,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.24911830795618733,
+          "ustunluk_iskelet": 0.36792476058916546,
+          "delta": -0.11880645263297812,
+          "delta_ga": [
+            -0.30788466304862866,
+            0.06234178883594141
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.37022645188457004,
+          "nb_t": -0.8605965320490969,
+          "nb_p": 0.40019015755645676,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.6854240360772946,
+          "ustunluk_iskelet": -0.5766159353017821,
+          "delta": -0.1088081007755125,
+          "delta_ga": [
+            -0.4004024963426436,
+            0.13186710788786232
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.532269604230506,
+          "nb_t": -0.5437707794322454,
+          "nb_p": 0.5929231947391407,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.09507476218249832,
+          "ustunluk_iskelet": -0.010144106667910213,
+          "delta": -0.0849306555145881,
+          "delta_ga": [
+            -0.3549115537065186,
+            0.23607773216341496
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.5909892858699336,
+          "nb_t": -0.3662455789981049,
+          "nb_p": 0.7182283016940839,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.6224472725315435,
+          "ustunluk_iskelet": 0.54690039790752,
+          "delta": 0.07554687462402354,
+          "delta_ga": [
+            -0.12578123361560306,
+            0.3613413862995712
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.48712261991517425,
+          "nb_t": 0.3012657568129695,
+          "nb_p": 0.7664841238693156,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.48120835212362606,
+          "ustunluk_iskelet": -0.4362395999498655,
+          "delta": -0.04496875217376056,
+          "delta_ga": [
+            -0.4124856191972277,
+            0.38259665407961646
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.7950822732768441,
+          "nb_t": -0.12133158019189226,
+          "nb_p": 0.9047024112193285,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.9345423440334821,
+          "ustunluk_iskelet": -0.9445406958909478,
+          "delta": 0.00999835185746567,
+          "delta_ga": [
+            -0.3109951441139749,
+            0.27442553966572913
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.585420683779704,
+          "nb_t": 0.0420696895027443,
+          "nb_p": 0.9668821017086515,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.3441930701386856,
+          "ustunluk_iskelet": -0.37806886725707567,
+          "delta": 0.03387579711839006,
+          "delta_ga": [
+            -0.19110882821164066,
+            0.27601862696357293
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.4671274551752136,
+          "nb_t": 0.19304938067919464,
+          "nb_p": 0.8489689479211509,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.3733289645753562,
+          "ustunluk_iskelet": 0.17897563731835459,
+          "delta": 0.1943533272570016,
+          "delta_ga": [
+            -0.08818044493310233,
+            0.5150373643770811
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.6032178093101834,
+          "nb_t": 0.662157730139157,
+          "nb_p": 0.5158220179120712,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.7303266600798134,
+          "ustunluk_iskelet": -0.8041643605390311,
+          "delta": 0.07383770045921767,
+          "delta_ga": [
+            -0.26499906899228354,
+            0.5394736740348645
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.804472743027148,
+          "nb_t": 0.1966153483886019,
+          "nb_p": 0.8462163837389771,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.5903492738947963,
+          "ustunluk_iskelet": 0.566471828633872,
+          "delta": 0.02387744526092428,
+          "delta_ga": [
+            -0.2514316374222452,
+            0.4283617384327475
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.6797933758549928,
+          "nb_t": 0.10255372261080682,
+          "nb_p": 0.9193918207201279,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 1.307871308608838,
+          "ustunluk_iskelet": 1.1235163332093026,
+          "delta": 0.1843549753995355,
+          "delta_ga": [
+            -0.10606684957239895,
+            0.6280225637693391
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.734089413341738,
+          "nb_t": 0.6904121918199189,
+          "nb_p": 0.49828302216624476,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.20421568395366857,
+          "ustunluk_iskelet": 0.14037633535191676,
+          "delta": 0.0638393486017518,
+          "delta_ga": [
+            -0.2096659211039513,
+            0.47869334119695534
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.6883592623009066,
+          "nb_t": 0.23848584907941026,
+          "nb_p": 0.8140575493093225,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.7175220347140419,
+          "ustunluk_iskelet": 0.5570445045754304,
+          "delta": 0.16047753013861144,
+          "delta_ga": [
+            -0.15828675948275223,
+            0.4806620281345969
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.6389487876173492,
+          "nb_t": 0.5796878048899496,
+          "nb_p": 0.5689359325493908,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.38613358994112773,
+          "ustunluk_iskelet": -0.42609549328195523,
+          "delta": 0.0399619033408275,
+          "delta_ga": [
+            -0.2986319970107827,
+            0.4768806513173685
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.7755126483281511,
+          "nb_t": 0.11927494289417033,
+          "nb_p": 0.9063096449018,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -1.1036556246551696,
+          "ustunluk_iskelet": -0.9831399978573854,
+          "delta": -0.12051562679778427,
+          "delta_ga": [
+            -0.49950482876151525,
+            0.31607470307683844
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.8155795318383536,
+          "nb_t": -0.3097397904166605,
+          "nb_p": 0.760130287347863,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 0
+    },
+    {
+      "etiket": "lipo",
+      "gorev": "regresyon",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 2412,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.16248569839702603,
+          "ustunluk_iskelet": -0.1703514249469849,
+          "delta": 0.007865726549958874,
+          "delta_ga": [
+            -0.019117522171566915,
+            0.0362584958385867
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05537601801015361,
+          "nb_t": 0.45959316018391705,
+          "nb_p": 0.651023528110783,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.13989542923171955,
+          "ustunluk_iskelet": 0.17182740173413796,
+          "delta": -0.031931972502418415,
+          "delta_ga": [
+            -0.07021107262056162,
+            0.007697962085290607
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07790903470585223,
+          "nb_t": -1.2157569508535295,
+          "nb_p": 0.23896784113645866,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.23364971997296952,
+          "ustunluk_iskelet": 0.26334227598083804,
+          "delta": -0.02969255600786852,
+          "delta_ga": [
+            -0.06549808612432395,
+            0.007611161654949479
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07310924777927343,
+          "nb_t": -1.205012310480601,
+          "nb_p": 0.24299346597045843,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 0,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": -0.23364971997296952,
+          "ustunluk_iskelet": -0.26334227598083804,
+          "delta": 0.02969255600786852,
+          "delta_ga": [
+            -0.007611161654949522,
+            0.06549808612432395
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07310924777927347,
+          "nb_t": 1.205012310480601,
+          "nb_p": 0.24299346597045843,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.13989542923171955,
+          "ustunluk_iskelet": -0.17182740173413796,
+          "delta": 0.031931972502418415,
+          "delta_ga": [
+            -0.007697962085290668,
+            0.07021107262056157
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07790903470585224,
+          "nb_t": 1.2157569508535295,
+          "nb_p": 0.23896784113645866,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.3292571074385947,
+          "ustunluk_iskelet": -0.3765344985103249,
+          "delta": 0.04727739107173018,
+          "delta_ga": [
+            0.006762872654878638,
+            0.08478623450784886
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.07802336185297022,
+          "nb_t": 2.1065082815755964,
+          "nb_p": 0.048682449566128584,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.1667714090415687,
+          "ustunluk_iskelet": -0.20618307356334,
+          "delta": 0.039411664521771306,
+          "delta_ga": [
+            0.0016372721552281118,
+            0.0758161141439516
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.07417884198872349,
+          "nb_t": 1.574404783260185,
+          "nb_p": 0.1318984348484698,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": -0.11742163358951066,
+          "ustunluk_iskelet": -0.13691495523076055,
+          "delta": 0.019493321641249894,
+          "delta_ga": [
+            -0.018587480588736854,
+            0.057255671534143036
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0758431521228799,
+          "nb_t": 0.7526809017723504,
+          "nb_p": 0.46086625255093133,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.3195888676396044,
+          "ustunluk_iskelet": -0.4237850449320028,
+          "delta": 0.10419617729239838,
+          "delta_ga": [
+            0.01473610621501697,
+            0.25595749925202094
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.24122139303700396,
+          "nb_t": 1.6838770416184148,
+          "nb_p": 0.10856350600910826,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.09375429074124994,
+          "ustunluk_iskelet": 0.09151487424670005,
+          "delta": 0.002239416494549895,
+          "delta_ga": [
+            -0.021799686263360357,
+            0.025887656324414164
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04768734258777452,
+          "nb_t": 0.13856326320518322,
+          "nb_p": 0.8912533382615326,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.09560738746562526,
+          "ustunluk_iskelet": -0.11319222252948688,
+          "delta": 0.017584835063861617,
+          "delta_ga": [
+            -0.008315078892347038,
+            0.04387177638757443
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05218685527992147,
+          "nb_t": 1.207351447226986,
+          "nb_p": 0.24211271784928176,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.0668783109314008,
+          "ustunluk_iskelet": 0.057159202417498035,
+          "delta": 0.009719108513902765,
+          "delta_ga": [
+            -0.0071070996949700255,
+            0.025799177255260358
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.032906276950230386,
+          "nb_t": 1.0401286378610424,
+          "nb_p": 0.31133591161428203,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.11622808638345886,
+          "ustunluk_iskelet": 0.12642732075007745,
+          "delta": -0.010199234366618598,
+          "delta_ga": [
+            -0.03146611933540469,
+            0.010504177918775132
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04197029725417982,
+          "nb_t": -0.6517460809114847,
+          "nb_p": 0.5223714003092046,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.08593914766663488,
+          "ustunluk_iskelet": -0.1604427689511648,
+          "delta": 0.07450362128452992,
+          "delta_ga": [
+            -0.004369434089661625,
+            0.22063755580859826
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.22500698989825987,
+          "nb_t": 1.4800870178235972,
+          "nb_p": 0.1552414146089418,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.18936167820687516,
+          "ustunluk_iskelet": -0.2047070967761869,
+          "delta": 0.015345418569311736,
+          "delta_ga": [
+            -0.014304539589453796,
+            0.04302278647447291
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05732732606392671,
+          "nb_t": 0.7617427627429123,
+          "nb_p": 0.4555656511080954,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.026875979809849154,
+          "ustunluk_iskelet": -0.034355671829202,
+          "delta": 0.007479692019352849,
+          "delta_ga": [
+            -0.009017955840512421,
+            0.024113655736468655
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03313161157698108,
+          "nb_t": 0.6714203408160359,
+          "nb_p": 0.5100343303448713,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.022473795642208895,
+          "ustunluk_iskelet": 0.03491244650337742,
+          "delta": -0.012438650861168528,
+          "delta_ga": [
+            -0.040868316504131766,
+            0.015003431909899497
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.055871748414031266,
+          "nb_t": -0.6146844958096437,
+          "nb_p": 0.5460546751779951,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.17969343840788482,
+          "ustunluk_iskelet": -0.25195764319786484,
+          "delta": 0.07226420478998002,
+          "delta_ga": [
+            -0.009989047021097102,
+            0.2235447397826978
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.23353378680379488,
+          "nb_t": 1.229581991561737,
+          "nb_p": 0.23386313965347355,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.16248569839702603,
+          "ustunluk_iskelet": 0.1703514249469849,
+          "delta": -0.007865726549958874,
+          "delta_ga": [
+            -0.03625849583858673,
+            0.019117522171566915
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05537601801015364,
+          "nb_t": -0.45959316018391705,
+          "nb_p": 0.651023528110783,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.2118354738490841,
+          "ustunluk_iskelet": 0.23961954327956433,
+          "delta": -0.02778406943048023,
+          "delta_ga": [
+            -0.06098197310689794,
+            0.0029248095479168035
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06390678265481474,
+          "nb_t": -1.664467450235861,
+          "nb_p": 0.11242414253689782,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.009668239798990364,
+          "ustunluk_iskelet": -0.04725054642167793,
+          "delta": 0.056918786220668295,
+          "delta_ga": [
+            -0.015770498665732623,
+            0.19408131926463143
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.20985181793036406,
+          "nb_t": 1.2289783378837849,
+          "nb_p": 0.23408427407067328,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.04934977545205805,
+          "ustunluk_iskelet": 0.06926811833257943,
+          "delta": -0.019918342880521377,
+          "delta_ga": [
+            -0.04361240717280824,
+            0.003002200091942444
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04661460726475068,
+          "nb_t": -1.0715135266549276,
+          "nb_p": 0.2973612717469505,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.15281745859803567,
+          "ustunluk_iskelet": -0.21760197136866286,
+          "delta": 0.06478451277062719,
+          "delta_ga": [
+            -0.013918855998879287,
+            0.20814912692284768
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.22206798292172697,
+          "nb_t": 1.222062143070844,
+          "nb_p": 0.2366292926356999,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.20216723405009374,
+          "ustunluk_iskelet": -0.2868700897012423,
+          "delta": 0.08470285565114855,
+          "delta_ga": [
+            0.0006347518094904775,
+            0.2364159619092014
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.23578121009971093,
+          "nb_t": 1.556764313330988,
+          "nb_p": 0.1360269685832423,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 4
+    },
+    {
+      "etiket": "aqsoldb",
+      "gorev": "regresyon",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 4700,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.3703492254914894,
+          "ustunluk_iskelet": -0.5111899841489305,
+          "delta": 0.14084075865744106,
+          "delta_ga": [
+            0.0185633612402868,
+            0.31879482894172617
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.3002314677014394,
+          "nb_t": 1.6470124071750447,
+          "nb_p": 0.11599526081446722,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.1761182358138334,
+          "ustunluk_iskelet": 0.09646491072120487,
+          "delta": 0.07965332509262853,
+          "delta_ga": [
+            -0.061711017343823005,
+            0.2708027720621167
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.33251378940593973,
+          "nb_t": 0.7605643852709997,
+          "nb_p": 0.45625282233443454,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.32914524044558535,
+          "ustunluk_iskelet": 0.33631278246135865,
+          "delta": -0.007167542015773298,
+          "delta_ga": [
+            -0.06960647674846575,
+            0.06841433593858666
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.1380208126870524,
+          "nb_t": -0.15532048313975708,
+          "nb_p": 0.8782068851331104,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 1,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": -0.32914524044558535,
+          "ustunluk_iskelet": -0.33631278246135865,
+          "delta": 0.007167542015773298,
+          "delta_ga": [
+            -0.06841433593858667,
+            0.06960647674846572
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.1380208126870524,
+          "nb_t": 0.15532048313975708,
+          "nb_p": 0.8782068851331104,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.1761182358138334,
+          "ustunluk_iskelet": -0.09646491072120487,
+          "delta": -0.07965332509262853,
+          "delta_ga": [
+            -0.27080277206211684,
+            0.06171101734382299
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.33251378940593984,
+          "nb_t": -0.7605643852709997,
+          "nb_p": 0.45625282233443454,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.5864683006675693,
+          "ustunluk_iskelet": -0.743788011979891,
+          "delta": 0.1573197113123217,
+          "delta_ga": [
+            0.06719736143109589,
+            0.2497465986494304
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.18254923721833452,
+          "nb_t": 3.620377722790781,
+          "nb_p": 0.0018219663481458777,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.21611907517607992,
+          "ustunluk_iskelet": -0.23259802783096067,
+          "delta": 0.016478952654880752,
+          "delta_ga": [
+            -0.0853401067985291,
+            0.09045168399619301
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.17579179079472212,
+          "nb_t": 0.2787165128473263,
+          "nb_p": 0.7834732840618216,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": -0.15283654653967513,
+          "ustunluk_iskelet": -0.16234039894470792,
+          "delta": 0.009503852405032792,
+          "delta_ga": [
+            -0.059811373476928505,
+            0.0845728878561222
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.1443842613330507,
+          "nb_t": 0.2509333992144133,
+          "nb_p": 0.804559308266687,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.34637150891998403,
+          "ustunluk_iskelet": -0.507252152771547,
+          "delta": 0.16088064385156298,
+          "delta_ga": [
+            0.0695129722863174,
+            0.26092998847562565
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.19141701618930823,
+          "nb_t": 2.0855403761574087,
+          "nb_p": 0.0507450846757978,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.15302700463175195,
+          "ustunluk_iskelet": 0.2398478717401537,
+          "delta": -0.08682086710840176,
+          "delta_ga": [
+            -0.20774315759122017,
+            0.010251858784786095
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.21799501637600627,
+          "nb_t": -1.3565857441777405,
+          "nb_p": 0.1908142620427612,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.257323060221984,
+          "ustunluk_iskelet": -0.40747522951853243,
+          "delta": 0.15015216929654845,
+          "delta_ga": [
+            0.03614060949860557,
+            0.3004588627585775
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.26431825325997194,
+          "nb_t": 2.0932621294992404,
+          "nb_p": 0.049976460275456686,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.1130261652695054,
+          "ustunluk_iskelet": 0.10371475463039792,
+          "delta": 0.009311410639107481,
+          "delta_ga": [
+            -0.022043893685082378,
+            0.03766932229670627
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05971321598178865,
+          "nb_t": 0.5182301409287954,
+          "nb_p": 0.6102802335127904,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.17630869390591014,
+          "ustunluk_iskelet": 0.1739723835166507,
+          "delta": 0.0023363103892594383,
+          "delta_ga": [
+            -0.06992785599862528,
+            0.1297935063867526
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.19972136238537788,
+          "nb_t": 0.03498918651149842,
+          "nb_p": 0.9724533451445434,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.017226268474398666,
+          "ustunluk_iskelet": -0.17093937031018835,
+          "delta": 0.15371310183578968,
+          "delta_ga": [
+            0.04139426822821307,
+            0.29049250595439524
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.24909823772618217,
+          "nb_t": 1.5724556774289264,
+          "nb_p": 0.13234938655384593,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.41035006485373593,
+          "ustunluk_iskelet": -0.6473231012586862,
+          "delta": 0.23697303640495027,
+          "delta_ga": [
+            0.03832416142338863,
+            0.500581679060966
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.46225751763757733,
+          "nb_t": 1.8191244215210394,
+          "nb_p": 0.08468933189622009,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.04000083936224652,
+          "ustunluk_iskelet": -0.13613311710975587,
+          "delta": 0.09613227774750935,
+          "delta_ga": [
+            0.013033059447121454,
+            0.19419511893880026
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.1811620594916788,
+          "nb_t": 1.9012482584681354,
+          "nb_p": 0.07254597213986655,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.023281689274158246,
+          "ustunluk_iskelet": -0.06587548822350303,
+          "delta": 0.08915717749766128,
+          "delta_ga": [
+            -0.04824637557509711,
+            0.3312400697696568
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.3794864453447539,
+          "nb_t": 0.7146358193739688,
+          "nb_p": 0.483522846609444,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.17025327310615057,
+          "ustunluk_iskelet": -0.4107872420503421,
+          "delta": 0.24053396894419155,
+          "delta_ga": [
+            0.051811069742887364,
+            0.4878743999670992
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.43606333022421184,
+          "nb_t": 1.5498474322899027,
+          "nb_p": 0.13767493927651656,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.3703492254914894,
+          "ustunluk_iskelet": 0.5111899841489305,
+          "delta": -0.14084075865744106,
+          "delta_ga": [
+            -0.3187948289417263,
+            -0.0185633612402869
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.3002314677014394,
+          "nb_t": -1.6470124071750447,
+          "nb_p": 0.11599526081446722,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.4336317541278942,
+          "ustunluk_iskelet": 0.5814476130351833,
+          "delta": -0.14781585890728915,
+          "delta_ga": [
+            -0.21561331381713128,
+            -0.0649648578222131
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.15064845599491816,
+          "nb_t": -6.832795003896485,
+          "nb_p": 1.6033011207799124e-06,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.2400967917475853,
+          "ustunluk_iskelet": 0.23653585920834405,
+          "delta": 0.0035609325392412516,
+          "delta_ga": [
+            -0.07756633189664623,
+            0.10784477289205965
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.18541110478870587,
+          "nb_t": 0.054140207954786315,
+          "nb_p": 0.9573886852208172,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.06328252863640477,
+          "ustunluk_iskelet": 0.0702576288862528,
+          "delta": -0.006975100249848029,
+          "delta_ga": [
+            -0.09560600647206893,
+            0.14890322108296417
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.2445092275550331,
+          "nb_t": -0.0862662818153909,
+          "nb_p": 0.9321573628748712,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.13025243374390405,
+          "ustunluk_iskelet": -0.27465412494058616,
+          "delta": 0.1444016911966821,
+          "delta_ga": [
+            0.0204836575963672,
+            0.3053104165125241
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.2848267589161569,
+          "nb_t": 1.2948462629913404,
+          "nb_p": 0.21088804986325685,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.19353496238030882,
+          "ustunluk_iskelet": -0.34491175382683903,
+          "delta": 0.1513767914465302,
+          "delta_ga": [
+            0.053957105391347224,
+            0.25807864870004066
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.20412154330869342,
+          "nb_t": 2.232586581874491,
+          "nb_p": 0.03780650829221963,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 11
+    },
+    {
+      "etiket": "ld50",
+      "gorev": "regresyon",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 3606,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.04201215438088988,
+          "ustunluk_iskelet": -0.03322664627543281,
+          "delta": -0.008785508105457071,
+          "delta_ga": [
+            -0.029130159696702844,
+            0.01071685324504096
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0398470129417438,
+          "nb_t": -0.7882985783089773,
+          "nb_p": 0.44024725119441305,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.1547560009524453,
+          "ustunluk_iskelet": 0.15654651955006002,
+          "delta": -0.0017905185976147264,
+          "delta_ga": [
+            -0.03174694853741877,
+            0.03672785899947312
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06847480753689189,
+          "nb_t": -0.10367899353627393,
+          "nb_p": 0.9185106590477795,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.1630155910154047,
+          "ustunluk_iskelet": 0.17232581243203343,
+          "delta": -0.009310221416628739,
+          "delta_ga": [
+            -0.03131715128156509,
+            0.018273639545580606
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.049590790827145695,
+          "nb_t": -0.7469695492843451,
+          "nb_p": 0.4642260855207715,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 0,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": -0.1630155910154047,
+          "ustunluk_iskelet": -0.17232581243203343,
+          "delta": 0.009310221416628739,
+          "delta_ga": [
+            -0.018273639545580606,
+            0.03131715128156508
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04959079082714568,
+          "nb_t": 0.7469695492843451,
+          "nb_p": 0.4642260855207715,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.1547560009524453,
+          "ustunluk_iskelet": -0.15654651955006002,
+          "delta": 0.0017905185976147264,
+          "delta_ga": [
+            -0.036727858999473124,
+            0.031746948537418766
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06847480753689189,
+          "nb_t": 0.10367899353627393,
+          "nb_p": 0.9185106590477795,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.18995312814937196,
+          "ustunluk_iskelet": -0.19345910753382126,
+          "delta": 0.003505979384449298,
+          "delta_ga": [
+            -0.033201087413305644,
+            0.03289655243280596
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06609763984611161,
+          "nb_t": 0.2336889710307789,
+          "nb_p": 0.8177258506581865,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.1479409737684821,
+          "ustunluk_iskelet": -0.16023246125838847,
+          "delta": 0.012291487489906383,
+          "delta_ga": [
+            -0.03002144831421369,
+            0.042735279943955116
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07275672825816881,
+          "nb_t": 0.7420489260050066,
+          "nb_p": 0.46713253542084043,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": -0.08914084422701649,
+          "ustunluk_iskelet": -0.09879829352065168,
+          "delta": 0.009657449293635198,
+          "delta_ga": [
+            -0.012968551189486834,
+            0.030412980939591903
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.043381532129078734,
+          "nb_t": 0.7011049364861665,
+          "nb_p": 0.49173585399133474,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.14761200405402422,
+          "ustunluk_iskelet": -0.1522747744215222,
+          "delta": 0.004662770367497987,
+          "delta_ga": [
+            -0.025385777344985875,
+            0.03351352220962286
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.058899299554608736,
+          "nb_t": 0.27301349245707446,
+          "nb_p": 0.7877882007554873,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.008259590062959416,
+          "ustunluk_iskelet": 0.01577929288197346,
+          "delta": -0.007519702819014044,
+          "delta_ga": [
+            -0.02383642597344701,
+            0.00792711392909511
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03176353990254212,
+          "nb_t": -0.8022120958787118,
+          "nb_p": 0.4323503011305483,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.02693753713396726,
+          "ustunluk_iskelet": -0.021133295101787786,
+          "delta": -0.005804242032179472,
+          "delta_ga": [
+            -0.023258090945958133,
+            0.009163219239471372
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03242131018542951,
+          "nb_t": -0.6942653044037647,
+          "nb_p": 0.495918000818122,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.015074617246922616,
+          "ustunluk_iskelet": 0.012093351173645022,
+          "delta": 0.002981266073277594,
+          "delta_ga": [
+            -0.017773134662857903,
+            0.019593792935642722
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.037366927598500625,
+          "nb_t": 0.3541693425691863,
+          "nb_p": 0.7271121420956144,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.0738747467883882,
+          "ustunluk_iskelet": 0.07352751891138179,
+          "delta": 0.00034722787700640356,
+          "delta_ga": [
+            -0.017257167313359738,
+            0.02508208625845237
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.042339253571812105,
+          "nb_t": 0.020252636983292657,
+          "nb_p": 0.9840530138252118,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.015403586961380455,
+          "ustunluk_iskelet": 0.02005103801051123,
+          "delta": -0.004647451049130776,
+          "delta_ga": [
+            -0.02850959233271102,
+            0.026787530356202214
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.055297122688913236,
+          "nb_t": -0.29116772052299245,
+          "nb_p": 0.7740778230782632,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.03519712719692668,
+          "ustunluk_iskelet": -0.03691258798376125,
+          "delta": 0.0017154607868345717,
+          "delta_ga": [
+            -0.01676438246532851,
+            0.017640197341315958
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.034404579806644464,
+          "nb_t": 0.1476930743713354,
+          "nb_p": 0.8841410635148236,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.006815027183963202,
+          "ustunluk_iskelet": -0.0036859417083284383,
+          "delta": 0.01050096889229164,
+          "delta_ga": [
+            -0.00571768777860211,
+            0.022677106189389097
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.028394793967991206,
+          "nb_t": 1.4849655219872526,
+          "nb_p": 0.15395575393886882,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.06561515672542878,
+          "ustunluk_iskelet": 0.05774822602940834,
+          "delta": 0.007866930696020444,
+          "delta_ga": [
+            -0.017108426724320402,
+            0.040559622817946187
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05766804954226659,
+          "nb_t": 0.3628870752961997,
+          "nb_p": 0.720694908810176,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.00714399689842104,
+          "ustunluk_iskelet": 0.0042717451285377685,
+          "delta": 0.002872251769883272,
+          "delta_ga": [
+            -0.023683766641867027,
+            0.04087832231176572
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06456208895363275,
+          "nb_t": 0.15402941979054036,
+          "nb_p": 0.8792108319811184,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.04201215438088988,
+          "ustunluk_iskelet": 0.03322664627543281,
+          "delta": 0.008785508105457071,
+          "delta_ga": [
+            -0.010716853245040963,
+            0.029130159696702834
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.039847012941743795,
+          "nb_t": 0.7882985783089773,
+          "nb_p": 0.44024725119441305,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.10081228392235546,
+          "ustunluk_iskelet": 0.09466081401316957,
+          "delta": 0.006151469909185886,
+          "delta_ga": [
+            -0.016996808510295842,
+            0.037758282510409004
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.054755091020704846,
+          "nb_t": 0.33773973969764987,
+          "nb_p": 0.7392622387806828,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.04234112409534772,
+          "ustunluk_iskelet": 0.041184333112299014,
+          "delta": 0.0011567909830487028,
+          "delta_ga": [
+            -0.02303219739141146,
+            0.03927280398235685
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06230500137376831,
+          "nb_t": 0.07344153652669522,
+          "nb_p": 0.9422224288373169,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.05880012954146559,
+          "ustunluk_iskelet": 0.06143416773773678,
+          "delta": -0.002634038196271192,
+          "delta_ga": [
+            -0.027068000906516444,
+            0.03247928108731338
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05954728199382982,
+          "nb_t": -0.12207479079545236,
+          "nb_p": 0.9041217057667298,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.0003289697144578385,
+          "ustunluk_iskelet": 0.007957686836866207,
+          "delta": -0.007628717122408368,
+          "delta_ga": [
+            -0.036977927691964216,
+            0.039466901885737996
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07644482957770221,
+          "nb_t": -0.39273185266070637,
+          "nb_p": 0.698888830834944,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.05847115982700775,
+          "ustunluk_iskelet": -0.05347648090087056,
+          "delta": -0.00499467892613719,
+          "delta_ga": [
+            -0.030804572945605478,
+            0.023547230875455544
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05435180382106102,
+          "nb_t": -0.32429600480909687,
+          "nb_p": 0.7492569777650332,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 0
+    },
+    {
+      "etiket": "caco2",
+      "gorev": "regresyon",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 474,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.056327278015544234,
+          "ustunluk_iskelet": -0.08268053262009245,
+          "delta": 0.026353254604548217,
+          "delta_ga": [
+            -0.02466375289998625,
+            0.06814524258349726
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.09280899548348351,
+          "nb_t": 0.8806257610266329,
+          "nb_p": 0.38952406034961146,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.03478377261064301,
+          "ustunluk_iskelet": 0.04233368983441287,
+          "delta": -0.00754991722376986,
+          "delta_ga": [
+            -0.04872820742421314,
+            0.032166168193334475
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08089437561754761,
+          "nb_t": -0.3075229051050926,
+          "nb_p": 0.7617908421139137,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.06550302656352924,
+          "ustunluk_iskelet": 0.0932922808177846,
+          "delta": -0.027789254254255352,
+          "delta_ga": [
+            -0.057738743420653084,
+            0.0012814220792201224
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.059020165499873205,
+          "nb_t": -1.4672324540878634,
+          "nb_p": 0.15867125105661745,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 0,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": -0.06550302656352924,
+          "ustunluk_iskelet": -0.0932922808177846,
+          "delta": 0.027789254254255352,
+          "delta_ga": [
+            -0.0012814220792201456,
+            0.05773874342065308
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.059020165499873226,
+          "nb_t": 1.4672324540878634,
+          "nb_p": 0.15867125105661745,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.03478377261064301,
+          "ustunluk_iskelet": -0.04233368983441287,
+          "delta": 0.00754991722376986,
+          "delta_ga": [
+            -0.03216616819333451,
+            0.0487282074242131
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08089437561754761,
+          "nb_t": 0.3075229051050926,
+          "nb_p": 0.7617908421139137,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.10163131188318335,
+          "ustunluk_iskelet": -0.14082271971768937,
+          "delta": 0.03919140783450602,
+          "delta_ga": [
+            -0.008347380814662655,
+            0.08592377927840715
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.09427116009306981,
+          "nb_t": 1.4138149116019298,
+          "nb_p": 0.17359256768213593,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.045304033867639114,
+          "ustunluk_iskelet": -0.05814218709759689,
+          "delta": 0.012838153229957773,
+          "delta_ga": [
+            -0.02103002734320443,
+            0.0480277414697477
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06905776881295213,
+          "nb_t": 0.6599596084093299,
+          "nb_p": 0.5172008899597106,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.4390363120749394,
+          "ustunluk_iskelet": 0.5478259515161523,
+          "delta": -0.1087896394412129,
+          "delta_ga": [
+            -0.23099308621641518,
+            0.0010266809084328728
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.23201976712484806,
+          "nb_t": -1.5635397678038754,
+          "nb_p": 0.13442867500042102,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.028124690637937037,
+          "ustunluk_iskelet": -0.06918982732730794,
+          "delta": 0.0410651366893709,
+          "delta_ga": [
+            -0.01837384394895039,
+            0.10193682805595752
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.12031067200490791,
+          "nb_t": 1.0274037328810968,
+          "nb_p": 0.3171333065243161,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.030719253952886237,
+          "ustunluk_iskelet": 0.0509585909833717,
+          "delta": -0.020239337030485464,
+          "delta_ga": [
+            -0.047586217139236005,
+            0.005197523969406288
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05278374110864229,
+          "nb_t": -1.1294733989067371,
+          "nb_p": 0.27275678076944443,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.0361282853196541,
+          "ustunluk_iskelet": -0.04753043889990475,
+          "delta": 0.011402153580250651,
+          "delta_ga": [
+            -0.0324364520271082,
+            0.04635638351257642
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07879283553968462,
+          "nb_t": 0.47179895320039705,
+          "nb_p": 0.6424432565613435,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.020198992695890133,
+          "ustunluk_iskelet": 0.03515009372018769,
+          "delta": -0.014951101024297555,
+          "delta_ga": [
+            -0.03747179544115299,
+            0.009604276865452729
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.047076072306605724,
+          "nb_t": -0.8702920281124273,
+          "nb_p": 0.39500353895386275,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.5045393386384687,
+          "ustunluk_iskelet": 0.6411182323339369,
+          "delta": -0.13657889369546827,
+          "delta_ga": [
+            -0.2539837863053208,
+            -0.030895829111727367
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.22308795719359345,
+          "nb_t": -2.0310186071399134,
+          "nb_p": 0.056483127532459446,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.0373783359255922,
+          "ustunluk_iskelet": 0.02410245349047662,
+          "delta": 0.013275882435115578,
+          "delta_ga": [
+            -0.03998972990634981,
+            0.06582400920734355
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.10581373911369335,
+          "nb_t": 0.33675625768825074,
+          "nb_p": 0.739991821977281,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.06684753927254035,
+          "ustunluk_iskelet": -0.09848902988327644,
+          "delta": 0.031641490610736095,
+          "delta_ga": [
+            -0.023115970008340283,
+            0.07684270675538277
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.09995867676372305,
+          "nb_t": 0.9773854586345126,
+          "nb_p": 0.34065977359833144,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.0105202612569961,
+          "ustunluk_iskelet": -0.015808497263184014,
+          "delta": 0.005288236006187915,
+          "delta_ga": [
+            -0.01450087218564537,
+            0.027147317892675712
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04164819007832108,
+          "nb_t": 0.331118549435449,
+          "nb_p": 0.7441789419076477,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.47382008468558245,
+          "ustunluk_iskelet": 0.5901596413505652,
+          "delta": -0.11633955666498275,
+          "delta_ga": [
+            -0.2378076886126319,
+            -0.002353097969446122
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.23545459064318577,
+          "nb_t": -1.4625097030971723,
+          "nb_p": 0.1599468345930245,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.006659081972705971,
+          "ustunluk_iskelet": -0.02685613749289508,
+          "delta": 0.03351521946560105,
+          "delta_ga": [
+            -0.02450947564178073,
+            0.09244979332344151
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.11695926896522224,
+          "nb_t": 0.7064570302741731,
+          "nb_p": 0.4884775856807505,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.056327278015544234,
+          "ustunluk_iskelet": 0.08268053262009245,
+          "delta": -0.026353254604548217,
+          "delta_ga": [
+            -0.06814524258349731,
+            0.02466375289998619
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.09280899548348351,
+          "nb_t": -0.8806257610266329,
+          "nb_p": 0.38952406034961146,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.5406676239581227,
+          "ustunluk_iskelet": 0.6886486712338417,
+          "delta": -0.14798104727571892,
+          "delta_ga": [
+            -0.2667198166728708,
+            -0.03998868493417509
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.22673113173869572,
+          "nb_t": -2.118299260948731,
+          "nb_p": 0.04755622632917766,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.07350662124524629,
+          "ustunluk_iskelet": 0.07163289239038137,
+          "delta": 0.00187372885486492,
+          "delta_ga": [
+            -0.04640808286418867,
+            0.05604977091692696
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.10245785378111563,
+          "nb_t": 0.048252829897333344,
+          "nb_p": 0.9620183599670441,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.48434034594257847,
+          "ustunluk_iskelet": 0.6059681386137492,
+          "delta": -0.12162779267117074,
+          "delta_ga": [
+            -0.23967061611286125,
+            -0.014422103425728462
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.22524851268713278,
+          "nb_t": -1.6849903632550105,
+          "nb_p": 0.10834553826884287,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.01717934322970207,
+          "ustunluk_iskelet": -0.011047640229711064,
+          "delta": 0.028226983459413133,
+          "delta_ga": [
+            -0.03086413130494053,
+            0.08370323992892319
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.11456737123386372,
+          "nb_t": 0.6128080464522808,
+          "nb_p": 0.5472689204850721,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.4671610027128764,
+          "ustunluk_iskelet": -0.6170157788434601,
+          "delta": 0.14985477613058373,
+          "delta_ga": [
+            0.044137474927490115,
+            0.26738835764727725
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.22325088271978713,
+          "nb_t": 2.1290838865075234,
+          "nb_p": 0.04654688821890931,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 5
+    },
+    {
+      "etiket": "bace",
+      "gorev": "siniflandirma",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 675,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": 0.01412750833253273,
+          "ustunluk_iskelet": 0.012617603187033016,
+          "delta": 0.0015099051454997136,
+          "delta_ga": [
+            -0.01712943853050434,
+            0.01670533379297644
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03383477232348078,
+          "nb_t": 0.1379521993479624,
+          "nb_p": 0.8917297119868498,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": -0.0002534901959360403,
+          "ustunluk_iskelet": 0.010522805367809912,
+          "delta": -0.010776295563745953,
+          "delta_ga": [
+            -0.023679483086216667,
+            0.004172054013541283
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.02785153709975795,
+          "nb_t": -1.5942539357033914,
+          "nb_p": 0.12737891332969958,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.004237353490076623,
+          "ustunluk_iskelet": 0.013049612744554445,
+          "delta": -0.008812259254477822,
+          "delta_ga": [
+            -0.020524854217050994,
+            0.002533265878567844
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.023058120095618837,
+          "nb_t": -1.3774350913927536,
+          "nb_p": 0.18438876871528354,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 0,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": -0.004237353490076623,
+          "ustunluk_iskelet": -0.013049612744554445,
+          "delta": 0.008812259254477822,
+          "delta_ga": [
+            -0.0025332658785678502,
+            0.020524854217050983
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.023058120095618834,
+          "nb_t": 1.3774350913927536,
+          "nb_p": 0.18438876871528354,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.0002534901959360403,
+          "ustunluk_iskelet": -0.010522805367809912,
+          "delta": 0.010776295563745953,
+          "delta_ga": [
+            -0.004172054013541304,
+            0.023679483086216663
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.02785153709975797,
+          "nb_t": 1.5942539357033914,
+          "nb_p": 0.12737891332969958,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": 0.010972771562044736,
+          "ustunluk_iskelet": 0.0050345739535426984,
+          "delta": 0.005938197608502038,
+          "delta_ga": [
+            -0.013353112091908998,
+            0.0213546374684674
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.034707749560376394,
+          "nb_t": 0.5044905916501341,
+          "nb_p": 0.6197172699563166,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.0031547367704879924,
+          "ustunluk_iskelet": -0.007583029233490318,
+          "delta": 0.004428292463002326,
+          "delta_ga": [
+            -0.004854853237555015,
+            0.014828252345750114
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.01968310558330513,
+          "nb_t": 0.7823277590492095,
+          "nb_p": 0.4436633844567908,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.018982448776720375,
+          "ustunluk_iskelet": 0.021080596459726642,
+          "delta": -0.0020981476830062677,
+          "delta_ga": [
+            -0.024425415573788245,
+            0.015903462622929885
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.040328878196718126,
+          "nb_t": -0.1901875070433422,
+          "nb_p": 0.8511794652493438,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.00607307979256716,
+          "ustunluk_iskelet": 0.028732547480553407,
+          "delta": -0.022659467687986247,
+          "delta_ga": [
+            -0.05383283767470137,
+            -0.0075837296379130045
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.04624910803678837,
+          "nb_t": -1.587852836235557,
+          "nb_p": 0.128821982054737,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.004490843686012663,
+          "ustunluk_iskelet": 0.002526807376744533,
+          "delta": 0.00196403630926813,
+          "delta_ga": [
+            -0.010428497541498669,
+            0.012575899779949233
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.023004397321447902,
+          "nb_t": 0.33439966843384195,
+          "nb_p": 0.7417410544769454,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": 0.015210125052121359,
+          "ustunluk_iskelet": 0.018084186698097145,
+          "delta": -0.0028740616459757857,
+          "delta_ga": [
+            -0.02046601899749297,
+            0.011590458765073945
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03205647776256691,
+          "nb_t": -0.28201244457329716,
+          "nb_p": 0.7809828426673728,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.0010826167195886304,
+          "ustunluk_iskelet": 0.005466583511064127,
+          "delta": -0.004383966791475497,
+          "delta_ga": [
+            -0.015660842777891378,
+            0.006463185478278729
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.022124028256170106,
+          "nb_t": -0.671195051323895,
+          "nb_p": 0.5101746644228659,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.023219802266796995,
+          "ustunluk_iskelet": 0.03413020920428109,
+          "delta": -0.010910406937484091,
+          "delta_ga": [
+            -0.035070129022025276,
+            0.009303627853822157
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04437375687584744,
+          "nb_t": -0.8514120278670971,
+          "nb_p": 0.4051440327841147,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.010310433282643782,
+          "ustunluk_iskelet": 0.04178216022510785,
+          "delta": -0.031471726942464064,
+          "delta_ga": [
+            -0.06177984141141819,
+            -0.016890825146987882
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.044889016264430315,
+          "nb_t": -2.442417729675264,
+          "nb_p": 0.02453510803291026,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": 0.010719281366108696,
+          "ustunluk_iskelet": 0.01555737932135261,
+          "delta": -0.004838097955243915,
+          "delta_ga": [
+            -0.02219111657945301,
+            0.011313992983427114
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03350510956288012,
+          "nb_t": -0.4868514169457881,
+          "nb_p": 0.63193255343174,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.0034082269664240327,
+          "ustunluk_iskelet": 0.002939776134319594,
+          "delta": -0.006348003100743627,
+          "delta_ga": [
+            -0.01636896570445403,
+            0.004756885997160071
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0211258517016141,
+          "nb_t": -0.9508019639388083,
+          "nb_p": 0.3536440501452327,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.018728958580784334,
+          "ustunluk_iskelet": 0.031603401827536556,
+          "delta": -0.012874443246752222,
+          "delta_ga": [
+            -0.036339939152369535,
+            0.007892109790417653
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04423204894278719,
+          "nb_t": -0.9923977061903486,
+          "nb_p": 0.3334747671395033,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.0058195895966311195,
+          "ustunluk_iskelet": 0.03925535284836332,
+          "delta": -0.0334357632517322,
+          "delta_ga": [
+            -0.0645894495420421,
+            -0.01863910289453515
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.045950346647506954,
+          "nb_t": -2.6067516463645077,
+          "nb_p": 0.017333597533571873,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.01412750833253273,
+          "ustunluk_iskelet": -0.012617603187033016,
+          "delta": -0.0015099051454997136,
+          "delta_ga": [
+            -0.016705333792976444,
+            0.01712943853050433
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03383477232348077,
+          "nb_t": -0.1379521993479624,
+          "nb_p": 0.8917297119868498,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.008009677214675636,
+          "ustunluk_iskelet": 0.016046022506183942,
+          "delta": -0.008036345291508306,
+          "delta_ga": [
+            -0.03495294437267858,
+            0.018853744319205095
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05380668869188368,
+          "nb_t": -0.6006854159202389,
+          "nb_p": 0.5551480829617625,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.0048996917694775766,
+          "ustunluk_iskelet": 0.023697973527010707,
+          "delta": -0.028597665296488283,
+          "delta_ga": [
+            -0.05837407367763602,
+            -0.010859187873448974
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.04751488580418705,
+          "nb_t": -1.5545217757994094,
+          "nb_p": 0.1365594498763778,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.022137185547208366,
+          "ustunluk_iskelet": 0.02866362569321696,
+          "delta": -0.0065264401460085955,
+          "delta_ga": [
+            -0.0325829773342433,
+            0.014575006297571805
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0471579836318151,
+          "nb_t": -0.47455103465356663,
+          "nb_p": 0.6405156796487695,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.009227816563055153,
+          "ustunluk_iskelet": 0.03631557671404372,
+          "delta": -0.02708776015098857,
+          "delta_ga": [
+            -0.057208281125588664,
+            -0.012481616408473372
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.04472666471711529,
+          "nb_t": -1.9004277809087655,
+          "nb_p": 0.07265926789604987,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.012909368984153213,
+          "ustunluk_iskelet": 0.007651951020826764,
+          "delta": -0.020561320004979976,
+          "delta_ga": [
+            -0.05453875053751555,
+            0.00036001178237809035
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05489876231989364,
+          "nb_t": -1.1890889697798976,
+          "nb_p": 0.24905376987209765,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 5
+    },
+    {
+      "etiket": "bbbp",
+      "gorev": "siniflandirma",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 1123,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.010499529587138451,
+          "ustunluk_iskelet": -0.0145685364393559,
+          "delta": 0.004069006852217449,
+          "delta_ga": [
+            -0.018286045271895847,
+            0.026976867908325704
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04526291318022155,
+          "nb_t": 0.265446631715834,
+          "nb_p": 0.7935241627443527,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.007368196076598821,
+          "ustunluk_iskelet": 0.009877456493765063,
+          "delta": -0.0025092604171662427,
+          "delta_ga": [
+            -0.023298825962486135,
+            0.018729958039491915
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04202878400197805,
+          "nb_t": -0.14081228798996157,
+          "nb_p": 0.889500408171271,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.002646895680837158,
+          "ustunluk_iskelet": 0.016560594451524625,
+          "delta": -0.013913698770687467,
+          "delta_ga": [
+            -0.02818225155507583,
+            -0.001342483849739902
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.02683976770533593,
+          "nb_t": -1.4138066642901137,
+          "nb_p": 0.17359495614964535,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 1,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": -0.002646895680837158,
+          "ustunluk_iskelet": -0.016560594451524625,
+          "delta": 0.013913698770687467,
+          "delta_ga": [
+            0.0013424838497399006,
+            0.02818225155507583
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.02683976770533593,
+          "nb_t": 1.4138066642901137,
+          "nb_p": 0.17359495614964535,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.007368196076598821,
+          "ustunluk_iskelet": -0.009877456493765063,
+          "delta": 0.0025092604171662427,
+          "delta_ga": [
+            -0.01872995803949192,
+            0.02329882596248612
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04202878400197804,
+          "nb_t": 0.14081228798996157,
+          "nb_p": 0.889500408171271,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.01918436437515881,
+          "ustunluk_iskelet": -0.024264470930342407,
+          "delta": 0.005080106555183598,
+          "delta_ga": [
+            -0.017932875334461477,
+            0.027366778503101784
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.045299653837563264,
+          "nb_t": 0.33291570074208193,
+          "nb_p": 0.7428433046406488,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.008684834788020356,
+          "ustunluk_iskelet": -0.009695934490986508,
+          "delta": 0.001011099702966152,
+          "delta_ga": [
+            -0.012482199579430257,
+            0.013940405994579325
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.02642260557400958,
+          "nb_t": 0.10747422167557752,
+          "nb_p": 0.9155395482402329,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.046745725585831635,
+          "ustunluk_iskelet": 0.05426678461423038,
+          "delta": -0.007521059028398745,
+          "delta_ga": [
+            -0.027087686953845683,
+            0.020616454248096727
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04770414120194241,
+          "nb_t": -0.6477432533944922,
+          "nb_p": 0.5249015949211896,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.001000582384230786,
+          "ustunluk_iskelet": -0.00207752314253139,
+          "delta": 0.003078105526762176,
+          "delta_ga": [
+            -0.03267370768770539,
+            0.021128522306779203
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05380222999448459,
+          "nb_t": 0.15032369460274847,
+          "nb_p": 0.8820936098001034,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.0047213003957616625,
+          "ustunluk_iskelet": 0.0066831379577595605,
+          "delta": -0.011404438353521222,
+          "delta_ga": [
+            -0.029094776368608875,
+            0.0037901038419105057
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03288488021051938,
+          "nb_t": -1.004089457097478,
+          "nb_p": 0.3279526408443156,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.01653746869432165,
+          "ustunluk_iskelet": -0.007703876478817784,
+          "delta": -0.008833592215503864,
+          "delta_ga": [
+            -0.029785379046267192,
+            0.01057008113526816
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04035546018153535,
+          "nb_t": -0.6085221321778939,
+          "nb_p": 0.5500477285964548,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.006037939107183199,
+          "ustunluk_iskelet": 0.0068646599605381164,
+          "delta": -0.012902599067721315,
+          "delta_ga": [
+            -0.02983811832270187,
+            0.0017470918361986527
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03158521015890052,
+          "nb_t": -1.4936046235976335,
+          "nb_p": 0.1517004960010387,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.04939262126666879,
+          "ustunluk_iskelet": 0.07082737906575501,
+          "delta": -0.02143475779908622,
+          "delta_ga": [
+            -0.04503809079600918,
+            0.008569415342700773
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05360750613870995,
+          "nb_t": -1.3432805736187012,
+          "nb_p": 0.19500698846492928,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.003647478065067944,
+          "ustunluk_iskelet": 0.014483071308993234,
+          "delta": -0.01083559324392529,
+          "delta_ga": [
+            -0.04516694582345054,
+            0.0053699299691069855
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05053687579255752,
+          "nb_t": -0.6069809508118528,
+          "nb_p": 0.55104879959189,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.011816168298559988,
+          "ustunluk_iskelet": -0.014387014436577344,
+          "delta": 0.002570846138017356,
+          "delta_ga": [
+            -0.021922488244510315,
+            0.025978153517665404
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04790064176217572,
+          "nb_t": 0.14204819767883586,
+          "nb_p": 0.888537365993645,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.001316638711421536,
+          "ustunluk_iskelet": 0.0001815220027785558,
+          "delta": -0.0014981607142000918,
+          "delta_ga": [
+            -0.018579608390993513,
+            0.01690478715261128
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03548439554360479,
+          "nb_t": -0.1050843796811164,
+          "nb_p": 0.9174103006160444,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.05411392166243045,
+          "ustunluk_iskelet": 0.06414424110799546,
+          "delta": -0.010030319445565011,
+          "delta_ga": [
+            -0.03486302835435723,
+            0.02188641181601922
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05674944017037645,
+          "nb_t": -0.5232491876402212,
+          "nb_p": 0.6068501520805616,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.008368778460829607,
+          "ustunluk_iskelet": 0.0077999333512336734,
+          "delta": 0.000568845109595934,
+          "delta_ga": [
+            -0.03467743403072885,
+            0.01745305979477433
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05213049382550318,
+          "nb_t": 0.031089593186978397,
+          "nb_p": 0.9755223516725019,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.010499529587138451,
+          "ustunluk_iskelet": 0.0145685364393559,
+          "delta": -0.004069006852217449,
+          "delta_ga": [
+            -0.02697686790832573,
+            0.018286045271895836
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04526291318022156,
+          "nb_t": -0.265446631715834,
+          "nb_p": 0.7935241627443527,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.06593008996099044,
+          "ustunluk_iskelet": 0.0785312555445728,
+          "delta": -0.01260116558358236,
+          "delta_ga": [
+            -0.04086112446666423,
+            0.02298996588487382
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06385109035153805,
+          "nb_t": -0.7159080206739338,
+          "nb_p": 0.48275479892769013,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.020184946759389595,
+          "ustunluk_iskelet": 0.022186947787811016,
+          "delta": -0.0020020010284214212,
+          "delta_ga": [
+            -0.03458665513914214,
+            0.01179357332306421
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04638022846220635,
+          "nb_t": -0.142515856130095,
+          "nb_p": 0.888173004727208,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.05543056037385198,
+          "ustunluk_iskelet": 0.06396271910521688,
+          "delta": -0.008532158731364897,
+          "delta_ga": [
+            -0.027928057348713873,
+            0.019588457672722485
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04751651502143636,
+          "nb_t": -0.5773443702124499,
+          "nb_p": 0.5704856303175664,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.009685417172251142,
+          "ustunluk_iskelet": 0.0076184113484551175,
+          "delta": 0.0020670058237960247,
+          "delta_ga": [
+            -0.03066326697415147,
+            0.020653883906350517
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05131715088050198,
+          "nb_t": 0.10885195131352939,
+          "nb_p": 0.9144612996242504,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.04574514320160085,
+          "ustunluk_iskelet": -0.05634430775676178,
+          "delta": 0.010599164555160932,
+          "delta_ga": [
+            -0.031804405333546434,
+            0.03023385019839198
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06203825553193841,
+          "nb_t": 0.5673705011426323,
+          "nb_p": 0.5771054943542816,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 1
+    },
+    {
+      "etiket": "tox21_nrar",
+      "gorev": "siniflandirma",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 3855,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": 0.0031834273595035822,
+          "ustunluk_iskelet": -0.01309209045317602,
+          "delta": 0.0162755178126796,
+          "delta_ga": [
+            -0.023339928532962094,
+            0.05325857130916002
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07659849984212211,
+          "nb_t": 0.5319871506389394,
+          "nb_p": 0.6009008236055274,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.0062397704643852026,
+          "ustunluk_iskelet": 0.04410985089132516,
+          "delta": -0.037870080426939956,
+          "delta_ga": [
+            -0.07601120545234337,
+            -0.0050511394271052605
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.0709600660252381,
+          "nb_t": -1.9678229449181264,
+          "nb_p": 0.06385857044515347,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": -0.003428694408456201,
+          "ustunluk_iskelet": 0.021460680963117824,
+          "delta": -0.024889375371574027,
+          "delta_ga": [
+            -0.05743008613738702,
+            -0.0016955500920103482
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.05573453604537667,
+          "nb_t": -1.7897641334517083,
+          "nb_p": 0.08944356909396253,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 2,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": 0.003428694408456201,
+          "ustunluk_iskelet": -0.021460680963117824,
+          "delta": 0.024889375371574027,
+          "delta_ga": [
+            0.0016955500920103066,
+            0.05743008613738702
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.05573453604537671,
+          "nb_t": 1.7897641334517083,
+          "nb_p": 0.08944356909396253,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.0062397704643852026,
+          "ustunluk_iskelet": -0.04410985089132516,
+          "delta": 0.037870080426939956,
+          "delta_ga": [
+            0.005051139427105245,
+            0.07601120545234336
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.0709600660252381,
+          "nb_t": 1.9678229449181264,
+          "nb_p": 0.06385857044515347,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.007867024550036749,
+          "ustunluk_iskelet": -0.03612303183730581,
+          "delta": 0.02825600728726906,
+          "delta_ga": [
+            -0.014833072130167149,
+            0.07313231436152245
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0879653864916896,
+          "nb_t": 0.9436585926721811,
+          "nb_p": 0.3571900441367576,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.011050451909540331,
+          "ustunluk_iskelet": -0.02303094138412979,
+          "delta": 0.011980489474589458,
+          "delta_ga": [
+            -0.011991228031349124,
+            0.038133059649215095
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05012428768056422,
+          "nb_t": 0.9728692896130642,
+          "nb_p": 0.3428420782478155,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.06729297727644054,
+          "ustunluk_iskelet": 0.05896063198325463,
+          "delta": 0.008332345293185911,
+          "delta_ga": [
+            -0.02115533212338856,
+            0.04954474720365835
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0707000793270469,
+          "nb_t": 0.38841695766816686,
+          "nb_p": 0.7020254989055302,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.010275573126328829,
+          "ustunluk_iskelet": -0.02269548509236948,
+          "delta": 0.012419911966040652,
+          "delta_ga": [
+            -0.01897801245526278,
+            0.05899442457405497
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07797243702931775,
+          "nb_t": 0.6201886552891256,
+          "nb_p": 0.5425012915407796,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.009668464872841403,
+          "ustunluk_iskelet": -0.022649169928207334,
+          "delta": 0.012980705055365931,
+          "delta_ga": [
+            -0.011371944608943054,
+            0.035652476215168045
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.047024420824111096,
+          "nb_t": 0.9170305750170193,
+          "nb_p": 0.3706207433434644,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.011295718958492951,
+          "ustunluk_iskelet": -0.014662350874187985,
+          "delta": 0.003366631915695034,
+          "delta_ga": [
+            -0.03469169467533786,
+            0.03214815704433682
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06683985171967469,
+          "nb_t": 0.1422539671221534,
+          "nb_p": 0.8883770441102905,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.014479146317996534,
+          "ustunluk_iskelet": -0.0015702604210119653,
+          "delta": -0.012908885896984568,
+          "delta_ga": [
+            -0.04253228181820609,
+            0.012142771164169413
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0546750529823755,
+          "nb_t": -0.8414688590799559,
+          "nb_p": 0.41055156372717955,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.06386428286798432,
+          "ustunluk_iskelet": 0.08042131294637248,
+          "delta": -0.016557030078388157,
+          "delta_ga": [
+            -0.05534845850600831,
+            0.024277225869749022
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07962568437575733,
+          "nb_t": -0.5936958832731914,
+          "nb_p": 0.5597180483479444,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.013704267534785031,
+          "ustunluk_iskelet": -0.0012348041292516599,
+          "delta": -0.01246946340553337,
+          "delta_ga": [
+            -0.045879125923603235,
+            0.024658031286382304
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07053715720998555,
+          "nb_t": -0.7120483796002544,
+          "nb_p": 0.4850871329522133,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.0016272540856515471,
+          "ustunluk_iskelet": 0.00798681905401935,
+          "delta": -0.009614073139670897,
+          "delta_ga": [
+            -0.04892092175542999,
+            0.02129197136907671
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0702128931245067,
+          "nb_t": -0.42483937440140473,
+          "nb_p": 0.6757260882982679,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.00481068144515513,
+          "ustunluk_iskelet": 0.02107890950719537,
+          "delta": -0.025889590952350498,
+          "delta_ga": [
+            -0.06375657564034198,
+            0.008015728600396791
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07177230424073877,
+          "nb_t": -1.3773528903878527,
+          "nb_p": 0.184413758210399,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.07353274774082572,
+          "ustunluk_iskelet": 0.10307048287457979,
+          "delta": -0.029537735133754073,
+          "delta_ga": [
+            -0.07086932216408914,
+            0.0175321157920825
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08840143795617164,
+          "nb_t": -0.9385569749398541,
+          "nb_p": 0.3597372667144337,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.004035802661943627,
+          "ustunluk_iskelet": 0.021414365798955677,
+          "delta": -0.025450168460899304,
+          "delta_ga": [
+            -0.06327265629389782,
+            0.014936413761053192
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07820907005495101,
+          "nb_t": -1.1184608311534499,
+          "nb_p": 0.27731244293217383,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.0031834273595035822,
+          "ustunluk_iskelet": 0.01309209045317602,
+          "delta": -0.0162755178126796,
+          "delta_ga": [
+            -0.05325857130916002,
+            0.023339928532962073
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0765984998421221,
+          "nb_t": -0.5319871506389394,
+          "nb_p": 0.6009008236055274,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.07516000182647728,
+          "ustunluk_iskelet": 0.09508366382056044,
+          "delta": -0.01992366199408316,
+          "delta_ga": [
+            -0.0604470857762791,
+            0.03723562837926153
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.09768271415554064,
+          "nb_t": -0.5205649516973966,
+          "nb_p": 0.6086834363694089,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.00240854857629208,
+          "ustunluk_iskelet": 0.013427546744936325,
+          "delta": -0.015836095321228406,
+          "delta_ga": [
+            -0.04525541112243835,
+            0.02268616855686568
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06794157967930403,
+          "nb_t": -0.5909806191240734,
+          "nb_p": 0.5614986737300051,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.07834342918598086,
+          "ustunluk_iskelet": 0.08199157336738441,
+          "delta": -0.003648144181403551,
+          "delta_ga": [
+            -0.040163476939160135,
+            0.03966825003434296
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0798317269735031,
+          "nb_t": -0.1437284507710201,
+          "nb_p": 0.8872283691701622,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.0007748787832115023,
+          "ustunluk_iskelet": 0.00033545629176030546,
+          "delta": 0.0004394224914511968,
+          "delta_ga": [
+            -0.02501056477320166,
+            0.034887509888091174
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.059898074661292836,
+          "nb_t": 0.02132658524304406,
+          "nb_p": 0.9832075153371358,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.07756855040276937,
+          "ustunluk_iskelet": -0.08165611707562412,
+          "delta": 0.004087566672854745,
+          "delta_ga": [
+            -0.03979568349852185,
+            0.049131172369554915
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08892685586807676,
+          "nb_t": 0.13581121322124098,
+          "nb_p": 0.8933991159101105,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 2
+    },
+    {
+      "etiket": "tox21_srmmp",
+      "gorev": "siniflandirma",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 3132,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.050710043794617556,
+          "ustunluk_iskelet": -0.06809155182680875,
+          "delta": 0.01738150803219119,
+          "delta_ga": [
+            0.0007372542679594309,
+            0.05103334511742816
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.050296090849468726,
+          "nb_t": 1.5747974754153473,
+          "nb_p": 0.13180773607859525,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.011952720413438844,
+          "ustunluk_iskelet": 0.016379721178111324,
+          "delta": -0.00442700076467248,
+          "delta_ga": [
+            -0.024395103268657937,
+            0.013496764657611909
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03789186792626985,
+          "nb_t": -0.3966842979596229,
+          "nb_p": 0.6960205066180711,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.02337061690212581,
+          "ustunluk_iskelet": 0.024026373531270732,
+          "delta": -0.000655756629144924,
+          "delta_ga": [
+            -0.020906472788844405,
+            0.015208431161061128
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03611490394990553,
+          "nb_t": -0.06399853500264127,
+          "nb_p": 0.9496399254664951,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 1,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": -0.02337061690212581,
+          "ustunluk_iskelet": -0.024026373531270732,
+          "delta": 0.000655756629144924,
+          "delta_ga": [
+            -0.015208431161061131,
+            0.020906472788844367
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0361149039499055,
+          "nb_t": 0.06399853500264127,
+          "nb_p": 0.9496399254664951,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.011952720413438844,
+          "ustunluk_iskelet": -0.016379721178111324,
+          "delta": 0.00442700076467248,
+          "delta_ga": [
+            -0.013496764657611926,
+            0.02439510326865792
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03789186792626985,
+          "nb_t": 0.3966842979596229,
+          "nb_p": 0.6960205066180711,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.06423329551943469,
+          "ustunluk_iskelet": -0.08930177084530705,
+          "delta": 0.025068475325872364,
+          "delta_ga": [
+            0.007116852152962031,
+            0.05148582359755923
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.0443689714445972,
+          "nb_t": 2.547054297934962,
+          "nb_p": 0.01968162261687207,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.013523251724817126,
+          "ustunluk_iskelet": -0.021210219018498296,
+          "delta": 0.007686967293681169,
+          "delta_ga": [
+            -0.01442614793531751,
+            0.022347943615653097
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.036774091550970604,
+          "nb_t": 0.6825786153002155,
+          "nb_p": 0.5031111609088289,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.0763968871380283,
+          "ustunluk_iskelet": 0.11054234017096584,
+          "delta": -0.03414545303293755,
+          "delta_ga": [
+            -0.05495463928996595,
+            -0.004192341658340193
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.05076229763162576,
+          "nb_t": -2.2884541348295495,
+          "nb_p": 0.033740839344565315,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.0345378212364737,
+          "ustunluk_iskelet": -0.049251320545697495,
+          "delta": 0.014713499309223797,
+          "delta_ga": [
+            -0.005642710667812711,
+            0.0384934466324008
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04413615730021351,
+          "nb_t": 1.179188583115609,
+          "nb_p": 0.25287893871453965,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.011417896488686963,
+          "ustunluk_iskelet": 0.007646652353159411,
+          "delta": 0.003771244135527552,
+          "delta_ga": [
+            -0.009893185238892424,
+            0.016304714232949175
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.026197899471841597,
+          "nb_t": 0.4879539170644725,
+          "nb_p": 0.6311658229183709,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.04086267861730887,
+          "ustunluk_iskelet": -0.06527539731403628,
+          "delta": 0.024412718696727412,
+          "delta_ga": [
+            0.00472837371593614,
+            0.05169813513283083
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.04696976141689469,
+          "nb_t": 2.9359550523163724,
+          "nb_p": 0.008480469139530999,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.009847365177308682,
+          "ustunluk_iskelet": 0.0028161545127724395,
+          "delta": 0.007031210664536242,
+          "delta_ga": [
+            -0.008462321411461379,
+            0.017355179705199446
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.025817501116660826,
+          "nb_t": 0.8334170455638907,
+          "nb_p": 0.41496428552775994,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.09976750404015408,
+          "ustunluk_iskelet": 0.1345687137022366,
+          "delta": -0.03480120966208253,
+          "delta_ga": [
+            -0.06460151183259054,
+            0.004143344563364376
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06874485639595491,
+          "nb_t": -1.6968578805293606,
+          "nb_p": 0.10604525633412797,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.011167204334347891,
+          "ustunluk_iskelet": -0.025224947014426763,
+          "delta": 0.014057742680078871,
+          "delta_ga": [
+            0.00019951988224208302,
+            0.03302994260139803
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.03283042271915595,
+          "nb_t": 1.3462945925386354,
+          "nb_p": 0.1940508685930443,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.05228057510599584,
+          "ustunluk_iskelet": -0.07292204966719573,
+          "delta": 0.020641474561199892,
+          "delta_ga": [
+            0.0034346245788759748,
+            0.044549400001400064
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.04111477542252409,
+          "nb_t": 1.9418363888964048,
+          "nb_p": 0.06713293275675081,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.0015705313113782815,
+          "ustunluk_iskelet": -0.004830497840386971,
+          "delta": 0.0032599665290086897,
+          "delta_ga": [
+            -0.016070797235051042,
+            0.016361116895950455
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.032431914131001494,
+          "nb_t": 0.29684305912807213,
+          "nb_p": 0.769807050925191,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.08834960755146713,
+          "ustunluk_iskelet": 0.12692206134907716,
+          "delta": -0.038572453797610026,
+          "delta_ga": [
+            -0.06717488884646988,
+            -0.0009562909180066724
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.06621859792846321,
+          "nb_t": -1.8032362898061918,
+          "nb_p": 0.08723394342609635,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.022585100823034852,
+          "ustunluk_iskelet": -0.03287159936758617,
+          "delta": 0.010286498544551319,
+          "delta_ga": [
+            -0.007688997825050231,
+            0.030824084950461947
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.03851308277551218,
+          "nb_t": 0.7465034181035064,
+          "nb_p": 0.46450094672411585,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.050710043794617556,
+          "ustunluk_iskelet": 0.06809155182680875,
+          "delta": -0.01738150803219119,
+          "delta_ga": [
+            -0.051033345117428186,
+            -0.0007372542679594463
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.05029609084946874,
+          "nb_t": -1.5747974754153473,
+          "nb_p": 0.13180773607859525,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.14063018265746297,
+          "ustunluk_iskelet": 0.19984411101627286,
+          "delta": -0.0592139283588099,
+          "delta_ga": [
+            -0.08976829039730765,
+            -0.028253133664967973
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.061515156732339676,
+          "nb_t": -3.5782474532686432,
+          "nb_p": 0.002005249503348074,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.02969547428296098,
+          "ustunluk_iskelet": 0.04005045029960955,
+          "delta": -0.010354976016648566,
+          "delta_ga": [
+            -0.03608086148087961,
+            0.007511585081737943
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.04359244656261756,
+          "nb_t": -1.0357037298417473,
+          "nb_p": 0.3133432565891702,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.08992013886284542,
+          "ustunluk_iskelet": 0.13175255918946413,
+          "delta": -0.04183242032661871,
+          "delta_ga": [
+            -0.06806920340565721,
+            0.0026981739005324866
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07076737730618969,
+          "nb_t": -1.8832566671500444,
+          "nb_p": 0.07506648132026993,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.02101456951165657,
+          "ustunluk_iskelet": -0.028041101527199203,
+          "delta": 0.007026532015542632,
+          "delta_ga": [
+            -0.00307014325330342,
+            0.02841554288374202
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.031485686137045436,
+          "nb_t": 0.7461563419768733,
+          "nb_p": 0.4647056688780505,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.110934708374502,
+          "ustunluk_iskelet": -0.15979366071666332,
+          "delta": 0.04885895234216131,
+          "delta_ga": [
+            0.008093457486400607,
+            0.08207029313739321
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.0739768356509926,
+          "nb_t": 2.4106745044726985,
+          "nb_p": 0.026216058745114467,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 9
+    },
+    {
+      "etiket": "ames",
+      "gorev": "siniflandirma",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 2836,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.021489373699037407,
+          "ustunluk_iskelet": -0.01818473054312413,
+          "delta": -0.0033046431559132783,
+          "delta_ga": [
+            -0.011917577872833374,
+            0.005701678047419024
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.0176192559202524,
+          "nb_t": -0.8038485925924586,
+          "nb_p": 0.43142732484443885,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.042008287024353566,
+          "ustunluk_iskelet": 0.04578888885751179,
+          "delta": -0.0037806018331582245,
+          "delta_ga": [
+            -0.014937694199146432,
+            0.012497869241458931
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.02743556344060536,
+          "nb_t": -0.38734083526895974,
+          "nb_p": 0.7028086329580112,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": 0.033261037476407226,
+          "ustunluk_iskelet": 0.029634273963228246,
+          "delta": 0.00362676351317898,
+          "delta_ga": [
+            -0.005686086046591937,
+            0.01596682481929406
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.021652910865886,
+          "nb_t": 0.49647105362201205,
+          "nb_p": 0.6252571061220207,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 0,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": -0.033261037476407226,
+          "ustunluk_iskelet": -0.029634273963228246,
+          "delta": -0.00362676351317898,
+          "delta_ga": [
+            -0.015966824819294064,
+            0.005686086046591927
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.021652910865885992,
+          "nb_t": -0.49647105362201205,
+          "nb_p": 0.6252571061220207,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.042008287024353566,
+          "ustunluk_iskelet": -0.04578888885751179,
+          "delta": 0.0037806018331582245,
+          "delta_ga": [
+            -0.012497869241458945,
+            0.014937694199146413
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.027435563440605357,
+          "nb_t": 0.38734083526895974,
+          "nb_p": 0.7028086329580112,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.04823058716830667,
+          "ustunluk_iskelet": -0.05598626952511445,
+          "delta": 0.007755682356807778,
+          "delta_ga": [
+            -0.009001221100790237,
+            0.020985505353663746
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.029986726454453983,
+          "nb_t": 0.8760060731267606,
+          "nb_p": 0.3919674578285853,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": -0.026741213469269266,
+          "ustunluk_iskelet": -0.037801538981990325,
+          "delta": 0.01106032551272106,
+          "delta_ga": [
+            -0.0010244567570030004,
+            0.020590154440411422
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.021614611197414424,
+          "nb_t": 1.496045551101602,
+          "nb_p": 0.15106823192985097,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": -0.004104474274365643,
+          "ustunluk_iskelet": 0.01432894843430164,
+          "delta": -0.018433422708667282,
+          "delta_ga": [
+            -0.035187064170402724,
+            -0.010441511900805287
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.02474555226959744,
+          "nb_t": -2.2621774718607974,
+          "nb_p": 0.035600088617090506,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.017848434695044647,
+          "ustunluk_iskelet": -0.028726225755678274,
+          "delta": 0.010877791060633628,
+          "delta_ga": [
+            -0.005471021176218512,
+            0.02612611945849817
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.031597140634716685,
+          "nb_t": 1.234149040943312,
+          "nb_p": 0.2321952881818981,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.00874724954794634,
+          "ustunluk_iskelet": -0.01615461489428354,
+          "delta": 0.007407365346337201,
+          "delta_ga": [
+            -0.00241800316750575,
+            0.015024444688620062
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.017442447856125812,
+          "nb_t": 1.4567458625696685,
+          "nb_p": 0.1615149444550902,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.014969549691899448,
+          "ustunluk_iskelet": -0.026351995561886204,
+          "delta": 0.011382445869986756,
+          "delta_ga": [
+            -0.0007267906362060261,
+            0.02434563961684483
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.025072430253050858,
+          "nb_t": 1.8982251494324935,
+          "nb_p": 0.07296419236096653,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.006519824007137959,
+          "ustunluk_iskelet": -0.008167265018762077,
+          "delta": 0.014687089025900036,
+          "delta_ga": [
+            0.006525420270123516,
+            0.023704645375728788
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.017179225105605274,
+          "nb_t": 3.3035622321133506,
+          "nb_p": 0.003735254078709507,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.02915656320204158,
+          "ustunluk_iskelet": 0.04396322239752989,
+          "delta": -0.014806659195488306,
+          "delta_ga": [
+            -0.031149057888647694,
+            -0.004770705727468793
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.0263783521611789,
+          "nb_t": -1.6958724952398805,
+          "nb_p": 0.1062346488179374,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.015412602781362578,
+          "ustunluk_iskelet": 0.0009080482075499718,
+          "delta": 0.014504554573812606,
+          "delta_ga": [
+            0.0016777727812387817,
+            0.03032812964327631
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.028650356862037527,
+          "nb_t": 1.6909323503714966,
+          "nb_p": 0.1071885232250688,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.006222300143953108,
+          "ustunluk_iskelet": -0.010197380667602663,
+          "delta": 0.003975080523649555,
+          "delta_ga": [
+            -0.003359514448292936,
+            0.013990888556164103
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.01735040300445704,
+          "nb_t": 0.8637164012157682,
+          "nb_p": 0.39851637061849715,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.015267073555084299,
+          "ustunluk_iskelet": 0.007987349875521466,
+          "delta": 0.007279723679562833,
+          "delta_ga": [
+            0.001796399912261279,
+            0.014986826922538653
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.013190427010277374,
+          "nb_t": 1.675422161081616,
+          "nb_p": 0.1102310723837106,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.03790381274998792,
+          "ustunluk_iskelet": 0.060117837291813414,
+          "delta": -0.022214024541825493,
+          "delta_ga": [
+            -0.03971704286477975,
+            -0.008158522385105118
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.03155852047967463,
+          "nb_t": -1.974428736643657,
+          "nb_p": 0.06304925481526939,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.024159852329308916,
+          "ustunluk_iskelet": 0.017062663101833513,
+          "delta": 0.007097189227475403,
+          "delta_ga": [
+            -0.0044287637860350145,
+            0.021365431136422596
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.02579419492245761,
+          "nb_t": 0.6738210330748572,
+          "nb_p": 0.5085402819159452,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.021489373699037407,
+          "ustunluk_iskelet": 0.01818473054312413,
+          "delta": 0.0033046431559132783,
+          "delta_ga": [
+            -0.005701678047419031,
+            0.011917577872833362
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.017619255920252392,
+          "nb_t": 0.8038485925924586,
+          "nb_p": 0.43142732484443885,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.04412611289394103,
+          "ustunluk_iskelet": 0.07031521795941609,
+          "delta": -0.02618910506547506,
+          "delta_ga": [
+            -0.04739760435929146,
+            -0.01017903482240044
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.037218569536891025,
+          "nb_t": -2.2790838034649763,
+          "nb_p": 0.03439332607802891,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.030382152473262026,
+          "ustunluk_iskelet": 0.027260043769436176,
+          "delta": 0.00312210870382585,
+          "delta_ga": [
+            -0.0087461491520926,
+            0.01653571844971729
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.02528186760180989,
+          "nb_t": 0.31352721399148203,
+          "nb_p": 0.7572960892480123,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.02263673919490362,
+          "ustunluk_iskelet": 0.05213048741629196,
+          "delta": -0.029493748221388342,
+          "delta_ga": [
+            -0.047053160817079595,
+            -0.018277821888646274
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.02877533892843332,
+          "nb_t": -3.015105117067439,
+          "nb_p": 0.007119457200359618,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.008892778774224619,
+          "ustunluk_iskelet": 0.009075313226312049,
+          "delta": -0.0001825344520874298,
+          "delta_ga": [
+            -0.012002177769280305,
+            0.013357639894077386
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.02535981766335769,
+          "nb_t": -0.02081637325640943,
+          "nb_p": 0.983609192789823,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": -0.013743960420679002,
+          "ustunluk_iskelet": -0.043055174189979915,
+          "delta": 0.029311213769300914,
+          "delta_ga": [
+            0.014525029110079548,
+            0.05162424832838017
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.037099219218300616,
+          "nb_t": 2.798790897877332,
+          "nb_p": 0.01145379497525901,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 9
+    },
+    {
+      "etiket": "herg",
+      "gorev": "siniflandirma",
+      "boru": [
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "B": 2000,
+      "iskelet_evreni": 410,
+      "tekrar": 20,
+      "sabit": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.025785691026373386,
+          "ustunluk_iskelet": -0.05737671162550765,
+          "delta": 0.03159102059913427,
+          "delta_ga": [
+            -0.003856215716165637,
+            0.0856879043091828
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08954412002534844,
+          "nb_t": 1.7585376482948987,
+          "nb_p": 0.09475305339208864,
+          "aciklama": "Oznitelik etkisi (ayni model)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": -0.0030048216893763914,
+          "ustunluk_iskelet": -0.0030082180452541464,
+          "delta": 3.3963558777549106e-06,
+          "delta_ga": [
+            -0.03926389340745836,
+            0.041208024870753146
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08047191827821151,
+          "nb_t": 0.0001253903500176692,
+          "nb_p": 0.9999012601635747,
+          "aciklama": "Agac toplulugu vs dogrusal"
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "ustunluk_rastgele": -0.006373820319618267,
+          "ustunluk_iskelet": 0.013075417273165546,
+          "delta": -0.019449237592783813,
+          "delta_ga": [
+            -0.05404752652860029,
+            0.006861461306918263
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06090898783551855,
+          "nb_t": -1.1503230460760725,
+          "nb_p": 0.26428370648205274,
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal"
+        }
+      ],
+      "sabit_ayrik": 0,
+      "tum": [
+        {
+          "a": "ridge_fp",
+          "b": "svm_fp",
+          "ustunluk_rastgele": 0.006373820319618267,
+          "ustunluk_iskelet": -0.013075417273165546,
+          "delta": 0.019449237592783813,
+          "delta_ga": [
+            -0.006861461306918279,
+            0.05404752652860029
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.06090898783551857,
+          "nb_t": 1.1503230460760725,
+          "nb_p": 0.26428370648205274,
+          "aciklama": "Ridge/Lojistik vs SVM (RBF)"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": 0.0030048216893763914,
+          "ustunluk_iskelet": 0.0030082180452541464,
+          "delta": -3.3963558777549106e-06,
+          "delta_ga": [
+            -0.04120802487075316,
+            0.039263893407458304
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08047191827821146,
+          "nb_t": -0.0001253903500176692,
+          "nb_p": 0.9999012601635747,
+          "aciklama": "Ridge/Lojistik vs Rastgele orman"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.015165444086236069,
+          "ustunluk_iskelet": -0.03458143109626333,
+          "delta": 0.019415987010027266,
+          "delta_ga": [
+            -0.014338801566630293,
+            0.059158916736561276
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.07349771830319157,
+          "nb_t": 1.0149300642493366,
+          "nb_p": 0.3228900770255907,
+          "aciklama": "Ridge/Lojistik vs XGBoost tanimlayici"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.010620246940137319,
+          "ustunluk_iskelet": 0.022795280529244316,
+          "delta": -0.012175033589106998,
+          "delta_ga": [
+            -0.041078157593740644,
+            0.01272354364225855
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05380170123599919,
+          "nb_t": -0.9054205765756603,
+          "nb_p": 0.3765814315288282,
+          "aciklama": "Ridge/Lojistik vs XGBoost parmak izi"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.04540940549450915,
+          "ustunluk_iskelet": 0.049813443831855084,
+          "delta": -0.004404038337345935,
+          "delta_ga": [
+            -0.0435403138343165,
+            0.03995125164735515
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08349156548167165,
+          "nb_t": -0.17061245730156532,
+          "nb_p": 0.8663322237513215,
+          "aciklama": "Ridge/Lojistik vs MLP"
+        },
+        {
+          "a": "ridge_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.046079721783947133,
+          "ustunluk_iskelet": 0.04655228801966199,
+          "delta": -0.000472566235714858,
+          "delta_ga": [
+            -0.05120568235054662,
+            0.047569734350347025
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.09877541670089365,
+          "nb_t": -0.01557681298837129,
+          "nb_p": 0.9877344109684576,
+          "aciklama": "Ridge/Lojistik vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "ustunluk_rastgele": -0.0033689986302418763,
+          "ustunluk_iskelet": 0.016083635318419692,
+          "delta": -0.01945263394866157,
+          "delta_ga": [
+            -0.048801616498610645,
+            0.0025579751053733503
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.051359591603984,
+          "nb_t": -0.9639005155658689,
+          "nb_p": 0.34720454132409895,
+          "aciklama": "SVM (RBF) vs Rastgele orman"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.021539264405854335,
+          "ustunluk_iskelet": -0.021506013823097785,
+          "delta": -3.325058275654991e-05,
+          "delta_ga": [
+            -0.0443162178676418,
+            0.05019533231331368
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.09451155018095547,
+          "nb_t": -0.0015275090123683752,
+          "nb_p": 0.9987971488342297,
+          "aciklama": "SVM (RBF) vs XGBoost tanimlayici"
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.00424642662051905,
+          "ustunluk_iskelet": 0.03587069780240986,
+          "delta": -0.03162427118189081,
+          "delta_ga": [
+            -0.06312867652701558,
+            -0.00852343561213035
+          ],
+          "delta_ayrik": true,
+          "ga_genislik": 0.05460524091488523,
+          "nb_t": -2.1737042318405395,
+          "nb_p": 0.04257463178880303,
+          "aciklama": "SVM (RBF) vs XGBoost parmak izi"
+        },
+        {
+          "a": "svm_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.03903558517489088,
+          "ustunluk_iskelet": 0.06288886110502064,
+          "delta": -0.023853275930129758,
+          "delta_ga": [
+            -0.06860995586149465,
+            0.017852116987593678
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08646207284908833,
+          "nb_t": -0.8419596450937723,
+          "nb_p": 0.4102835700599669,
+          "aciklama": "SVM (RBF) vs MLP"
+        },
+        {
+          "a": "svm_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.03970590146432887,
+          "ustunluk_iskelet": 0.059627705292827536,
+          "delta": -0.019921803828498667,
+          "delta_ga": [
+            -0.07999327530177294,
+            0.033776233479426626
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.11376950878119957,
+          "nb_t": -0.582382288927679,
+          "nb_p": 0.5671567778271402,
+          "aciklama": "SVM (RBF) vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "ustunluk_rastgele": -0.01817026577561246,
+          "ustunluk_iskelet": -0.03758964914151748,
+          "delta": 0.01941938336590502,
+          "delta_ga": [
+            -0.019177028568258075,
+            0.08307449840046438
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.10225152696872246,
+          "nb_t": 0.7425964336494505,
+          "nb_p": 0.46680860242733696,
+          "aciklama": "Rastgele orman vs XGBoost tanimlayici"
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.007615425250760926,
+          "ustunluk_iskelet": 0.01978706248399017,
+          "delta": -0.012171637233229242,
+          "delta_ga": [
+            -0.04215948570728435,
+            0.014679126161146106
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.05683861186843046,
+          "nb_t": -0.5922214297418816,
+          "nb_p": 0.5606846033814815,
+          "aciklama": "Rastgele orman vs XGBoost parmak izi"
+        },
+        {
+          "a": "orman_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.042404583805132755,
+          "ustunluk_iskelet": 0.04680522578660094,
+          "delta": -0.004400641981468188,
+          "delta_ga": [
+            -0.04877575307437739,
+            0.04774385328156847
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.09651960635594586,
+          "nb_t": -0.12193888633706974,
+          "nb_p": 0.9042278901914824,
+          "aciklama": "Rastgele orman vs MLP"
+        },
+        {
+          "a": "orman_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.043074900094570746,
+          "ustunluk_iskelet": 0.043544069974407844,
+          "delta": -0.00046916987983709746,
+          "delta_ga": [
+            -0.05604500430776657,
+            0.05683549479091748
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.11288049909868406,
+          "nb_t": -0.0140396134445926,
+          "nb_p": 0.9889447537077491,
+          "aciklama": "Rastgele orman vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "ustunluk_rastgele": 0.025785691026373386,
+          "ustunluk_iskelet": 0.05737671162550765,
+          "delta": -0.03159102059913427,
+          "delta_ga": [
+            -0.0856879043091828,
+            0.0038562157161656273
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08954412002534842,
+          "nb_t": -1.7585376482948987,
+          "nb_p": 0.09475305339208864,
+          "aciklama": "XGBoost tanimlayici vs XGBoost parmak izi"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.06057484958074523,
+          "ustunluk_iskelet": 0.08439487492811841,
+          "delta": -0.02382002534737318,
+          "delta_ga": [
+            -0.0782620726485318,
+            0.02956133033872975
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.10782340298726155,
+          "nb_t": -0.9619896152856592,
+          "nb_p": 0.34813892610302294,
+          "aciklama": "XGBoost tanimlayici vs MLP"
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.061245165870183194,
+          "ustunluk_iskelet": 0.08113371911592533,
+          "delta": -0.019888553245742138,
+          "delta_ga": [
+            -0.07445883008196595,
+            0.020720075770432174
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.09517890585239813,
+          "nb_t": -0.7808794717094604,
+          "nb_p": 0.44449446446913643,
+          "aciklama": "XGBoost tanimlayici vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "mlp_fp",
+          "ustunluk_rastgele": 0.03478915855437183,
+          "ustunluk_iskelet": 0.02701816330261077,
+          "delta": 0.007770995251761056,
+          "delta_ga": [
+            -0.03259447281446706,
+            0.05533353977261029
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.08792801258707736,
+          "nb_t": 0.2796530020572078,
+          "nb_p": 0.7827654175999776,
+          "aciklama": "XGBoost parmak izi vs MLP"
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.03545947484380982,
+          "ustunluk_iskelet": 0.023757007490417675,
+          "delta": 0.011702467353392143,
+          "delta_ga": [
+            -0.041227602422241605,
+            0.06282758125845396
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.10405518368069556,
+          "nb_t": 0.4154342544328466,
+          "nb_p": 0.682478057859662,
+          "aciklama": "XGBoost parmak izi vs Chemprop (D-MPNN)"
+        },
+        {
+          "a": "mlp_fp",
+          "b": "chemprop",
+          "ustunluk_rastgele": 0.0006703162894379888,
+          "ustunluk_iskelet": -0.003261155812193095,
+          "delta": 0.003931472101631084,
+          "delta_ga": [
+            -0.060240149158764966,
+            0.0615161330695976
+          ],
+          "delta_ayrik": false,
+          "ga_genislik": 0.12175628222836257,
+          "nb_t": 0.12663058233105892,
+          "nb_p": 0.9005632745410923,
+          "aciklama": "MLP vs Chemprop (D-MPNN)"
+        }
+      ],
+      "tum_ayrik": 1
+    }
+  ]
+}

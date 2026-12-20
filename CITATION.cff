@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or the data in it, please cite it as below."
+title: "Does scaffold-disjoint splitting change the statistical decision in QSAR model comparisons? Code and raw predictions"
+authors:
+  - family-names: Elmas
+    given-names: Bahadır
+    orcid: "https://orcid.org/0000-0002-8732-9997"
+    affiliation: "Mimar Sinan Fine Arts University, Department of Statistics"
+    email: bahadir.elmas@msgsu.edu.tr
+version: 1.0.0
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/Bahadir-Elmas/qsar-scaffold-leakage"
+keywords:
+  - QSAR
+  - group leakage
+  - Bemis-Murcko scaffold
+  - model comparison
+  - repeated splitting
+  - conformal prediction

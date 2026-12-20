@@ -1,0 +1,839 @@
+{
+  "karsitlik_sayisi": 36,
+  "b": 2000,
+  "b_gecerli": 2000,
+  "c_yildiz": 3.203174557428787,
+  "noktasal_ayrik": 13,
+  "eszamanli_ayrik": 3,
+  "bonferroni_ayrik": 5,
+  "karsitlik": [
+    {
+      "etiket": "esol",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": 0.4164493100681794,
+      "noktasal_ga": [
+        0.2899851308351144,
+        0.6022050248963446
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        0.209212844192283,
+        0.6719906329885377
+      ],
+      "bonferroni_ayrik": true,
+      "eszamanli_ga": [
+        0.15983476043741107,
+        0.6730638596989478
+      ],
+      "eszamanli_ayrik": true,
+      "boot_sapma": 0.08011257114777873
+    },
+    {
+      "etiket": "esol",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": 0.30502908148937957,
+      "noktasal_ga": [
+        0.21289879760382568,
+        0.4503034093245638
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        0.136210812457538,
+        0.500314326404073
+      ],
+      "bonferroni_ayrik": true,
+      "eszamanli_ga": [
+        0.10900473246196174,
+        0.5010534305167974
+      ],
+      "eszamanli_ayrik": true,
+      "boot_sapma": 0.06119689873684814
+    },
+    {
+      "etiket": "esol",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": 0.10932206777772494,
+      "noktasal_ga": [
+        0.05810256641181071,
+        0.17195457865619543
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        0.03084883756313507,
+        0.21239775278219583
+      ],
+      "bonferroni_ayrik": true,
+      "eszamanli_ga": [
+        0.015061690473355885,
+        0.203582445082094
+      ],
+      "eszamanli_ayrik": true,
+      "boot_sapma": 0.02942717470259647
+    },
+    {
+      "etiket": "freesolv",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": -0.02387744526092428,
+      "noktasal_ga": [
+        -0.2858405443921886,
+        0.23957640500789837
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.4941053880767113,
+        0.40565849824629197
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.45797162746551706,
+        0.4102167369436685
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.13551998944229987
+    },
+    {
+      "etiket": "freesolv",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": 0.13054102781331844,
+      "noktasal_ga": [
+        -0.07752484096311182,
+        0.2777731334609344
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.1689101501164242,
+        0.4074360971840662
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.1563270850533483,
+        0.4174091406799852
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.08955743988455565
+    },
+    {
+      "etiket": "freesolv",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": 0.011734575180340358,
+      "noktasal_ga": [
+        -0.16140621076310105,
+        0.22262432534336288
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.24638483205733214,
+        0.3656182683565808
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.3000204522672785,
+        0.3234896026279593
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.09732689301137153
+    },
+    {
+      "etiket": "lipo",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": 0.007865726549958901,
+      "noktasal_ga": [
+        -0.015066192404599055,
+        0.02979048132755567
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.025179258337922877,
+        0.042309699484197404
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.02895484089352248,
+        0.04468629399344028
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.011495023697065556
+    },
+    {
+      "etiket": "lipo",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": -0.03193197250241844,
+      "noktasal_ga": [
+        -0.06621921432957331,
+        0.0021211146244842333
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.08631423066317201,
+        0.02116383047389933
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.08675890956894372,
+        0.02289496456410684
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.017116437485235052
+    },
+    {
+      "etiket": "lipo",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": -0.029692556007868576,
+      "noktasal_ga": [
+        -0.05912306451873033,
+        -0.0010735976924606983
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        -0.07515605797641634,
+        0.013107376447533839
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.07615142650264678,
+        0.01676631448690962
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.01450400833979872
+    },
+    {
+      "etiket": "aqsoldb",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": 0.140840758657441,
+      "noktasal_ga": [
+        0.06038658074191709,
+        0.2622733365363516
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        0.024294912286905456,
+        0.3260625867264404
+      ],
+      "bonferroni_ayrik": true,
+      "eszamanli_ga": [
+        -0.027295027645915543,
+        0.3089765449607975
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.05249036020013859
+    },
+    {
+      "etiket": "aqsoldb",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": 0.07965332509262854,
+      "noktasal_ga": [
+        -0.009994181304968191,
+        0.213744309904714
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.056801033708640807,
+        0.2621186186766742
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.10860780739035669,
+        0.2679144575756138
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.058773297897977785
+    },
+    {
+      "etiket": "aqsoldb",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": -0.007167542015773354,
+      "noktasal_ga": [
+        -0.04875608776235359,
+        0.04685161752200507
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.0694322619319359,
+        0.08047792610926223
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.0886819888057983,
+        0.0743469047742516
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.025448018935145773
+    },
+    {
+      "etiket": "ld50",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": -0.00878550810545703,
+      "noktasal_ga": [
+        -0.02248156580315213,
+        0.005165914118814729
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.0311155542787622,
+        0.014306692437886395
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.031555287169610244,
+        0.013984270958696188
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.007108503971894275
+    },
+    {
+      "etiket": "ld50",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": -0.0017905185976147542,
+      "noktasal_ga": [
+        -0.02260582990001645,
+        0.02223884325814098
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.03279934613313397,
+        0.038305320179565575
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.037578090830176485,
+        0.033997053634946976
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.011172532620666385
+    },
+    {
+      "etiket": "ld50",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": -0.009310221416628822,
+      "noktasal_ga": [
+        -0.02582173388733939,
+        0.01045076361649429
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.03794251699687853,
+        0.020263610318084716
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.0385380062886351,
+        0.019917563455377454
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.009124630689957667
+    },
+    {
+      "etiket": "caco2",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": 0.026353254604548196,
+      "noktasal_ga": [
+        -0.00867071628451917,
+        0.05827345010286279
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.03161380886682653,
+        0.07567744601063664
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.02679766364384647,
+        0.07950417285294287
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.016593200681220232
+    },
+    {
+      "etiket": "caco2",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": -0.007549917223769867,
+      "noktasal_ga": [
+        -0.040246862745162634,
+        0.024542805895837877
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.06070484366373826,
+        0.04828618434776802
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.06074558399923022,
+        0.045645749551690484
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.016607170736945703
+    },
+    {
+      "etiket": "caco2",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": -0.02778925425425534,
+      "noktasal_ga": [
+        -0.05148933561799186,
+        -0.004581803172013443
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        -0.0661526704637839,
+        0.009892499188594972
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.06683361902604568,
+        0.011255110517534993
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.012189271634054045
+    },
+    {
+      "etiket": "bace",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": 0.0015099051454997136,
+      "noktasal_ga": [
+        -0.012504452928180068,
+        0.011649083774896936
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.020381680354057866,
+        0.020967701916714498
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.018059617613629293,
+        0.021079427904628717
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.006109415021964214
+    },
+    {
+      "etiket": "bace",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": -0.010776295563745953,
+      "noktasal_ga": [
+        -0.019007036114210573,
+        2.149904403381595e-05
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.02424486692752089,
+        0.006902081245694651
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.026281133491206,
+        0.004728542363714096
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.004840459877998626
+    },
+    {
+      "etiket": "bace",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": -0.008812259254477822,
+      "noktasal_ga": [
+        -0.01685631735826717,
+        -0.00037988194518208
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        -0.021683401626543915,
+        0.005177964299244773
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.021915314022829844,
+        0.0042907955138742
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.00409064649254393
+    },
+    {
+      "etiket": "bbbp",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": 0.004069006852217449,
+      "noktasal_ga": [
+        -0.01116858462667306,
+        0.01829147421878159
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.018867289659467875,
+        0.028560607152700132
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.02044348328914682,
+        0.02858149699358172
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.007652561451737003
+    },
+    {
+      "etiket": "bbbp",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": -0.0025092604171662427,
+      "noktasal_ga": [
+        -0.015604635678394643,
+        0.014828325890290093
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.023531962025097827,
+        0.02292850210177952
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.027659566174098295,
+        0.02264104533976581
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.007851681294921498
+    },
+    {
+      "etiket": "bbbp",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": -0.013913698770687467,
+      "noktasal_ga": [
+        -0.02430522963222715,
+        -0.0035887130737702532
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        -0.031352078649196875,
+        0.0017108705606888807
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.030597902265208157,
+        0.0027705047238332225
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.005208646358602832
+    },
+    {
+      "etiket": "tox21_nrar",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": 0.0162755178126796,
+      "noktasal_ga": [
+        -0.014420107096385176,
+        0.04315867107824428
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.029978069455075224,
+        0.061262914855465686
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.03080073882655819,
+        0.06335177445191739
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.014696750300435163
+    },
+    {
+      "etiket": "tox21_nrar",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": -0.037870080426939956,
+      "noktasal_ga": [
+        -0.06122029656386537,
+        -0.01199909739980858
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        -0.08188941558078869,
+        0.0008939973580905393
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.07758491857093922,
+        0.0018447577170593032
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.012398586911816216
+    },
+    {
+      "etiket": "tox21_nrar",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": -0.024889375371574027,
+      "noktasal_ga": [
+        -0.045104087467427445,
+        -0.007403134932463435
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        -0.05811874803985092,
+        0.0031683790996619547
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.05549843197192099,
+        0.005719681228772939
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.009555850313982605
+    },
+    {
+      "etiket": "tox21_srmmp",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": 0.01738150803219119,
+      "noktasal_ga": [
+        0.010832015532228099,
+        0.04580012302668235
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        0.0013573142174438677,
+        0.05389847924791206
+      ],
+      "bonferroni_ayrik": true,
+      "eszamanli_ga": [
+        -0.011135082658583508,
+        0.045898098722965894
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.008902602770941459
+    },
+    {
+      "etiket": "tox21_srmmp",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": -0.00442700076467248,
+      "noktasal_ga": [
+        -0.015106645238669641,
+        0.009199637613161121
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.022090432615485017,
+        0.016711219152210334
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.024540096262934935,
+        0.015686094733589978
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.006279113154047838
+    },
+    {
+      "etiket": "tox21_srmmp",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": -0.000655756629144924,
+      "noktasal_ga": [
+        -0.010462617484281414,
+        0.013136181394093477
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.019654147223640072,
+        0.017698021711322034
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.020103942780822084,
+        0.018792429522532236
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.006071534911069089
+    },
+    {
+      "etiket": "ames",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": -0.0033046431559132783,
+      "noktasal_ga": [
+        -0.00996639554650984,
+        0.003284586014986113
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.013416863231484446,
+        0.006220239882082991
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.01421807100826016,
+        0.007608784696433604
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.0034070662265459476
+    },
+    {
+      "etiket": "ames",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": -0.0037806018331582245,
+      "noktasal_ga": [
+        -0.012373127154544677,
+        0.010139981440250145
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.018555738083506308,
+        0.017013442732386003
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.022699807335891737,
+        0.015138603669575288
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.005906392287880841
+    },
+    {
+      "etiket": "ames",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": 0.00362676351317898,
+      "noktasal_ga": [
+        -0.0027118858707100763,
+        0.012733161914828954
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.008387416754416555,
+        0.017757075247567276
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.009409021248123083,
+        0.01666254827448104
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.0040696454494087856
+    },
+    {
+      "etiket": "herg",
+      "a": "xgb_fp",
+      "b": "xgb_tanim",
+      "aciklama": "XGBoost parmak izi vs XGBoost tanimlayici",
+      "delta": 0.03159102059913427,
+      "noktasal_ga": [
+        0.01199587805519065,
+        0.06946770263600893
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        -0.0025906453358452244,
+        0.08389145121535871
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.016023432033640976,
+        0.07920547323190952
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.014864769864741851
+    },
+    {
+      "etiket": "herg",
+      "a": "orman_fp",
+      "b": "ridge_fp",
+      "aciklama": "Rastgele orman vs Ridge/Lojistik",
+      "delta": 3.3963558777549106e-06,
+      "noktasal_ga": [
+        -0.02696894600013137,
+        0.031749688676221105
+      ],
+      "noktasal_ayrik": false,
+      "bonferroni_ga": [
+        -0.04778182369413813,
+        0.05322826181061747
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.047635762127593205,
+        0.04764255483934871
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.014872482791481487
+    },
+    {
+      "etiket": "herg",
+      "a": "svm_fp",
+      "b": "ridge_fp",
+      "aciklama": "SVM (RBF) vs Ridge/Lojistik",
+      "delta": -0.019449237592783813,
+      "noktasal_ga": [
+        -0.037563910671299494,
+        -0.003563144673031299
+      ],
+      "noktasal_ayrik": true,
+      "bonferroni_ga": [
+        -0.05178090615765289,
+        0.006292012703671159
+      ],
+      "bonferroni_ayrik": false,
+      "eszamanli_ga": [
+        -0.04751225474137733,
+        0.008613779555809706
+      ],
+      "eszamanli_ayrik": false,
+      "boot_sapma": 0.008761001514422592
+    }
+  ]
+}

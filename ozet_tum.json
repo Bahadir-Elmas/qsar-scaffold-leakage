@@ -1,0 +1,3634 @@
+[
+  {
+    "etiket": "esol",
+    "gorev": "regresyon",
+    "olcut": "RMSE",
+    "n_egitim": 900,
+    "n_test": 228,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 1.258877974364922,
+        "rastgele_sd": 0.059025029680814946,
+        "rastgele_ga": [
+          1.2098890326872067,
+          1.3161782189132327
+        ],
+        "iskelet_ort": 1.5942778949126322,
+        "iskelet_sd": 0.1435608370031075,
+        "iskelet_ga": [
+          1.5075828757117717,
+          1.6860930967102794
+        ],
+        "sisme": 0.33539992054771006,
+        "fark_ga": [
+          0.2376453101214968,
+          0.43997260289273726
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0021527907175098774,
+        "nb_p_holm": 0.012916744305059263
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.986208182780803,
+        "rastgele_sd": 0.06218876007605605,
+        "rastgele_ga": [
+          0.9432730850144683,
+          1.0342763985422025
+        ],
+        "iskelet_ort": 1.430930171106238,
+        "iskelet_sd": 0.19482208650358807,
+        "iskelet_ga": [
+          1.3174506262845822,
+          1.5465825555373378
+        ],
+        "sisme": 0.4447219883254351,
+        "fark_ga": [
+          0.3315641315864353,
+          0.5738403992752504
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0013880342033979452,
+        "nb_p_holm": 0.009716239423785616
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 1.148201312157711,
+        "rastgele_sd": 0.06940097373526018,
+        "rastgele_ga": [
+          1.1020388337157498,
+          1.1988637122593864
+        ],
+        "iskelet_ort": 1.7886303141948006,
+        "iskelet_sd": 0.33045624352252156,
+        "iskelet_ga": [
+          1.629342237515697,
+          1.9963320055872296
+        ],
+        "sisme": 0.6404290020370895,
+        "fark_ga": [
+          0.4707240806772311,
+          0.8522932099124628
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.004260337636448412,
+        "nb_p_holm": 0.015913358266474577
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.5994384229456566,
+        "rastgele_sd": 0.050546102592510044,
+        "rastgele_ga": [
+          0.5697003913682773,
+          0.6345848311075628
+        ],
+        "iskelet_ort": 0.7385892266189249,
+        "iskelet_sd": 0.05229337911297141,
+        "iskelet_ga": [
+          0.7041439334577381,
+          0.7803357555833905
+        ],
+        "sisme": 0.13915080367326826,
+        "fark_ga": [
+          0.09110340355142937,
+          0.1906732513992939
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.003978339566618644,
+        "nb_p_holm": 0.015913358266474577
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 1.0677931252568562,
+        "rastgele_sd": 0.053025929314375844,
+        "rastgele_ga": [
+          1.0290433016349547,
+          1.1137009038329087
+        ],
+        "iskelet_ort": 1.623393238998304,
+        "iskelet_sd": 0.2697407317633281,
+        "iskelet_ga": [
+          1.4841725626382223,
+          1.7957247576134727
+        ],
+        "sisme": 0.5556001137414477,
+        "fark_ga": [
+          0.41505714231209867,
+          0.7322400546678702
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.00248574448202069,
+        "nb_p_holm": 0.012916744305059263
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 1.376356523858162,
+        "rastgele_sd": 0.08526731642103792,
+        "rastgele_ga": [
+          1.3196179623576394,
+          1.4419951512196616
+        ],
+        "iskelet_ort": 1.615028622286572,
+        "iskelet_sd": 0.18835377476214543,
+        "iskelet_ga": [
+          1.5105439800840401,
+          1.7640925037355841
+        ],
+        "sisme": 0.23867209842840986,
+        "fark_ga": [
+          0.1196381909211185,
+          0.3954762612828694
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.09500072666836062,
+        "nb_p_holm": 0.09500072666836062
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.685234257945095,
+        "rastgele_sd": 0.05798679302380807,
+        "rastgele_ga": [
+          0.6514497359856394,
+          0.7256619678399877
+        ],
+        "iskelet_ort": 0.8931954192107167,
+        "iskelet_sd": 0.11581893449193832,
+        "iskelet_ga": [
+          0.8315847792601058,
+          0.9594560118069844
+        ],
+        "sisme": 0.2079611612656217,
+        "fark_ga": [
+          0.13698528927015866,
+          0.2884271882803186
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.00804946534020569,
+        "nb_p_holm": 0.01609893068041138
+      }
+    ],
+    "sisme_araligi_ayrik": 7,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "chemprop",
+        "svm_fp",
+        "xgb_fp",
+        "orman_fp",
+        "ridge_fp",
+        "mlp_fp"
+      ],
+      "iskelet": [
+        "xgb_tanim",
+        "chemprop",
+        "svm_fp",
+        "ridge_fp",
+        "mlp_fp",
+        "xgb_fp",
+        "orman_fp"
+      ]
+    },
+    "kendall_tau": 0.6190476190476191,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.4683547023111996,
+          "t": 12.964344491140873,
+          "p": 6.947430400661079e-11,
+          "p_holm": 3.4737152003305394e-10,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.11067666220721092,
+          "t": -2.7173774563628186,
+          "p": 0.0136667542843572,
+          "p_holm": 0.03523323940719955,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.27266979158411886,
+          "t": -8.804922721058743,
+          "p": 3.9220908240754995e-08,
+          "p_holm": 1.5688363296301998e-07,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.08579583499943846,
+          "t": -2.7872811211864055,
+          "p": 0.011744413135733184,
+          "p_holm": 0.03523323940719955,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.08579583499943846,
+          "t": 2.7872811211864055,
+          "p": 0.011744413135733184,
+          "p_holm": 0.03523323940719955,
+          "anlamli": true
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.884804012379379,
+          "t": 6.011624618097889,
+          "p": 8.760448544997835e-06,
+          "p_holm": 4.3802242724989174e-05,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.19435241928216868,
+          "t": 1.688282048230126,
+          "p": 0.1077032739977705,
+          "p_holm": 0.1077032739977705,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.16334772380639392,
+          "t": -3.4275253179993617,
+          "p": 0.0028230310950207987,
+          "p_holm": 0.011292124380083195,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.15460619259179192,
+          "t": -3.079107591754859,
+          "p": 0.006175945693302466,
+          "p_holm": 0.0185278370799074,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.15460619259179192,
+          "t": 3.079107591754859,
+          "p": 0.006175945693302466,
+          "p_holm": 0.0185278370799074,
+          "anlamli": true
+        }
+      ]
+    },
+    "karar_degisen": [
+      "Agac toplulugu vs dogrusal"
+    ]
+  },
+  {
+    "etiket": "freesolv",
+    "gorev": "regresyon",
+    "olcut": "RMSE",
+    "n_egitim": 456,
+    "n_test": 186,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 1.6734975222598156,
+        "rastgele_sd": 0.2580413889011348,
+        "rastgele_ga": [
+          1.533208510095373,
+          1.8786212917811949
+        ],
+        "iskelet_ort": 1.9931746151083753,
+        "iskelet_sd": 0.39197078699209953,
+        "iskelet_ga": [
+          1.8254638285254075,
+          2.3168091681999377
+        ],
+        "sisme": 0.3196770928485597,
+        "fark_ga": [
+          0.04904766192859542,
+          0.6592768676296832
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.18476154872815168,
+        "nb_p_holm": 0.6574363099300291
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 1.7021510056768014,
+        "rastgele_sd": 0.31849299391521013,
+        "rastgele_ga": [
+          1.535512091755379,
+          1.9681614997488888
+        ],
+        "iskelet_ort": 2.0335626737057018,
+        "iskelet_sd": 0.5317117289600225,
+        "iskelet_ga": [
+          1.8064782101994883,
+          2.453890651706591
+        ],
+        "sisme": 0.3314116680289003,
+        "fark_ga": [
+          -0.013572610206769512,
+          0.7494726522644154
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.34387249771779294,
+        "nb_p_holm": 0.6877449954355859
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 1.951269313632989,
+        "rastgele_sd": 0.36424680857331915,
+        "rastgele_ga": [
+          1.7618704275250956,
+          2.244290573438984
+        ],
+        "iskelet_ort": 2.401487434294867,
+        "iskelet_sd": 0.4681077690447809,
+        "iskelet_ga": [
+          2.178752380195555,
+          2.7645513113508304
+        ],
+        "sisme": 0.45021812066187805,
+        "fark_ga": [
+          0.08642579683820488,
+          0.8432428756097607
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.16435907748250728,
+        "nb_p_holm": 0.6574363099300291
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 1.016726969599507,
+        "rastgele_sd": 0.13651842607046458,
+        "rastgele_ga": [
+          0.9382016608079748,
+          1.1151157225595358
+        ],
+        "iskelet_ort": 1.4569467384039196,
+        "iskelet_sd": 0.39864886498741975,
+        "iskelet_ga": [
+          1.2849034173394402,
+          1.7466708421751738
+        ],
+        "sisme": 0.4402197688044127,
+        "fark_ga": [
+          0.23765635347971628,
+          0.7263433098853121
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.08490025088756706,
+        "nb_p_holm": 0.5691468210285536
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 1.6070762434943031,
+        "rastgele_sd": 0.2502541907430461,
+        "rastgele_ga": [
+          1.4702818059077658,
+          1.8051874975325335
+        ],
+        "iskelet_ort": 2.0234185670377913,
+        "iskelet_sd": 0.3528984535335793,
+        "iskelet_ga": [
+          1.8639245056090776,
+          2.316819603015819
+        ],
+        "sisme": 0.4163423235434882,
+        "fark_ga": [
+          0.16152945739712277,
+          0.7368686651119629
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0813066887183648,
+        "nb_p_holm": 0.5691468210285536
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 2.3245982782083447,
+        "rastgele_sd": 0.357081222410827,
+        "rastgele_ga": [
+          2.137725361995602,
+          2.5903044413813086
+        ],
+        "iskelet_ort": 2.5804630716132215,
+        "iskelet_sd": 0.5069922367297671,
+        "iskelet_ga": [
+          2.3711363208925125,
+          2.9761212207990244
+        ],
+        "sisme": 0.2558647934048768,
+        "fark_ga": [
+          -0.0826474561513659,
+          0.6455030191736824
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.4733199674380937,
+        "nb_p_holm": 0.6877449954355859
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 1.2209426535531753,
+        "rastgele_sd": 0.20893382591991727,
+        "rastgele_ga": [
+          1.1073420298670802,
+          1.3755817541500375
+        ],
+        "iskelet_ort": 1.5973230737558364,
+        "iskelet_sd": 0.3045741675961629,
+        "iskelet_ga": [
+          1.4394557310182514,
+          1.7980384505645464
+        ],
+        "sisme": 0.37638042020266105,
+        "fark_ga": [
+          0.1448479203753595,
+          0.602058196460325
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.11678968954474817,
+        "nb_p_holm": 0.5839484477237409
+      }
+    ],
+    "sisme_araligi_ayrik": 5,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "chemprop",
+        "xgb_fp",
+        "ridge_fp",
+        "svm_fp",
+        "orman_fp",
+        "mlp_fp"
+      ],
+      "iskelet": [
+        "xgb_tanim",
+        "chemprop",
+        "ridge_fp",
+        "xgb_fp",
+        "svm_fp",
+        "orman_fp",
+        "mlp_fp"
+      ]
+    },
+    "kendall_tau": 0.9047619047619049,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.5903492738947963,
+          "t": 3.9325348702581797,
+          "p": 0.0008938542026237102,
+          "p_holm": 0.004469271013118551,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.2777717913731731,
+          "t": 2.375111280269174,
+          "p": 0.028226603498638397,
+          "p_holm": 0.11290641399455359,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.028653483416985724,
+          "t": 0.3437819599503685,
+          "p": 0.7347854847221,
+          "p_holm": 0.7347854847221,
+          "anlamli": false
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.20421568395366854,
+          "t": -1.3784950632557573,
+          "p": 0.18406677477217806,
+          "p_holm": 0.5522003243165342,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.20421568395366854,
+          "t": 1.3784950632557573,
+          "p": 0.18406677477217806,
+          "p_holm": 0.5522003243165342,
+          "anlamli": false
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.566471828633872,
+          "t": 2.6155403860534325,
+          "p": 0.01701115220074524,
+          "p_holm": 0.07531195205041606,
+          "anlamli": false
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.40831281918649154,
+          "t": 2.6722791853380645,
+          "p": 0.015062390410083212,
+          "p_holm": 0.07531195205041606,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.04038805859732608,
+          "t": 0.2090693546966728,
+          "p": 0.8366192849313318,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.1403763353519168,
+          "t": -0.6131088619647047,
+          "p": 0.5470741664512159,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.1403763353519168,
+          "t": 0.6131088619647047,
+          "p": 0.5470741664512159,
+          "p_holm": 1.0,
+          "anlamli": false
+        }
+      ]
+    },
+    "karar_degisen": [
+      "Oznitelik etkisi (ayni model)"
+    ]
+  },
+  {
+    "etiket": "lipo",
+    "gorev": "regresyon",
+    "olcut": "RMSE",
+    "n_egitim": 3360,
+    "n_test": 840,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 0.9712176164599036,
+        "rastgele_sd": 0.03305788008790365,
+        "rastgele_ga": [
+          0.9514264864885765,
+          0.9937385600186026
+        ],
+        "iskelet_ort": 1.0760743090117642,
+        "iskelet_sd": 0.027260099620500685,
+        "iskelet_ga": [
+          1.0542960120759688,
+          1.0981250450312752
+        ],
+        "sisme": 0.10485669255186059,
+        "fark_ga": [
+          0.07479909630006376,
+          0.1348459393713727
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0006151838476942239,
+        "nb_p_holm": 0.004306286933859567
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.7375678964869341,
+        "rastgele_sd": 0.03442168321004085,
+        "rastgele_ga": [
+          0.7199035741015445,
+          0.7565293296069707
+        ],
+        "iskelet_ort": 0.812732033030926,
+        "iskelet_sd": 0.03171315342487829,
+        "iskelet_ga": [
+          0.7929001174005381,
+          0.836486834098843
+        ],
+        "sisme": 0.0751641365439919,
+        "fark_ga": [
+          0.04703921916465928,
+          0.10239770682883284
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.008161755361990092,
+        "nb_p_holm": 0.04080877680995046
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 0.831322187228184,
+        "rastgele_sd": 0.026945980519838472,
+        "rastgele_ga": [
+          0.8140446101644077,
+          0.8499595728340399
+        ],
+        "iskelet_ort": 0.904246907277626,
+        "iskelet_sd": 0.0360714606681871,
+        "iskelet_ga": [
+          0.881452932766869,
+          0.9305408282160649
+        ],
+        "sisme": 0.07292472004944206,
+        "fark_ga": [
+          0.043798521740719625,
+          0.10213227098949966
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.013540829772238094,
+        "nb_p_holm": 0.054163319088952375
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.641960509021309,
+        "rastgele_sd": 0.02433381687880028,
+        "rastgele_ga": [
+          0.6277264464822342,
+          0.6567739460605696
+        ],
+        "iskelet_ort": 0.6995398105014392,
+        "iskelet_sd": 0.027005122044194665,
+        "iskelet_ga": [
+          0.6825920125336138,
+          0.7173849173363946
+        ],
+        "sisme": 0.05757930148013024,
+        "fark_ga": [
+          0.03540253848109119,
+          0.07905992630746855
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.02082382947214017,
+        "nb_p_holm": 0.054163319088952375
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 0.8044462074183348,
+        "rastgele_sd": 0.028410024795090333,
+        "rastgele_ga": [
+          0.7875709970505318,
+          0.8219562598425213
+        ],
+        "iskelet_ort": 0.8698912354484241,
+        "iskelet_sd": 0.034782676831057874,
+        "iskelet_ga": [
+          0.8485101012738975,
+          0.8948627984173702
+        ],
+        "sisme": 0.06544502803008923,
+        "fark_ga": [
+          0.037620646306687835,
+          0.09400596975640493
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.016772378072970648,
+        "nb_p_holm": 0.054163319088952375
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 0.8537959828703929,
+        "rastgele_sd": 0.036794348777756745,
+        "rastgele_ga": [
+          0.8353490224289287,
+          0.8739806232302917
+        ],
+        "iskelet_ort": 0.9391593537810035,
+        "iskelet_sd": 0.03317361404623404,
+        "iskelet_ga": [
+          0.9175278371354953,
+          0.9635691924839824
+        ],
+        "sisme": 0.08536337091061053,
+        "fark_ga": [
+          0.05597876462059533,
+          0.11580031605221236
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.002720177884949392,
+        "nb_p_holm": 0.01632106730969635
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.6516287488202993,
+        "rastgele_sd": 0.0954793608147909,
+        "rastgele_ga": [
+          0.6018659318118174,
+          0.7305890056615789
+        ],
+        "iskelet_ort": 0.6522892640797612,
+        "iskelet_sd": 0.0453332258534753,
+        "iskelet_ga": [
+          0.6293124894222907,
+          0.683194929170328
+        ],
+        "sisme": 0.0006605152594618691,
+        "fark_ga": [
+          -0.07583513516683657,
+          0.0578302467871465
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.99071520068745,
+        "nb_p_holm": 0.99071520068745
+      }
+    ],
+    "sisme_araligi_ayrik": 6,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "chemprop",
+        "svm_fp",
+        "xgb_fp",
+        "orman_fp",
+        "mlp_fp",
+        "ridge_fp"
+      ],
+      "iskelet": [
+        "chemprop",
+        "xgb_tanim",
+        "svm_fp",
+        "xgb_fp",
+        "orman_fp",
+        "mlp_fp",
+        "ridge_fp"
+      ]
+    },
+    "kendall_tau": 0.9047619047619049,
+    "en_iyi_degisti": true,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.16248569839702603,
+          "t": 13.750805526141772,
+          "p": 2.5145824080939095e-11,
+          "p_holm": 1.0058329632375638e-10,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.13989542923171955,
+          "t": -9.080018028636786,
+          "p": 2.4329203403482633e-08,
+          "p_holm": 7.29876102104479e-08,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.23364971997296952,
+          "t": -14.180353425264665,
+          "p": 1.4727215973695814e-11,
+          "p_holm": 7.363607986847907e-11,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.00966823979899038,
+          "t": -0.20369559332464526,
+          "p": 0.8407571958473945,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.00966823979899038,
+          "t": 0.20369559332464526,
+          "p": 0.8407571958473945,
+          "p_holm": 1.0,
+          "anlamli": false
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.17035142494698494,
+          "t": 10.514021750147055,
+          "p": 2.333323397571498e-09,
+          "p_holm": 9.333293590285992e-09,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.171827401734138,
+          "t": -7.927777198032182,
+          "p": 1.917107173688131e-07,
+          "p_holm": 5.751321521064393e-07,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.2633422759808381,
+          "t": -14.467816617213945,
+          "p": 1.0372700082760629e-11,
+          "p_holm": 5.1863500413803144e-11,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.04725054642167793,
+          "t": -2.5365061495172943,
+          "p": 0.020126513465626095,
+          "p_holm": 0.04025302693125219,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.04725054642167793,
+          "t": -2.5365061495172943,
+          "p": 0.020126513465626095,
+          "p_holm": 0.04025302693125219,
+          "anlamli": true
+        }
+      ]
+    },
+    "karar_degisen": [
+      "En iyi vs ikinci en iyi",
+      "GNN vs en iyi klasik"
+    ]
+  },
+  {
+    "etiket": "aqsoldb",
+    "gorev": "regresyon",
+    "olcut": "RMSE",
+    "n_egitim": 7809,
+    "n_test": 1954,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 1.5958721023585332,
+        "rastgele_sd": 0.029480369603399437,
+        "rastgele_ga": [
+          1.5644716250474853,
+          1.628797831069077
+        ],
+        "iskelet_ort": 1.811010181762197,
+        "iskelet_sd": 0.05326313095069943,
+        "iskelet_ga": [
+          1.78037935199032,
+          1.8433446856598934
+        ],
+        "sisme": 0.21513807940366392,
+        "fark_ga": [
+          0.17079794890520403,
+          0.2567412887557835
+        ],
+        "fark_anlamli": true,
+        "nb_p": 6.291469638767396e-07,
+        "nb_p_holm": 4.404028747137177e-06
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 1.266726861912948,
+        "rastgele_sd": 0.031091864308855355,
+        "rastgele_ga": [
+          1.2372466915552363,
+          1.2989536673661584
+        ],
+        "iskelet_ort": 1.4746973993008383,
+        "iskelet_sd": 0.05840529103227617,
+        "iskelet_ga": [
+          1.439431849690507,
+          1.5202143115905904
+        ],
+        "sisme": 0.2079705373878904,
+        "fark_ga": [
+          0.16016816401648107,
+          0.2607551979471598
+        ],
+        "fark_anlamli": true,
+        "nb_p": 9.865912130629154e-06,
+        "nb_p_holm": 5.919547278377493e-05
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 1.4197538665446998,
+        "rastgele_sd": 0.0372025070487096,
+        "rastgele_ga": [
+          1.3886460831040843,
+          1.4554870156660469
+        ],
+        "iskelet_ort": 1.7145452710409923,
+        "iskelet_sd": 0.1466315734686011,
+        "iskelet_ga": [
+          1.636945599399117,
+          1.8371818570026968
+        ],
+        "sisme": 0.2947914044962925,
+        "fark_ga": [
+          0.21183462067385003,
+          0.41646692171525396
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.004878097401193642,
+        "nb_p_holm": 0.014634292203580927
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 1.0094038016909639,
+        "rastgele_sd": 0.03041778151166603,
+        "rastgele_ga": [
+          0.983289589555505,
+          1.0374152326341524
+        ],
+        "iskelet_ort": 1.067222169782306,
+        "iskelet_sd": 0.09063571276370541,
+        "iskelet_ga": [
+          1.0077351276091313,
+          1.1143561237085378
+        ],
+        "sisme": 0.05781836809134222,
+        "fark_ga": [
+          -0.008424986222828864,
+          0.11162026085377337
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.2342531896035315,
+        "nb_p_holm": 0.468506379207063
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 1.3797530271824534,
+        "rastgele_sd": 0.029992950155408322,
+        "rastgele_ga": [
+          1.35254768770683,
+          1.410949877995094
+        ],
+        "iskelet_ort": 1.5784121539312364,
+        "iskelet_sd": 0.0797799602722897,
+        "iskelet_ga": [
+          1.5332405068691473,
+          1.6443784478832397
+        ],
+        "sisme": 0.19865912674878294,
+        "fark_ga": [
+          0.14491220283276243,
+          0.26783827354204476
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0005684205208087475,
+        "nb_p_holm": 0.00227368208323499
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 1.443035555818858,
+        "rastgele_sd": 0.03989197034208857,
+        "rastgele_ga": [
+          1.4081950867848005,
+          1.4815230380261049
+        ],
+        "iskelet_ort": 1.648669782817489,
+        "iskelet_sd": 0.09730820443061106,
+        "iskelet_ga": [
+          1.5787924068416659,
+          1.7016860201888087
+        ],
+        "sisme": 0.2056342269986311,
+        "fark_ga": [
+          0.12185333266453095,
+          0.2688056120661581
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0001912789214797605,
+        "nb_p_holm": 0.0009563946073988024
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 1.2495005934385488,
+        "rastgele_sd": 0.08573556179959262,
+        "rastgele_ga": [
+          1.1981948805522387,
+          1.314833228768112
+        ],
+        "iskelet_ort": 1.3037580289906499,
+        "iskelet_sd": 0.1256691486297563,
+        "iskelet_ga": [
+          1.2254533975373396,
+          1.3740821255635653
+        ],
+        "sisme": 0.05425743555210105,
+        "fark_ga": [
+          -0.050711926389426266,
+          0.1372476208610815
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.5139968317821529,
+        "nb_p_holm": 0.5139968317821529
+      }
+    ],
+    "sisme_araligi_ayrik": 5,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "chemprop",
+        "svm_fp",
+        "xgb_fp",
+        "orman_fp",
+        "mlp_fp",
+        "ridge_fp"
+      ],
+      "iskelet": [
+        "xgb_tanim",
+        "chemprop",
+        "svm_fp",
+        "xgb_fp",
+        "mlp_fp",
+        "orman_fp",
+        "ridge_fp"
+      ]
+    },
+    "kendall_tau": 0.9047619047619049,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.37034922549148935,
+          "t": 38.89957609356868,
+          "p": 1.4028976970000682e-19,
+          "p_holm": 7.014488485000341e-19,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.1761182358138334,
+          "t": -8.073944912080297,
+          "p": 1.461489891838603e-07,
+          "p_holm": 4.384469675515809e-07,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.3291452404455853,
+          "t": -23.828958606964218,
+          "p": 1.2902586972647625e-15,
+          "p_holm": 5.16103478905905e-15,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.24009679174758522,
+          "t": -5.1198780342827375,
+          "p": 6.0869443469602494e-05,
+          "p_holm": 0.00012173888693920499,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.24009679174758522,
+          "t": 5.1198780342827375,
+          "p": 6.0869443469602494e-05,
+          "p_holm": 0.00012173888693920499,
+          "anlamli": true
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.5111899841489304,
+          "t": 6.094728604034296,
+          "p": 7.347758948526011e-06,
+          "p_holm": 2.9391035794104043e-05,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.09646491072120486,
+          "t": -1.043632354494538,
+          "p": 0.3097529747028316,
+          "p_holm": 0.3097529747028316,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.33631278246135865,
+          "t": -8.597655362598841,
+          "p": 5.6556773274967765e-08,
+          "p_holm": 2.827838663748388e-07,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.23653585920834405,
+          "t": -5.247136764079282,
+          "p": 4.5913946648736985e-05,
+          "p_holm": 0.00013774183994621095,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.23653585920834405,
+          "t": 5.247136764079282,
+          "p": 4.5913946648736985e-05,
+          "p_holm": 0.00013774183994621095,
+          "anlamli": true
+        }
+      ]
+    },
+    "karar_degisen": [
+      "Agac toplulugu vs dogrusal"
+    ]
+  },
+  {
+    "etiket": "ld50",
+    "gorev": "regresyon",
+    "olcut": "RMSE",
+    "n_egitim": 5874,
+    "n_test": 1468,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 0.7708152936139883,
+        "rastgele_sd": 0.019598616664598636,
+        "rastgele_ga": [
+          0.754450686059272,
+          0.788980497953708
+        ],
+        "iskelet_ort": 0.8761088256233613,
+        "iskelet_sd": 0.04346916201072855,
+        "iskelet_ga": [
+          0.8433193408507047,
+          0.9078925438423134
+        ],
+        "sisme": 0.10529353200937308,
+        "fark_ga": [
+          0.06818050125230979,
+          0.14311379201587682
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0027963855382684695,
+        "nb_p_holm": 0.013981927691342348
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.6077997025985835,
+        "rastgele_sd": 0.01630580111243083,
+        "rastgele_ga": [
+          0.5941523154255948,
+          0.6224401602502748
+        ],
+        "iskelet_ort": 0.7037830131913277,
+        "iskelet_sd": 0.05543141514779045,
+        "iskelet_ga": [
+          0.6702580566617367,
+          0.7442352501161155
+        ],
+        "sisme": 0.09598331059274423,
+        "fark_ga": [
+          0.05938247242810392,
+          0.1412015819852284
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.010342731206341362,
+        "nb_p_holm": 0.033427960509653167
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 0.6160592926615429,
+        "rastgele_sd": 0.01943994853816728,
+        "rastgele_ga": [
+          0.6019762062542008,
+          0.6329305925472122
+        ],
+        "iskelet_ort": 0.7195623060733011,
+        "iskelet_sd": 0.06430811085925343,
+        "iskelet_ga": [
+          0.6801120831221537,
+          0.7650122167792072
+        ],
+        "sisme": 0.10350301341175816,
+        "fark_ga": [
+          0.06089952341345661,
+          0.15703655601417782
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.016141231921994275,
+        "nb_p_holm": 0.033427960509653167
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.5808621654646162,
+        "rastgele_sd": 0.015912045665020802,
+        "rastgele_ga": [
+          0.5687829691284612,
+          0.5940227159392006
+        ],
+        "iskelet_ort": 0.6826497180895399,
+        "iskelet_sd": 0.0576068695104838,
+        "iskelet_ga": [
+          0.6472477346130419,
+          0.7251913968001387
+        ],
+        "sisme": 0.10178755262492367,
+        "fark_ga": [
+          0.06293561740785188,
+          0.15048308809288038
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.008356990127413292,
+        "nb_p_holm": 0.033427960509653167
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 0.6228743198455061,
+        "rastgele_sd": 0.019006358329627774,
+        "rastgele_ga": [
+          0.6087888324129207,
+          0.63853304213136
+        ],
+        "iskelet_ort": 0.7158763643649728,
+        "iskelet_sd": 0.06400442719872496,
+        "iskelet_ga": [
+          0.6752701057559303,
+          0.7654348190860853
+        ],
+        "sisme": 0.0930020445194667,
+        "fark_ga": [
+          0.05002266789143213,
+          0.14776943407772125
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.02580252312521966,
+        "nb_p_holm": 0.033427960509653167
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 0.6816744493869717,
+        "rastgele_sd": 0.023590635327113925,
+        "rastgele_ga": [
+          0.665044604789773,
+          0.7000956491190521
+        ],
+        "iskelet_ort": 0.7773105321027094,
+        "iskelet_sd": 0.046098063786188165,
+        "iskelet_ga": [
+          0.7451257251328494,
+          0.8148177008940929
+        ],
+        "sisme": 0.09563608271573765,
+        "fark_ga": [
+          0.05781768089802397,
+          0.13790764847789252
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.001727029093560038,
+        "nb_p_holm": 0.012089203654920265
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.623203289559964,
+        "rastgele_sd": 0.01983044015405884,
+        "rastgele_ga": [
+          0.6076118678098303,
+          0.6407233291322557
+        ],
+        "iskelet_ort": 0.7238340512018391,
+        "iskelet_sd": 0.04539620795755987,
+        "iskelet_ga": [
+          0.692398041212136,
+          0.7561579895556252
+        ],
+        "sisme": 0.10063076164187512,
+        "fark_ga": [
+          0.06418000631492322,
+          0.1376009580799993
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0018314487855133972,
+        "nb_p_holm": 0.012089203654920265
+      }
+    ],
+    "sisme_araligi_ayrik": 7,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "svm_fp",
+        "orman_fp",
+        "xgb_fp",
+        "chemprop",
+        "mlp_fp",
+        "ridge_fp"
+      ],
+      "iskelet": [
+        "xgb_tanim",
+        "svm_fp",
+        "xgb_fp",
+        "orman_fp",
+        "chemprop",
+        "mlp_fp",
+        "ridge_fp"
+      ]
+    },
+    "kendall_tau": 0.9047619047619049,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.04201215438088986,
+          "t": 5.678052372841042,
+          "p": 1.7898233744281757e-05,
+          "p_holm": 5.369470123284527e-05,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.15475600095244527,
+          "t": -19.18077174467157,
+          "p": 6.802578890812076e-14,
+          "p_holm": 2.7210315563248304e-13,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.1630155910154047,
+          "t": -26.54014427528927,
+          "p": 1.7630178342651602e-16,
+          "p_holm": 8.815089171325801e-16,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "svm_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.02693753713396721,
+          "t": -4.1321147984505515,
+          "p": 0.0005666388759486241,
+          "p_holm": 0.0005666388759486241,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.04234112409534769,
+          "t": 4.823014919058877,
+          "p": 0.0001181889034532034,
+          "p_holm": 0.0002363778069064068,
+          "anlamli": true
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.03322664627543283,
+          "t": 4.180996239851993,
+          "p": 0.0005068216759074111,
+          "p_holm": 0.0015204650277222333,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.15654651955006002,
+          "t": -10.04246349260196,
+          "p": 4.9155539997668385e-09,
+          "p_holm": 1.9662215999067354e-08,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.17232581243203351,
+          "t": -13.995552669684908,
+          "p": 1.8507722345279142e-11,
+          "p_holm": 9.253861172639572e-11,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "svm_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.021133295101787835,
+          "t": -3.5582693243060097,
+          "p": 0.0020984281168249896,
+          "p_holm": 0.004196856233649979,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.0411843331122991,
+          "t": 3.1667730690782516,
+          "p": 0.0050783992068774335,
+          "p_holm": 0.0050783992068774335,
+          "anlamli": true
+        }
+      ]
+    },
+    "karar_degisen": []
+  },
+  {
+    "etiket": "caco2",
+    "gorev": "regresyon",
+    "olcut": "RMSE",
+    "n_egitim": 723,
+    "n_test": 183,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 0.4701189013926984,
+        "rastgele_sd": 0.02843710037465271,
+        "rastgele_ga": [
+          0.45249380900339436,
+          0.48920746731813575
+        ],
+        "iskelet_ort": 0.5948372045591274,
+        "iskelet_sd": 0.04096459382726735,
+        "iskelet_ga": [
+          0.5696266849244681,
+          0.6235849801523676
+        ],
+        "sisme": 0.12471830316642896,
+        "fark_ga": [
+          0.0942773839949585,
+          0.15843400156361853
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0007019474488676997,
+        "nb_p_holm": 0.004913632142073898
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.4046158748291693,
+        "rastgele_sd": 0.0220934399338843,
+        "rastgele_ga": [
+          0.3909347490430197,
+          0.4200673710498426
+        ],
+        "iskelet_ort": 0.5015449237413427,
+        "iskelet_sd": 0.03494577014394241,
+        "iskelet_ga": [
+          0.4815180534991298,
+          0.5267697538680226
+        ],
+        "sisme": 0.09692904891217347,
+        "fark_ga": [
+          0.07253526841546924,
+          0.12430150878886079
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0007940681347700694,
+        "nb_p_holm": 0.004913632142073898
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 0.4353351287820555,
+        "rastgele_sd": 0.029181473360186137,
+        "rastgele_ga": [
+          0.41825131557965844,
+          0.45582121229504724
+        ],
+        "iskelet_ort": 0.5525035147247145,
+        "iskelet_sd": 0.044147362943716024,
+        "iskelet_ga": [
+          0.5266354858128833,
+          0.5819086005021744
+        ],
+        "sisme": 0.11716838594265899,
+        "fark_ga": [
+          0.08512958392112278,
+          0.15180314948212062
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0008220046564308063,
+        "nb_p_holm": 0.004913632142073898
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.36848758950951516,
+        "rastgele_sd": 0.021860537226252807,
+        "rastgele_ga": [
+          0.3547618916137682,
+          0.38281233103229306
+        ],
+        "iskelet_ort": 0.45401448484143814,
+        "iskelet_sd": 0.03914505843857182,
+        "iskelet_ga": [
+          0.4317142124759911,
+          0.4817904955733717
+        ],
+        "sisme": 0.08552689533192298,
+        "fark_ga": [
+          0.05804682235587529,
+          0.11613416162023465
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0013577576075844242,
+        "nb_p_holm": 0.005006088949253458
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 0.42481486752505926,
+        "rastgele_sd": 0.03111568143564303,
+        "rastgele_ga": [
+          0.40762187676024086,
+          0.4454745408119755
+        ],
+        "iskelet_ort": 0.5366950174615306,
+        "iskelet_sd": 0.03614463038689425,
+        "iskelet_ga": [
+          0.5148827363127838,
+          0.5605402215340457
+        ],
+        "sisme": 0.11188014993647133,
+        "fark_ga": [
+          0.08246756976727398,
+          0.1418858480509719
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0012515222373133644,
+        "nb_p_holm": 0.005006088949253458
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 0.9091552134676378,
+        "rastgele_sd": 0.08854051546863406,
+        "rastgele_ga": [
+          0.8620763511035134,
+          0.9618549274976883
+        ],
+        "iskelet_ort": 1.1426631560752796,
+        "iskelet_sd": 0.10699117510762267,
+        "iskelet_ga": [
+          1.081342381829619,
+          1.214616693752761
+        ],
+        "sisme": 0.23350794260764174,
+        "fark_ga": [
+          0.15198680949302407,
+          0.31601799066483544
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.006238988246140171,
+        "nb_p_holm": 0.012477976492280341
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.4419942107547613,
+        "rastgele_sd": 0.03936777712873967,
+        "rastgele_ga": [
+          0.4199464986700671,
+          0.4696424457295267
+        ],
+        "iskelet_ort": 0.5256473772318193,
+        "iskelet_sd": 0.05668705473450836,
+        "iskelet_ga": [
+          0.49832900861033425,
+          0.5592888728983639
+        ],
+        "sisme": 0.083653166477058,
+        "fark_ga": [
+          0.04449839049696821,
+          0.1256915074498815
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.05182793361909185,
+        "nb_p_holm": 0.05182793361909185
+      }
+    ],
+    "sisme_araligi_ayrik": 7,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "svm_fp",
+        "xgb_fp",
+        "orman_fp",
+        "chemprop",
+        "ridge_fp",
+        "mlp_fp"
+      ],
+      "iskelet": [
+        "xgb_tanim",
+        "svm_fp",
+        "chemprop",
+        "xgb_fp",
+        "orman_fp",
+        "ridge_fp",
+        "mlp_fp"
+      ]
+    },
+    "kendall_tau": 0.8095238095238096,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.056327278015544255,
+          "t": 3.7455062038545566,
+          "p": 0.0013699498859881397,
+          "p_holm": 0.005479799543952559,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.034783772610643,
+          "t": -2.1209998049939487,
+          "p": 0.04730163300618687,
+          "p_holm": 0.04730163300618687,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.06550302656352924,
+          "t": -6.848151441274669,
+          "p": 1.5545103131476577e-06,
+          "p_holm": 7.772551565738288e-06,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "svm_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.036128285319654105,
+          "t": -3.494258374641218,
+          "p": 0.002426758602149374,
+          "p_holm": 0.007280275806448122,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.0735066212452463,
+          "t": 2.9796614333705107,
+          "p": 0.007700564273808306,
+          "p_holm": 0.015401128547616612,
+          "anlamli": true
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.08268053262009245,
+          "t": 3.2038543841547753,
+          "p": 0.0046736274598859805,
+          "p_holm": 0.018694509839543922,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.042333689834412866,
+          "t": -1.795485307739616,
+          "p": 0.08849933417478828,
+          "p_holm": 0.08849933417478828,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.09329228081778458,
+          "t": -4.92853452127337,
+          "p": 9.327513752053217e-05,
+          "p_holm": 0.00046637568760266084,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "svm_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": -0.047530438899904756,
+          "t": -2.3794105482460113,
+          "p": 0.027976137137227717,
+          "p_holm": 0.08165905496700943,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": 0.07163289239038136,
+          "t": 2.3926160767463722,
+          "p": 0.02721968498900314,
+          "p_holm": 0.08165905496700943,
+          "anlamli": false
+        }
+      ]
+    },
+    "karar_degisen": [
+      "Agac toplulugu vs dogrusal",
+      "En iyi vs ikinci en iyi",
+      "GNN vs en iyi klasik"
+    ]
+  },
+  {
+    "etiket": "bace",
+    "gorev": "siniflandirma",
+    "olcut": "AUC",
+    "n_egitim": 1206,
+    "n_test": 307,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 0.8954446678582182,
+        "rastgele_sd": 0.011779088582234627,
+        "rastgele_ga": [
+          0.8837735103807618,
+          0.90449094289327
+        ],
+        "iskelet_ort": 0.8756896555034647,
+        "iskelet_sd": 0.030099892019610115,
+        "iskelet_ga": [
+          0.8581060083836386,
+          0.8937730111703374
+        ],
+        "sisme": 0.01975501235475352,
+        "fark_ga": [
+          -0.002391851595289085,
+          0.03878654288190278
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.31337615581999106,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.8996820213482948,
+        "rastgele_sd": 0.010598393282172406,
+        "rastgele_ga": [
+          0.8889030105594132,
+          0.9083664213890554
+        ],
+        "iskelet_ort": 0.8887392682480192,
+        "iskelet_sd": 0.029042573672567275,
+        "iskelet_ga": [
+          0.8711076131346286,
+          0.9056071239358173
+        ],
+        "sisme": 0.010942753100275593,
+        "fark_ga": [
+          -0.009823747480165594,
+          0.029462710822649507
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.5251120556080059,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 0.8951911776622822,
+        "rastgele_sd": 0.012759380483246029,
+        "rastgele_ga": [
+          0.8833201318672629,
+          0.9043250026038272
+        ],
+        "iskelet_ort": 0.8862124608712747,
+        "iskelet_sd": 0.028054894884507135,
+        "iskelet_ga": [
+          0.8674047878913135,
+          0.9029073446759117
+        ],
+        "sisme": 0.00897871679100748,
+        "fark_ga": [
+          -0.012044366978339145,
+          0.029496030769103364
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.6306599280965743,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.8844718962961732,
+        "rastgele_sd": 0.015937075642559178,
+        "rastgele_ga": [
+          0.8714943775902138,
+          0.8943986817588233
+        ],
+        "iskelet_ort": 0.8706550815499222,
+        "iskelet_sd": 0.0293557106119003,
+        "iskelet_ga": [
+          0.8511558952606029,
+          0.8865241994487513
+        ],
+        "sisme": 0.01381681474625096,
+        "fark_ga": [
+          -0.007002968579712515,
+          0.03613280467269188
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.4943965895037457,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 0.8985994046287061,
+        "rastgele_sd": 0.012080782774080371,
+        "rastgele_ga": [
+          0.8870521867370628,
+          0.9073432394133176
+        ],
+        "iskelet_ort": 0.883272684736955,
+        "iskelet_sd": 0.029272410216008904,
+        "iskelet_ga": [
+          0.8659059575194022,
+          0.9014338130032323
+        ],
+        "sisme": 0.015326719891751162,
+        "fark_ga": [
+          -0.0069843050376095575,
+          0.03455758227721773
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.41024799921168614,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 0.8764622190814977,
+        "rastgele_sd": 0.016644407288599998,
+        "rastgele_ga": [
+          0.8561610811791793,
+          0.8819562454288341
+        ],
+        "iskelet_ort": 0.8546090590437382,
+        "iskelet_sd": 0.029386779858344883,
+        "iskelet_ga": [
+          0.8245084585421288,
+          0.8690119377659482
+        ],
+        "sisme": 0.0218531600377595,
+        "fark_ga": [
+          -0.00366642563979996,
+          0.047546294074442885
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.29981888651758404,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.889371588065651,
+        "rastgele_sd": 0.01564330447221302,
+        "rastgele_ga": [
+          0.872363126585542,
+          0.8951541433610078
+        ],
+        "iskelet_ort": 0.8469571080229112,
+        "iskelet_sd": 0.03251632815288118,
+        "iskelet_ga": [
+          0.8135999157246494,
+          0.8560278571557587
+        ],
+        "sisme": 0.04241448004273973,
+        "fark_ga": [
+          0.024063974876192183,
+          0.07463600003929134
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.06623455319401964,
+        "nb_p_holm": 0.4636418723581375
+      }
+    ],
+    "sisme_araligi_ayrik": 1,
+    "siralama": {
+      "rastgele": [
+        "svm_fp",
+        "xgb_fp",
+        "ridge_fp",
+        "orman_fp",
+        "chemprop",
+        "xgb_tanim",
+        "mlp_fp"
+      ],
+      "iskelet": [
+        "svm_fp",
+        "orman_fp",
+        "xgb_fp",
+        "ridge_fp",
+        "xgb_tanim",
+        "mlp_fp",
+        "chemprop"
+      ]
+    },
+    "kendall_tau": 0.6190476190476191,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.014127508332532707,
+          "t": 2.105995515230687,
+          "p": 0.04873197107671345,
+          "p_holm": 0.24365985538356724,
+          "anlamli": false
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.0002534901959361013,
+          "t": -0.05904630652645381,
+          "p": 0.953531841141672,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.004237353490076578,
+          "t": 1.0020941791831066,
+          "p": 0.32889046867963534,
+          "p_holm": 0.986671406038906,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "xgb_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.0010826167195886638,
+          "t": 0.28402466425417056,
+          "p": 0.779463578586863,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "svm_fp",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.010310433282643777,
+          "t": -1.2764935962435704,
+          "p": 0.2171635396544143,
+          "p_holm": 0.8686541586176572,
+          "anlamli": false
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.012617603187033023,
+          "t": 1.4355135955629807,
+          "p": 0.16739983144776757,
+          "p_holm": 0.33479966289553514,
+          "anlamli": false
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.010522805367809907,
+          "t": 2.0510518530856925,
+          "p": 0.0543101437775014,
+          "p_holm": 0.1629304313325042,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.013049612744554451,
+          "t": 2.639588933269385,
+          "p": 0.01615764335691993,
+          "p_holm": 0.06463057342767972,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "orman_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.0025268073767445443,
+          "t": 0.5584043824010183,
+          "p": 0.5830896996769781,
+          "p_holm": 0.5830896996769781,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "svm_fp",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.04178216022510783,
+          "t": -4.3578344620251945,
+          "p": 0.0003387012284224948,
+          "p_holm": 0.001693506142112474,
+          "anlamli": true
+        }
+      ]
+    },
+    "karar_degisen": [
+      "GNN vs en iyi klasik"
+    ]
+  },
+  {
+    "etiket": "bbbp",
+    "gorev": "siniflandirma",
+    "olcut": "AUC",
+    "n_egitim": 1571,
+    "n_test": 468,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 0.9053690067977529,
+        "rastgele_sd": 0.01761396154279112,
+        "rastgele_ga": [
+          0.8947933214019581,
+          0.9167579753228678
+        ],
+        "iskelet_ort": 0.8609678117587993,
+        "iskelet_sd": 0.02905378157083891,
+        "iskelet_ga": [
+          0.8433793810830897,
+          0.8813369241866292
+        ],
+        "sisme": 0.04440119503895357,
+        "fark_ga": [
+          0.02115332950616726,
+          0.06536337998785732
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0354197068653007,
+        "nb_p_holm": 0.1963969915020804
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.9080159024785901,
+        "rastgele_sd": 0.014785187229544663,
+        "rastgele_ga": [
+          0.897587303860292,
+          0.9184736158009975
+        ],
+        "iskelet_ort": 0.8775284062103237,
+        "iskelet_sd": 0.025920928294112532,
+        "iskelet_ga": [
+          0.8607091993282009,
+          0.8965949572238665
+        ],
+        "sisme": 0.030487496268266412,
+        "fark_ga": [
+          0.008355500271932848,
+          0.050575514555771674
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.08080095723512172,
+        "nb_p_holm": 0.24240287170536517
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 0.9127372028743517,
+        "rastgele_sd": 0.015990923121071757,
+        "rastgele_ga": [
+          0.901175815232516,
+          0.9227034997084278
+        ],
+        "iskelet_ort": 0.8708452682525645,
+        "iskelet_sd": 0.03117530653314428,
+        "iskelet_ga": [
+          0.8494862139937762,
+          0.8906486764811696
+        ],
+        "sisme": 0.0418919346217872,
+        "fark_ga": [
+          0.01780550830789666,
+          0.06644065258217911
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.04851003252972513,
+        "nb_p_holm": 0.1963969915020804
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.9245533711729118,
+        "rastgele_sd": 0.016732119551459295,
+        "rastgele_ga": [
+          0.9140697004326609,
+          0.9341078348507132
+        ],
+        "iskelet_ort": 0.8852322826891417,
+        "iskelet_sd": 0.032041066461892996,
+        "iskelet_ga": [
+          0.8651794784077306,
+          0.9034259341771045
+        ],
+        "sisme": 0.03932108848377014,
+        "fark_ga": [
+          0.016824341719476194,
+          0.06276461282459919
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.10704582333634192,
+        "nb_p_holm": 0.24240287170536517
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 0.9140538415857733,
+        "rastgele_sd": 0.014793956826366748,
+        "rastgele_ga": [
+          0.9038936698372455,
+          0.9234620359107168
+        ],
+        "iskelet_ort": 0.8706637462497857,
+        "iskelet_sd": 0.029041665177533406,
+        "iskelet_ga": [
+          0.850757856196534,
+          0.8897269065677827
+        ],
+        "sisme": 0.04339009533598759,
+        "fark_ga": [
+          0.020406071191899716,
+          0.06642765104305244
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.02480596002024264,
+        "nb_p_holm": 0.17364172014169849
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 0.8586232812119213,
+        "rastgele_sd": 0.022534076483427326,
+        "rastgele_ga": [
+          0.8327639349661671,
+          0.8625176699734639
+        ],
+        "iskelet_ort": 0.8067010271445689,
+        "iskelet_sd": 0.03391184680110736,
+        "iskelet_ga": [
+          0.7770580952145997,
+          0.8238244496663368
+        ],
+        "sisme": 0.0519222540673524,
+        "fark_ga": [
+          0.018843192564390956,
+          0.07313562049054363
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0327328319170134,
+        "nb_p_holm": 0.1963969915020804
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.9043684244135222,
+        "rastgele_sd": 0.020985208341787638,
+        "rastgele_ga": [
+          0.8911311979186022,
+          0.914979825379319
+        ],
+        "iskelet_ort": 0.8630453349013306,
+        "iskelet_sd": 0.029394326725841927,
+        "iskelet_ga": [
+          0.8311851093785952,
+          0.8752174020602436
+        ],
+        "sisme": 0.041323089512191546,
+        "fark_ga": [
+          0.024036142276845175,
+          0.07409938950383135
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.08640159716743506,
+        "nb_p_holm": 0.24240287170536517
+      }
+    ],
+    "sisme_araligi_ayrik": 7,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "xgb_fp",
+        "orman_fp",
+        "svm_fp",
+        "ridge_fp",
+        "chemprop",
+        "mlp_fp"
+      ],
+      "iskelet": [
+        "xgb_tanim",
+        "svm_fp",
+        "orman_fp",
+        "xgb_fp",
+        "chemprop",
+        "ridge_fp",
+        "mlp_fp"
+      ]
+    },
+    "kendall_tau": 0.6190476190476191,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": -0.010499529587138446,
+          "t": -1.6612639698068437,
+          "p": 0.1130724418308497,
+          "p_holm": 0.4522897673233988,
+          "anlamli": false
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.0073681960765988545,
+          "t": 0.8069724392914605,
+          "p": 0.4296689202183849,
+          "p_holm": 0.8593378404367698,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.002646895680837186,
+          "t": 0.4257243245520632,
+          "p": 0.6750922167078107,
+          "p_holm": 0.8593378404367698,
+          "anlamli": false
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "xgb_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.010499529587138446,
+          "t": 1.6612639698068437,
+          "p": 0.1130724418308497,
+          "p_holm": 0.4522897673233988,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.02018494675938961,
+          "t": -2.304923508215728,
+          "p": 0.03262164960904741,
+          "p_holm": 0.16310824804523705,
+          "anlamli": false
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": -0.014568536439355906,
+          "t": -1.2370014962580342,
+          "p": 0.23115822966429342,
+          "p_holm": 0.6934746889928802,
+          "anlamli": false
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.009877456493765063,
+          "t": 0.7063728803365409,
+          "p": 0.4885287173281305,
+          "p_holm": 0.977057434656261,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.016560594451524635,
+          "t": 2.246113305277362,
+          "p": 0.03678275030713946,
+          "p_holm": 0.15425545712432684,
+          "anlamli": false
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "svm_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.007703876478817773,
+          "t": 0.645934959631378,
+          "p": 0.5260468405356906,
+          "p_holm": 0.977057434656261,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.02218694778781103,
+          "t": -2.332077212123575,
+          "p": 0.03085109142486537,
+          "p_holm": 0.15425545712432684,
+          "anlamli": false
+        }
+      ]
+    },
+    "karar_degisen": []
+  },
+  {
+    "etiket": "tox21_nrar",
+    "gorev": "siniflandirma",
+    "olcut": "AUC",
+    "n_egitim": 5806,
+    "n_test": 1452,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 0.7813589596222715,
+        "rastgele_sd": 0.03359656607961091,
+        "rastgele_ga": [
+          0.7488025003981785,
+          0.8088276340041545
+        ],
+        "iskelet_ort": 0.7146467159977105,
+        "iskelet_sd": 0.1103307094121658,
+        "iskelet_ga": [
+          0.6724053626546511,
+          0.8088460883680672
+        ],
+        "sisme": 0.06671224362456107,
+        "fark_ga": [
+          -0.037963052683974007,
+          0.11176915889626647
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.2784955150879065,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.7779302652138153,
+        "rastgele_sd": 0.031636654362386475,
+        "rastgele_ga": [
+          0.7469243682673332,
+          0.8039989922036408
+        ],
+        "iskelet_ort": 0.7361073969608283,
+        "iskelet_sd": 0.11127227464736238,
+        "iskelet_ga": [
+          0.6991947799520671,
+          0.8275832872314629
+        ],
+        "sisme": 0.04182286825298698,
+        "fark_ga": [
+          -0.05867783805850091,
+          0.08473805336866409
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.46052365275729834,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 0.7875987300866567,
+        "rastgele_sd": 0.028076283161866406,
+        "rastgele_ga": [
+          0.7571897114573442,
+          0.8117932448073913
+        ],
+        "iskelet_ort": 0.7587565668890356,
+        "iskelet_sd": 0.09847750617018554,
+        "iskelet_ga": [
+          0.7257263893819561,
+          0.8424662568170487
+        ],
+        "sisme": 0.028842163197621118,
+        "fark_ga": [
+          -0.0670669006628236,
+          0.06872210872166915
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.5994669005632298,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.7892259841723083,
+        "rastgele_sd": 0.034294046590169006,
+        "rastgele_ga": [
+          0.7572720425799,
+          0.8152376004983765
+        ],
+        "iskelet_ort": 0.7507697478350163,
+        "iskelet_sd": 0.09420523198708378,
+        "iskelet_ga": [
+          0.7142367035375785,
+          0.8339536238342821
+        ],
+        "sisme": 0.038456236337292005,
+        "fark_ga": [
+          -0.05548459746770456,
+          0.08201235955273226
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.4571424189888917,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 0.7924094115318118,
+        "rastgele_sd": 0.02608585635687294,
+        "rastgele_ga": [
+          0.7626157900690528,
+          0.8158056504793139
+        ],
+        "iskelet_ort": 0.7376776573818402,
+        "iskelet_sd": 0.10737012579619201,
+        "iskelet_ga": [
+          0.6959167520979664,
+          0.825327821218974
+        ],
+        "sisme": 0.054731754149971557,
+        "fark_ga": [
+          -0.0426906227793881,
+          0.09929144114733858
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.3429686636669718,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 0.714065982345831,
+        "rastgele_sd": 0.030117591639606815,
+        "rastgele_ga": [
+          0.6791697811769051,
+          0.7444722701112506
+        ],
+        "iskelet_ort": 0.6556860840144557,
+        "iskelet_sd": 0.11657281152464492,
+        "iskelet_ga": [
+          0.6111748591762841,
+          0.7577302049941611
+        ],
+        "sisme": 0.058379898331375246,
+        "fark_ga": [
+          -0.05680158011397624,
+          0.1066136475765107
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.39521500821227246,
+        "nb_p_holm": 1.0
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.7916345327486003,
+        "rastgele_sd": 0.03817021836032306,
+        "rastgele_ga": [
+          0.7553300487214357,
+          0.8144692291937844
+        ],
+        "iskelet_ort": 0.7373422010900799,
+        "iskelet_sd": 0.11030393334731578,
+        "iskelet_ga": [
+          0.6971866355430287,
+          0.8263387367482494
+        ],
+        "sisme": 0.05429233165852043,
+        "fark_ga": [
+          -0.04975657529458119,
+          0.09746080735308557
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.34106939532306985,
+        "nb_p_holm": 1.0
+      }
+    ],
+    "sisme_araligi_ayrik": 0,
+    "siralama": {
+      "rastgele": [
+        "xgb_fp",
+        "chemprop",
+        "xgb_tanim",
+        "orman_fp",
+        "ridge_fp",
+        "svm_fp",
+        "mlp_fp"
+      ],
+      "iskelet": [
+        "orman_fp",
+        "xgb_tanim",
+        "xgb_fp",
+        "chemprop",
+        "svm_fp",
+        "ridge_fp",
+        "mlp_fp"
+      ]
+    },
+    "kendall_tau": 0.4285714285714286,
+    "en_iyi_degisti": true,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": 0.0031834273595035766,
+          "t": 0.1939888817157498,
+          "p": 0.8482435540719414,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.006239770464385197,
+          "t": 0.43788500585552304,
+          "p": 0.6664071619978025,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.003428694408456184,
+          "t": -0.3766841754469654,
+          "p": 0.7105821605014351,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "xgb_fp",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.000774878783211519,
+          "t": 0.050230116297613654,
+          "p": 0.9604633126910221,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_fp",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.000774878783211519,
+          "t": -0.050230116297613654,
+          "p": 0.9604633126910221,
+          "p_holm": 1.0,
+          "anlamli": false
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": -0.013092090453176015,
+          "t": -0.5549190607227155,
+          "p": 0.5854243025134148,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.044109850891325166,
+          "t": 3.250460364946932,
+          "p": 0.00420936232518434,
+          "p_holm": 0.0210468116259217,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.021460680963117852,
+          "t": 1.5971207426478926,
+          "p": 0.1267370353827783,
+          "p_holm": 0.5069481415311132,
+          "anlamli": false
+        },
+        {
+          "a": "orman_fp",
+          "b": "xgb_tanim",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.00798681905401935,
+          "t": 0.48982924387192694,
+          "p": 0.6298626174732604,
+          "p_holm": 1.0,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "orman_fp",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.02141436579895568,
+          "t": -1.5529634212115593,
+          "p": 0.13693049704533738,
+          "p_holm": 0.5069481415311132,
+          "anlamli": false
+        }
+      ]
+    },
+    "karar_degisen": [
+      "Agac toplulugu vs dogrusal"
+    ]
+  },
+  {
+    "etiket": "tox21_srmmp",
+    "gorev": "siniflandirma",
+    "olcut": "AUC",
+    "n_egitim": 4643,
+    "n_test": 1161,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 0.8704421858475759,
+        "rastgele_sd": 0.015660683398228327,
+        "rastgele_ga": [
+          0.8599315788100309,
+          0.879346792165709
+        ],
+        "iskelet_ort": 0.8268213896712192,
+        "iskelet_sd": 0.02380363393862029,
+        "iskelet_ga": [
+          0.803246453711561,
+          0.8350639273972565
+        ],
+        "sisme": 0.043620796176356724,
+        "fark_ga": [
+          0.03309215657087774,
+          0.06860313788818387
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0005775172631121993,
+        "nb_p_holm": 0.0035777851254819356
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.8938128027497019,
+        "rastgele_sd": 0.014528071113013718,
+        "rastgele_ga": [
+          0.8845471645001135,
+          0.9018514461103315
+        ],
+        "iskelet_ort": 0.8508477632024899,
+        "iskelet_sd": 0.020008754212894643,
+        "iskelet_ga": [
+          0.8232329504669079,
+          0.8585625460622859
+        ],
+        "sisme": 0.04296503954721198,
+        "fark_ga": [
+          0.03238035438691368,
+          0.07202443014569357
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0013620688815950469,
+        "nb_p_holm": 0.0054482755263801875
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 0.8823949062610149,
+        "rastgele_sd": 0.01629626865406043,
+        "rastgele_ga": [
+          0.8725931124930745,
+          0.8913123139646177
+        ],
+        "iskelet_ort": 0.8432011108493305,
+        "iskelet_sd": 0.013255503554798669,
+        "iskelet_ga": [
+          0.8206648604282516,
+          0.8469007966717387
+        ],
+        "sisme": 0.03919379541168444,
+        "fark_ga": [
+          0.03106091055760571,
+          0.06516252155552854
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0005742300067256004,
+        "nb_p_holm": 0.0035777851254819356
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.9346754813670106,
+        "rastgele_sd": 0.01081925420533371,
+        "rastgele_ga": [
+          0.9275100170310538,
+          0.940542497430295
+        ],
+        "iskelet_ort": 0.9161231605165261,
+        "iskelet_sd": 0.01799273710279976,
+        "iskelet_ga": [
+          0.9028784989144385,
+          0.9241733371886582
+        ],
+        "sisme": 0.018552320850484527,
+        "fark_ga": [
+          0.009583773099204128,
+          0.03352123072431535
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.10720130633791118,
+        "nb_p_holm": 0.1897789279986213
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 0.8839654375723931,
+        "rastgele_sd": 0.016109078532346444,
+        "rastgele_ga": [
+          0.8734492839436074,
+          0.8919114067161612
+        ],
+        "iskelet_ort": 0.8480316086897174,
+        "iskelet_sd": 0.02525797646963449,
+        "iskelet_ga": [
+          0.8128569385132716,
+          0.857446361230748
+        ],
+        "sisme": 0.03593382888267571,
+        "fark_ga": [
+          0.024526057736203095,
+          0.07306575412240737
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.025036038127437057,
+        "nb_p_holm": 0.07510811438231117
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 0.7940452987095478,
+        "rastgele_sd": 0.015022260595997698,
+        "rastgele_ga": [
+          0.7692768100275459,
+          0.796354329512582
+        ],
+        "iskelet_ort": 0.7162790495002532,
+        "iskelet_sd": 0.037899065936774126,
+        "iskelet_ga": [
+          0.6848124676134981,
+          0.7264147586592249
+        ],
+        "sisme": 0.07776624920929454,
+        "fark_ga": [
+          0.05535809875090723,
+          0.1018103719553997
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0005111121607831336,
+        "nb_p_holm": 0.0035777851254819356
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.9049800070840497,
+        "rastgele_sd": 0.011364028139309748,
+        "rastgele_ga": [
+          0.895951439337344,
+          0.9110693085714711
+        ],
+        "iskelet_ort": 0.8760727102169165,
+        "iskelet_sd": 0.03001963101708968,
+        "iskelet_ga": [
+          0.8478188344719755,
+          0.8874878264069971
+        ],
+        "sisme": 0.028907296867133225,
+        "fark_ga": [
+          0.016483402796314352,
+          0.05676649393011178
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.09488946399931066,
+        "nb_p_holm": 0.1897789279986213
+      }
+    ],
+    "sisme_araligi_ayrik": 7,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "chemprop",
+        "svm_fp",
+        "xgb_fp",
+        "orman_fp",
+        "ridge_fp",
+        "mlp_fp"
+      ],
+      "iskelet": [
+        "xgb_tanim",
+        "chemprop",
+        "svm_fp",
+        "xgb_fp",
+        "orman_fp",
+        "ridge_fp",
+        "mlp_fp"
+      ]
+    },
+    "kendall_tau": 1.0,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": -0.05071004379461754,
+          "t": -7.590208701029723,
+          "p": 3.6268402511013943e-07,
+          "p_holm": 1.8134201255506971e-06,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.011952720413438834,
+          "t": 2.298616279865198,
+          "p": 0.03304614597186328,
+          "p_holm": 0.03304614597186328,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.02337061690212579,
+          "t": 5.940735342283896,
+          "p": 1.01852241742474e-05,
+          "p_holm": 4.07408966969896e-05,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.029695474282961022,
+          "t": 5.60463220419768,
+          "p": 2.098368059772037e-05,
+          "p_holm": 6.295104179316111e-05,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.029695474282961022,
+          "t": -5.60463220419768,
+          "p": 2.098368059772037e-05,
+          "p_holm": 6.295104179316111e-05,
+          "anlamli": true
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": -0.06809155182680875,
+          "t": -9.668142563817758,
+          "p": 9.038946347896087e-09,
+          "p_holm": 4.5194731739480435e-08,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.0163797211781113,
+          "t": 1.5648561073836709,
+          "p": 0.13411998366503614,
+          "p_holm": 0.13411998366503614,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.024026373531270746,
+          "t": 2.344189109603546,
+          "p": 0.030090412423648932,
+          "p_holm": 0.060180824847297865,
+          "anlamli": false
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "chemprop",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.040050450299609526,
+          "t": 4.662870388714512,
+          "p": 0.00016955862035054065,
+          "p_holm": 0.0006782344814021626,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.040050450299609526,
+          "t": -4.662870388714512,
+          "p": 0.00016955862035054065,
+          "p_holm": 0.0006782344814021626,
+          "anlamli": true
+        }
+      ]
+    },
+    "karar_degisen": [
+      "Agac toplulugu vs dogrusal",
+      "Dogrusal olmayan cekirdek vs dogrusal"
+    ]
+  },
+  {
+    "etiket": "ames",
+    "gorev": "siniflandirma",
+    "olcut": "AUC",
+    "n_egitim": 5804,
+    "n_test": 1451,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 0.8660116176194587,
+        "rastgele_sd": 0.00952581839595148,
+        "rastgele_ga": [
+          0.8599049756861855,
+          0.8717115279246114
+        ],
+        "iskelet_ort": 0.8138005979565406,
+        "iskelet_sd": 0.012274634476280308,
+        "iskelet_ga": [
+          0.8057153672489858,
+          0.8224062983059002
+        ],
+        "sisme": 0.05221101966291808,
+        "fark_ga": [
+          0.04194209038454055,
+          0.06292424480019929
+        ],
+        "fark_anlamli": true,
+        "nb_p": 1.259762154414633e-07,
+        "nb_p_holm": 8.818335080902431e-07
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.8992726550958657,
+        "rastgele_sd": 0.00616550257711585,
+        "rastgele_ga": [
+          0.8946651924300422,
+          0.9039346503644318
+        ],
+        "iskelet_ort": 0.843434871919769,
+        "iskelet_sd": 0.013631271253287012,
+        "iskelet_ga": [
+          0.8328533667091675,
+          0.8510365355857008
+        ],
+        "sisme": 0.05583778317609678,
+        "fark_ga": [
+          0.04648886410160582,
+          0.06779949592615593
+        ],
+        "fark_anlamli": true,
+        "nb_p": 1.6706348444672367e-07,
+        "nb_p_holm": 9.391880055446037e-07
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 0.9080199046438121,
+        "rastgele_sd": 0.003952211009178581,
+        "rastgele_ga": [
+          0.9042515487949113,
+          0.912151420447201
+        ],
+        "iskelet_ort": 0.8595894868140522,
+        "iskelet_sd": 0.018534031298441875,
+        "iskelet_ga": [
+          0.8441830974309014,
+          0.8688955690984731
+        ],
+        "sisme": 0.048430417829759875,
+        "fark_ga": [
+          0.03798942531408832,
+          0.06419717044483195
+        ],
+        "fark_anlamli": true,
+        "nb_p": 7.648107484680397e-05,
+        "nb_p_holm": 0.00030592429938721587
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.9142422047877654,
+        "rastgele_sd": 0.006220914173430708,
+        "rastgele_ga": [
+          0.9096226383609232,
+          0.9182174730461751
+        ],
+        "iskelet_ort": 0.8697868674816551,
+        "iskelet_sd": 0.01710152027617347,
+        "iskelet_ga": [
+          0.8547970029063662,
+          0.8789863887324963
+        ],
+        "sisme": 0.04445533730611029,
+        "fark_ga": [
+          0.03395102402913811,
+          0.0596480640976502
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.00016018694327875173,
+        "nb_p_holm": 0.0003181037222383382
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 0.8927528310887279,
+        "rastgele_sd": 0.005962972059314172,
+        "rastgele_ga": [
+          0.888004573770498,
+          0.8972332237932962
+        ],
+        "iskelet_ort": 0.851602136938531,
+        "iskelet_sd": 0.015787273270184622,
+        "iskelet_ga": [
+          0.8392646108333073,
+          0.8602989581266067
+        ],
+        "sisme": 0.0411506941501969,
+        "fark_ga": [
+          0.03064705119275461,
+          0.05429920478554867
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.00010289962139325049,
+        "nb_p_holm": 0.00030869886417975146
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 0.8701160918938242,
+        "rastgele_sd": 0.008568240652957951,
+        "rastgele_ga": [
+          0.8534234618552192,
+          0.8680463817557421
+        ],
+        "iskelet_ort": 0.7994716495222389,
+        "iskelet_sd": 0.01444084867400249,
+        "iskelet_ga": [
+          0.7762636877228243,
+          0.7962664277070546
+        ],
+        "sisme": 0.07064444237158529,
+        "fark_ga": [
+          0.061706430153419214,
+          0.08750700043663176
+        ],
+        "fark_anlamli": true,
+        "nb_p": 1.5653133425743394e-07,
+        "nb_p_holm": 9.391880055446037e-07
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.8838600523145033,
+        "rastgele_sd": 0.01022333902722172,
+        "rastgele_ga": [
+          0.8764947920203384,
+          0.8879890235525688
+        ],
+        "iskelet_ort": 0.842526823712219,
+        "iskelet_sd": 0.016931302078178653,
+        "iskelet_ga": [
+          0.8284520764582046,
+          0.8504799949052805
+        ],
+        "sisme": 0.04133322860228428,
+        "fark_ga": [
+          0.030009072828883532,
+          0.05630025760877296
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.0001590518611191691,
+        "nb_p_holm": 0.0003181037222383382
+      }
+    ],
+    "sisme_araligi_ayrik": 7,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "orman_fp",
+        "svm_fp",
+        "xgb_fp",
+        "chemprop",
+        "mlp_fp",
+        "ridge_fp"
+      ],
+      "iskelet": [
+        "xgb_tanim",
+        "orman_fp",
+        "xgb_fp",
+        "svm_fp",
+        "chemprop",
+        "ridge_fp",
+        "mlp_fp"
+      ]
+    },
+    "kendall_tau": 0.8095238095238096,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": -0.021489373699037445,
+          "t": -5.516070695350087,
+          "p": 2.544227622931576e-05,
+          "p_holm": 5.088455245863152e-05,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.04200828702435356,
+          "t": 9.748730780941168,
+          "p": 7.91726524815025e-09,
+          "p_holm": 3.9586326240751254e-08,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.03326103747640722,
+          "t": 9.511371747835481,
+          "p": 1.172188672054607e-08,
+          "p_holm": 4.688754688218428e-08,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "orman_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.006222300143953146,
+          "t": 2.142097947077134,
+          "p": 0.045354837442835375,
+          "p_holm": 0.045354837442835375,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.03038215247326203,
+          "t": -6.705022030610669,
+          "p": 2.075978232285976e-06,
+          "p_holm": 6.227934696857928e-06,
+          "anlamli": true
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": -0.01818473054312413,
+          "t": -4.123099474403502,
+          "p": 0.0005784217182117604,
+          "p_holm": 0.0017352651546352813,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": 0.0457888888575118,
+          "t": 5.460582154303973,
+          "p": 2.871956455419709e-05,
+          "p_holm": 0.00014359782277098546,
+          "anlamli": true
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.029634273963228264,
+          "t": 4.702232428694992,
+          "p": 0.00015513859093460114,
+          "p_holm": 0.0006205543637384046,
+          "anlamli": true
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "orman_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.010197380667602651,
+          "t": 2.183606647731286,
+          "p": 0.041736123749460105,
+          "p_holm": 0.041736123749460105,
+          "anlamli": true
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.027260043769436176,
+          "t": -3.2270645563042466,
+          "p": 0.004436485788358263,
+          "p_holm": 0.008872971576716526,
+          "anlamli": true
+        }
+      ]
+    },
+    "karar_degisen": []
+  },
+  {
+    "etiket": "herg",
+    "gorev": "siniflandirma",
+    "olcut": "AUC",
+    "n_egitim": 518,
+    "n_test": 130,
+    "tekrar": 20,
+    "rejim_karsilastirmasi": [
+      {
+        "boru": "ridge_fp",
+        "rastgele_ort": 0.8600305404217666,
+        "rastgele_sd": 0.03487544224578037,
+        "rastgele_ga": [
+          0.8406531532132114,
+          0.8808952743558174
+        ],
+        "iskelet_ort": 0.8216392878509465,
+        "iskelet_sd": 0.03893899800731576,
+        "iskelet_ga": [
+          0.7940985972207011,
+          0.8463941668528434
+        ],
+        "sisme": 0.0383912525708201,
+        "fark_ga": [
+          0.006062494876685072,
+          0.07604362221567502
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.13610001341924474,
+        "nb_p_holm": 0.8033979716467584
+      },
+      {
+        "boru": "svm_fp",
+        "rastgele_ort": 0.8536567201021483,
+        "rastgele_sd": 0.038329723492786245,
+        "rastgele_ga": [
+          0.8313395186423131,
+          0.8765039168148376
+        ],
+        "iskelet_ort": 0.8347147051241122,
+        "iskelet_sd": 0.03906242745954547,
+        "iskelet_ga": [
+          0.8077520639840519,
+          0.8599314507319759
+        ],
+        "sisme": 0.01894201497803616,
+        "fark_ga": [
+          -0.01726020003306626,
+          0.05639595969541685
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.4836672358818516,
+        "nb_p_holm": 0.8033979716467584
+      },
+      {
+        "boru": "orman_fp",
+        "rastgele_ort": 0.8570257187323902,
+        "rastgele_sd": 0.03880958586783265,
+        "rastgele_ga": [
+          0.8334403502130963,
+          0.8774837875135649
+        ],
+        "iskelet_ort": 0.8186310698056924,
+        "iskelet_sd": 0.05383633859019223,
+        "iskelet_ga": [
+          0.7792153595317224,
+          0.8472112398493309
+        ],
+        "sisme": 0.03839464892669775,
+        "fark_ga": [
+          0.001578406620112982,
+          0.08666720332228797
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.20207514920599398,
+        "nb_p_holm": 0.8033979716467584
+      },
+      {
+        "boru": "xgb_tanim",
+        "rastgele_ort": 0.8751959845080026,
+        "rastgele_sd": 0.034848658053487684,
+        "rastgele_ga": [
+          0.851667229881457,
+          0.8941915485718647
+        ],
+        "iskelet_ort": 0.85622071894721,
+        "iskelet_sd": 0.03731578357509892,
+        "iskelet_ga": [
+          0.8355329235048119,
+          0.880264623456129
+        ],
+        "sisme": 0.018975265560792653,
+        "fark_ga": [
+          -0.015158044919724167,
+          0.04814789033225129
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.2645311219811676,
+        "nb_p_holm": 0.8033979716467584
+      },
+      {
+        "boru": "xgb_fp",
+        "rastgele_ort": 0.8494102934816293,
+        "rastgele_sd": 0.035410062749252805,
+        "rastgele_ga": [
+          0.8273456981671755,
+          0.8724795047625039
+        ],
+        "iskelet_ort": 0.7988440073217022,
+        "iskelet_sd": 0.03130361886870494,
+        "iskelet_ga": [
+          0.7673389526435235,
+          0.8230019879661509
+        ],
+        "sisme": 0.05056628615992709,
+        "fark_ga": [
+          0.019872285665049706,
+          0.09216367903748801
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.027871229729333584,
+        "nb_p_holm": 0.19509860810533508
+      },
+      {
+        "boru": "mlp_fp",
+        "rastgele_ort": 0.8146211349272576,
+        "rastgele_sd": 0.03626862391059449,
+        "rastgele_ga": [
+          0.7742813573731047,
+          0.8299549758214645
+        ],
+        "iskelet_ort": 0.7718258440190915,
+        "iskelet_sd": 0.03538407217491321,
+        "iskelet_ga": [
+          0.7296845028914768,
+          0.7878358445493365
+        ],
+        "sisme": 0.04279529090816614,
+        "fark_ga": [
+          0.0031354499782578313,
+          0.08656429128837015
+        ],
+        "fark_anlamli": true,
+        "nb_p": 0.1338996619411264,
+        "nb_p_holm": 0.8033979716467584
+      },
+      {
+        "boru": "chemprop",
+        "rastgele_ort": 0.8139508186378194,
+        "rastgele_sd": 0.03713222668609293,
+        "rastgele_ga": [
+          0.7781356280389026,
+          0.8276615874172754
+        ],
+        "iskelet_ort": 0.7750869998312846,
+        "iskelet_sd": 0.05039878225793258,
+        "iskelet_ga": [
+          0.7248049069629523,
+          0.7959643277884478
+        ],
+        "sisme": 0.03886381880653478,
+        "fark_ga": [
+          -0.0005211124753832672,
+          0.08634204617462285
+        ],
+        "fark_anlamli": false,
+        "nb_p": 0.18706173301614315,
+        "nb_p_holm": 0.8033979716467584
+      }
+    ],
+    "sisme_araligi_ayrik": 4,
+    "siralama": {
+      "rastgele": [
+        "xgb_tanim",
+        "ridge_fp",
+        "orman_fp",
+        "svm_fp",
+        "xgb_fp",
+        "mlp_fp",
+        "chemprop"
+      ],
+      "iskelet": [
+        "xgb_tanim",
+        "svm_fp",
+        "ridge_fp",
+        "orman_fp",
+        "xgb_fp",
+        "chemprop",
+        "mlp_fp"
+      ]
+    },
+    "kendall_tau": 0.7142857142857143,
+    "en_iyi_degisti": false,
+    "onceden_belirlenmis": {
+      "rastgele": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": -0.025785691026373375,
+          "t": -2.994587523983371,
+          "p": 0.00745046029074726,
+          "p_holm": 0.02980184116298904,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.0030048216893763914,
+          "t": -0.26012348079339526,
+          "p": 0.797566575409097,
+          "p_holm": 0.896798108915822,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": -0.006373820319618246,
+          "t": -0.7740973355611194,
+          "p": 0.448399054457911,
+          "p_holm": 0.896798108915822,
+          "anlamli": false
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "ridge_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.015165444086236074,
+          "t": 1.6076867093170222,
+          "p": 0.12439475601975837,
+          "p_holm": 0.3731842680592751,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.06124516587018318,
+          "t": -3.8480931253723156,
+          "p": 0.0010839804887742264,
+          "p_holm": 0.005419902443871132,
+          "anlamli": true
+        }
+      ],
+      "iskelet": [
+        {
+          "a": "xgb_fp",
+          "b": "xgb_tanim",
+          "aciklama": "Oznitelik etkisi (ayni model)",
+          "fark": -0.05737671162550767,
+          "t": -3.2866592940014145,
+          "p": 0.003880191073190202,
+          "p_holm": 0.015520764292760808,
+          "anlamli": true
+        },
+        {
+          "a": "orman_fp",
+          "b": "ridge_fp",
+          "aciklama": "Agac toplulugu vs dogrusal",
+          "fark": -0.003008218045254152,
+          "t": -0.11724285618872383,
+          "p": 0.9078981000218935,
+          "p_holm": 0.9326113091284276,
+          "anlamli": false
+        },
+        {
+          "a": "svm_fp",
+          "b": "ridge_fp",
+          "aciklama": "Dogrusal olmayan cekirdek vs dogrusal",
+          "fark": 0.013075417273165557,
+          "t": 0.9408322598577504,
+          "p": 0.3585997041624787,
+          "p_holm": 0.9326113091284276,
+          "anlamli": false
+        },
+        {
+          "a": "xgb_tanim",
+          "b": "svm_fp",
+          "aciklama": "En iyi vs ikinci en iyi",
+          "fark": 0.02150601382309781,
+          "t": 1.041157612757529,
+          "p": 0.31087043637614253,
+          "p_holm": 0.9326113091284276,
+          "anlamli": false
+        },
+        {
+          "a": "chemprop",
+          "b": "xgb_tanim",
+          "aciklama": "GNN vs en iyi klasik",
+          "fark": -0.08113371911592535,
+          "t": -3.465367933549578,
+          "p": 0.0025910888455084437,
+          "p_holm": 0.012955444227542218,
+          "anlamli": true
+        }
+      ]
+    },
+    "karar_degisen": []
+  }
+]

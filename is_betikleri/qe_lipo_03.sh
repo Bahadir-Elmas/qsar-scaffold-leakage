@@ -1,0 +1,24 @@
+#!/bin/bash
+#SBATCH --job-name=qe_lipo_03
+#SBATCH --partition=debug
+#SBATCH --time=02:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=16G
+#SBATCH --output=kayit/qe_lipo_03_%j.out
+#SBATCH --error=kayit/qe_lipo_03_%j.err
+
+source /arf/sw/comp/python/miniconda3/etc/profile.d/conda.sh
+conda activate qsar
+
+export OMP_NUM_THREADS=8
+cd $SLURM_SUBMIT_DIR
+
+echo "Zincir qe_lipo_03 basladi: $(date)"
+for BIRIM in  3 8 13 18; do
+    echo "--- ek birim $BIRIM (tekrar $((BIRIM+20))) ---"
+    python qsar_deney_ek.py --onbellek onbellek/ozellik_lipo.npz --birim $BIRIM \
+        --cikti sonuc_ek --cekirdek 8
+done
+echo "Zincir qe_lipo_03 bitti: $(date)"
