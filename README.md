@@ -2,7 +2,7 @@
 
 Author: Bahadır Elmas
 
-Code and raw predictions for the paper of the same title, submitted to *SAR and QSAR in Environmental Research*.
+Code and raw predictions for the paper of the same title.
 
 Twelve QSAR datasets, seven pipelines and two splitting regimes (random and scaffold-disjoint)
 are compared over 20 repeated splits per regime. The question is not how much performance
@@ -38,7 +38,6 @@ question of uncertainty estimates rather than point predictions.
 | `is_betikleri/`, `*_is.sh`, `*_baslat.sh` | SLURM job scripts as submitted |
 | `sonuc/`, `sonuc_ek/` | Raw predictions, one `.npz` per dataset, regime and repeat |
 | `*_ozet.json`, `ozet_tum.json` | Summary results behind the tables of the paper |
-| `OKU.md` | The author's own working notes for the TRUBA runs, in Turkish |
 
 Sharing the raw predictions lets statistical approaches other than the ones used here be tried on
 the same experiments without rerunning them.
