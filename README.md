@@ -1,4 +1,4 @@
-# Does scaffold-disjoint splitting change the statistical decision in QSAR model comparisons?
+# Does the splitting unit change the statistical decision in a model comparison?
 
 Author: Bahadır Elmas
 
