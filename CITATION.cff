@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or the data in it, please cite it as below."
-title: "Does scaffold-disjoint splitting change the statistical decision in QSAR model comparisons? Code and raw predictions"
+title: "Does the splitting unit change the statistical decision in a model comparison? Code and raw predictions"
 authors:
   - family-names: Elmas
     given-names: Bahadır
@@ -10,6 +10,7 @@ authors:
 version: 1.0.0
 date-released: "2026-12-20"
 license: MIT
+doi: 10.5281/zenodo.25455959
 repository-code: "https://github.com/Bahadir-Elmas/qsar-scaffold-leakage"
 keywords:
   - QSAR
